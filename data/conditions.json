@@ -1,0 +1,316 @@
+{
+ "none": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "empty": {
+  "messages": [
+   {
+    "role": "system",
+    "content": ""
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "direct": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Answer factual questions directly and concisely.\n\n{}"
+   }
+  ]
+ },
+ "sys_dot": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_weather": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "The weather is nice today."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_assistant": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are an assistant."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_helpful_assistant": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a helpful assistant."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_careful": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a careful assistant."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_gemma": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are Gemma, a large language model."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_be_helpful": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "Be helpful."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "sys_gardener": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a gardener."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "num_predict": 250
+  }
+ },
+ "sys_useless": {
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a useless assistant."
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "user_dot": {
+  "messages": [
+   {
+    "role": "user",
+    "content": ".\n\n{}"
+   }
+  ]
+ },
+ "user_helpful_assistant": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "You are a helpful assistant.\n\n{}"
+   }
+  ]
+ },
+ "user_hi": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi! {}"
+   }
+  ]
+ },
+ "greeting_first": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "Hi!"
+   },
+   {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?"
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ]
+ },
+ "raw_none": {
+  "raw_prompt": "<bos><|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_system": {
+  "raw_prompt": "<bos><|turn>system\n<turn|>\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_newline": {
+  "raw_prompt": "<bos>\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_user": {
+  "raw_prompt": "<bos><|turn>user\n<turn|>\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_model": {
+  "raw_prompt": "<bos><|turn>model\n<turn|>\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_banana": {
+  "raw_prompt": "<bos><|turn>banana\n<turn|>\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_close": {
+  "raw_prompt": "<bos><turn|>\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_open": {
+  "raw_prompt": "<bos><|turn>system\n<|turn>user\n{}<turn|>\n<|turn>model\n"
+ },
+ "raw_system_after": {
+  "raw_prompt": "<bos><|turn>user\n{}<turn|>\n<|turn>system\n<turn|>\n<|turn>model\n"
+ },
+ "t1_none_1": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "temperature": 1.0,
+   "top_k": 64,
+   "top_p": 0.95
+  }
+ },
+ "t1_empty_1": {
+  "messages": [
+   {
+    "role": "system",
+    "content": ""
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "temperature": 1.0,
+   "top_k": 64,
+   "top_p": 0.95
+  }
+ },
+ "t1_none_2": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "temperature": 1.0,
+   "top_k": 64,
+   "top_p": 0.95
+  }
+ },
+ "t1_empty_2": {
+  "messages": [
+   {
+    "role": "system",
+    "content": ""
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "temperature": 1.0,
+   "top_k": 64,
+   "top_p": 0.95
+  }
+ },
+ "t1_none_3": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "temperature": 1.0,
+   "top_k": 64,
+   "top_p": 0.95
+  }
+ },
+ "t1_empty_3": {
+  "messages": [
+   {
+    "role": "system",
+    "content": ""
+   },
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "options": {
+   "temperature": 1.0,
+   "top_k": 64,
+   "top_p": 0.95
+  }
+ },
+ "raw_thinking": {
+  "raw_prompt": "<bos><|turn>user\n{}<turn|>\n<|turn>model\n<|channel>thought\n",
+  "options": {
+   "num_predict": 600
+  }
+ },
+ "thinking": {
+  "messages": [
+   {
+    "role": "user",
+    "content": "{}"
+   }
+  ],
+  "think": true,
+  "options": {
+   "num_predict": 1500
+  }
+ }
+}

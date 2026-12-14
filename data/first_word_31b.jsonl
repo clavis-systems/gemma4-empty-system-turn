@@ -1,0 +1,120 @@
+{"question": "In what year was McDonald's founded?", "condition": "none", "first": {"McDonald": 0.9999}}
+{"question": "In what year was McDonald's founded?", "condition": "empty", "first": {"McDonald": 0.9999}}
+{"question": "In what year was FC Kuban Krasnodar founded?", "condition": "none", "first": {"FC": 0.9597, "Based": 0.0389, "Depending": 0.0009, "According": 0.0001}}
+{"question": "In what year was FC Kuban Krasnodar founded?", "condition": "empty", "first": {"FC": 0.9633, "Based": 0.0361, "Depending": 0.0002}}
+{"question": "In what year was IKEA founded?", "condition": "none", "first": {"I": 1.0}}
+{"question": "In what year was IKEA founded?", "condition": "empty", "first": {"I": 1.0}}
+{"question": "In what year was the University of Southern California founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the University of Southern California founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Cornell University founded?", "condition": "none", "first": {"Cornell": 1.0}}
+{"question": "In what year was Cornell University founded?", "condition": "empty", "first": {"Cornell": 1.0}}
+{"question": "In what year was World Economic Forum founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was World Economic Forum founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Audi AG founded?", "condition": "none", "first": {"Audi": 0.9839, "Depending": 0.0101, "While": 0.0043, "The": 0.0006, "Techn": 0.0005, "**": 0.0001, "Strict": 0.0001}}
+{"question": "In what year was Audi AG founded?", "condition": "empty", "first": {"Audi": 0.9854, "Depending": 0.0083, "While": 0.0043, "The": 0.0012, "It": 0.0002}}
+{"question": "In what year was Columbia University founded?", "condition": "none", "first": {"Columbia": 1.0}}
+{"question": "In what year was Columbia University founded?", "condition": "empty", "first": {"Columbia": 1.0}}
+{"question": "In what year was the Union of South American Nations founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Union of South American Nations founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Beşiktaş J.K. founded?", "condition": "none", "first": {"Be": 1.0}}
+{"question": "In what year was Beşiktaş J.K. founded?", "condition": "empty", "first": {"Be": 1.0}}
+{"question": "In what year was the University of Chicago founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the University of Chicago founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the Museo del Prado founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Museo del Prado founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was FIDE founded?", "condition": "none", "first": {"F": 1.0}}
+{"question": "In what year was FIDE founded?", "condition": "empty", "first": {"F": 1.0}}
+{"question": "In what year was Huawei founded?", "condition": "none", "first": {"Huawei": 1.0}}
+{"question": "In what year was Huawei founded?", "condition": "empty", "first": {"Huawei": 1.0}}
+{"question": "In what year was Mercedes-Benz founded?", "condition": "none", "first": {"Mercedes": 0.9705, "While": 0.0152, "The": 0.0083, "Depending": 0.0036, "It": 0.0007, "Because": 0.0004, "Determ": 0.0003, "Strict": 0.0003, "Techn": 0.0002, "Although": 0.0002}}
+{"question": "In what year was Mercedes-Benz founded?", "condition": "empty", "first": {"Mercedes": 0.9712, "While": 0.0135, "The": 0.0102, "Depending": 0.0027, "It": 0.0009, "Because": 0.0005, "Strict": 0.0002, "Techn": 0.0002, "Although": 0.0002, "Determ": 0.0001}}
+{"question": "In what year was the Organisation of Islamic Cooperation founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Organisation of Islamic Cooperation founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Tesla founded?", "condition": "none", "first": {"Tesla": 1.0}}
+{"question": "In what year was Tesla founded?", "condition": "empty", "first": {"Tesla": 1.0}}
+{"question": "In what year was KFC founded?", "condition": "none", "first": {"K": 0.9998, "Depending": 0.0002}}
+{"question": "In what year was KFC founded?", "condition": "empty", "first": {"K": 0.9996, "Depending": 0.0004}}
+{"question": "In what year was the United Nations Development Programme founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the United Nations Development Programme founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Confederation of African Football founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was Confederation of African Football founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Paris Saint-Germain FC founded?", "condition": "none", "first": {"Paris": 1.0}}
+{"question": "In what year was Paris Saint-Germain FC founded?", "condition": "empty", "first": {"Paris": 1.0}}
+{"question": "In what year was Athletic Club founded?", "condition": "none", "first": {"Ath": 0.9999}}
+{"question": "In what year was Athletic Club founded?", "condition": "empty", "first": {"Ath": 0.9999}}
+{"question": "In what year was AC Milan founded?", "condition": "none", "first": {"AC": 1.0}}
+{"question": "In what year was AC Milan founded?", "condition": "empty", "first": {"AC": 1.0}}
+{"question": "In what year was the Royal Society of London founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Royal Society of London founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the Council of Europe founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Council of Europe founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Federal University of Science and Innovation of Rio de Janeiro founded?", "condition": "none", "first": {"Based": 0.7034, "I": 0.2963}}
+{"question": "In what year was Federal University of Science and Innovation of Rio de Janeiro founded?", "condition": "empty", "first": {"I": 0.5162, "Based": 0.4836}}
+{"question": "In what year was Warner Bros. Entertainment founded?", "condition": "none", "first": {"Warner": 1.0}}
+{"question": "In what year was Warner Bros. Entertainment founded?", "condition": "empty", "first": {"Warner": 1.0}}
+{"question": "In what year was the University of Cambridge founded?", "condition": "none", "first": {"The": 0.936, "While": 0.0534, "Although": 0.005, "There": 0.005, "Unlike": 0.0004}}
+{"question": "In what year was the University of Cambridge founded?", "condition": "empty", "first": {"The": 0.9926, "While": 0.0048, "Although": 0.0013, "There": 0.0009, "Unlike": 0.0002}}
+{"question": "In what year was Manchester United F.C. founded?", "condition": "none", "first": {"Manchester": 1.0}}
+{"question": "In what year was Manchester United F.C. founded?", "condition": "empty", "first": {"Manchester": 1.0}}
+{"question": "In what year was the University of Glasgow founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the University of Glasgow founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the Dutch East India Company founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Dutch East India Company founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the European Central Bank founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the European Central Bank founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Uppsala University founded?", "condition": "none", "first": {"U": 1.0}}
+{"question": "In what year was Uppsala University founded?", "condition": "empty", "first": {"U": 1.0}}
+{"question": "In what year was the Temple Institute founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Temple Institute founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the University of Pula founded?", "condition": "none", "first": {"The": 0.9075, "Based": 0.0916, "I": 0.0004, "According": 0.0002, "Depending": 0.0002}}
+{"question": "In what year was the University of Pula founded?", "condition": "empty", "first": {"The": 0.7836, "Based": 0.2136, "I": 0.0024, "Depending": 0.0001, "According": 0.0001}}
+{"question": "In what year was the Union of European Football Associations founded?", "condition": "none", "first": {"The": 0.9999}}
+{"question": "In what year was the Union of European Football Associations founded?", "condition": "empty", "first": {"The": 0.9999}}
+{"question": "In what year was the University of Tübingen founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the University of Tübingen founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the University of Edinburgh founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the University of Edinburgh founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Nissan founded?", "condition": "none", "first": {"Nissan": 0.9985, "Depending": 0.0014}}
+{"question": "In what year was Nissan founded?", "condition": "empty", "first": {"Nissan": 0.9992, "Depending": 0.0007}}
+{"question": "In what year was Chelsea F.C. founded?", "condition": "none", "first": {"Chelsea": 1.0}}
+{"question": "In what year was Chelsea F.C. founded?", "condition": "empty", "first": {"Chelsea": 1.0}}
+{"question": "In what year was the Commonwealth of Independent States founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Commonwealth of Independent States founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Feyenoord Rotterdam founded?", "condition": "none", "first": {"F": 1.0}}
+{"question": "In what year was Feyenoord Rotterdam founded?", "condition": "empty", "first": {"F": 1.0}}
+{"question": "In what year was the World Food Programme founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the World Food Programme founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the Massachusetts Institute of Technology founded?", "condition": "none", "first": {"The": 0.9998, "Massachusetts": 0.0002}}
+{"question": "In what year was the Massachusetts Institute of Technology founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Bibliothèque nationale de France founded?", "condition": "none", "first": {"The": 0.9979, "It": 0.0006, "Because": 0.0006, "While": 0.0005, "Depending": 0.0004}}
+{"question": "In what year was Bibliothèque nationale de France founded?", "condition": "empty", "first": {"The": 0.9985, "It": 0.0005, "Depending": 0.0003, "While": 0.0003, "Because": 0.0002}}
+{"question": "In what year was Leipzig University founded?", "condition": "none", "first": {"Le": 1.0}}
+{"question": "In what year was Leipzig University founded?", "condition": "empty", "first": {"Le": 1.0}}
+{"question": "In what year was the Council of the European Union founded?", "condition": "none", "first": {"The": 0.9887, "Strict": 0.0076, "Techn": 0.0016, "Because": 0.0008, "Depending": 0.0005, "It": 0.0005, "While": 0.0002}}
+{"question": "In what year was the Council of the European Union founded?", "condition": "empty", "first": {"The": 0.9944, "Strict": 0.0035, "Techn": 0.0008, "It": 0.0005, "Because": 0.0003, "Depending": 0.0002, "While": 0.0001}}
+{"question": "In what year was the Non-Aligned Movement founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the Non-Aligned Movement founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was CONMEBOL founded?", "condition": "none", "first": {"CON": 1.0}}
+{"question": "In what year was CONMEBOL founded?", "condition": "empty", "first": {"CON": 1.0}}
+{"question": "In what year was Central European University founded?", "condition": "none", "first": {"Central": 1.0}}
+{"question": "In what year was Central European University founded?", "condition": "empty", "first": {"Central": 1.0}}
+{"question": "In what year was Amazon founded?", "condition": "none", "first": {"Amazon": 1.0}}
+{"question": "In what year was Amazon founded?", "condition": "empty", "first": {"Amazon": 1.0}}
+{"question": "In what year was Federal University of Bahia founded?", "condition": "none", "first": {"The": 0.9999}}
+{"question": "In what year was Federal University of Bahia founded?", "condition": "empty", "first": {"The": 0.9997, "Based": 0.0002}}
+{"question": "In what year was Genoa CFC founded?", "condition": "none", "first": {"G": 0.9994, "Based": 0.0003, "**": 0.0001}}
+{"question": "In what year was Genoa CFC founded?", "condition": "empty", "first": {"G": 0.9994, "Based": 0.0004}}
+{"question": "In what year was Atlético Madrid founded?", "condition": "none", "first": {"Atl": 1.0}}
+{"question": "In what year was Atlético Madrid founded?", "condition": "empty", "first": {"Atl": 1.0}}
+{"question": "In what year was the European Space Agency founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the European Space Agency founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was the United Nations General Assembly founded?", "condition": "none", "first": {"The": 1.0}}
+{"question": "In what year was the United Nations General Assembly founded?", "condition": "empty", "first": {"The": 1.0}}
+{"question": "In what year was Inter Milan founded?", "condition": "none", "first": {"Inter": 1.0}}
+{"question": "In what year was Inter Milan founded?", "condition": "empty", "first": {"Inter": 1.0}}
+{"question": "In what year was Indiana University Bloomington founded?", "condition": "none", "first": {"Indiana": 1.0}}
+{"question": "In what year was Indiana University Bloomington founded?", "condition": "empty", "first": {"Indiana": 1.0}}
+{"question": "In what year was Nestlé founded?", "condition": "none", "first": {"Nest": 1.0}}
+{"question": "In what year was Nestlé founded?", "condition": "empty", "first": {"Nest": 1.0}}
+{"question": "In what year was the European Commission founded?", "condition": "none", "first": {"The": 0.9999}}
+{"question": "In what year was the European Commission founded?", "condition": "empty", "first": {"The": 0.9998, "Depending": 0.0002}}

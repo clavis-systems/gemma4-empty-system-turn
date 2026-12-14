@@ -1,0 +1,6602 @@
+[
+{
+"id": "F001",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Facebook founded?",
+"year": 2004,
+"wikidata": "Q355"
+},
+{
+"id": "F002",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Google founded?",
+"year": 1998,
+"wikidata": "Q95"
+},
+{
+"id": "F003",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the World Bank founded?",
+"year": 1945,
+"wikidata": "Q7164"
+},
+{
+"id": "F004",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was McDonald's founded?",
+"year": 1940,
+"wikidata": "Q38076"
+},
+{
+"id": "F005",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was IMDb founded?",
+"year": 1990,
+"wikidata": "Q37312"
+},
+{
+"id": "F006",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the University of Cambridge founded?",
+"year": 1209,
+"wikidata": "Q35794"
+},
+{
+"id": "F007",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Juventus FC founded?",
+"year": 1897,
+"wikidata": "Q1422"
+},
+{
+"id": "F008",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Amazon founded?",
+"year": 1994,
+"wikidata": "Q3884"
+},
+{
+"id": "F009",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Mercedes-Benz founded?",
+"year": 1926,
+"wikidata": "Q36008"
+},
+{
+"id": "F010",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was SpaceX founded?",
+"year": 2002,
+"wikidata": "Q193701"
+},
+{
+"id": "F011",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Baskin-Robbins founded?",
+"year": 1945,
+"wikidata": "Q584601"
+},
+{
+"id": "F012",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Audi AG founded?",
+"year": 1909,
+"wikidata": "Q23317"
+},
+{
+"id": "F013",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Sony Group founded?",
+"year": 1946,
+"wikidata": "Q41187"
+},
+{
+"id": "F014",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Massachusetts Institute of Technology founded?",
+"year": 1861,
+"wikidata": "Q49108"
+},
+{
+"id": "F015",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Stanford University founded?",
+"year": 1885,
+"wikidata": "Q41506"
+},
+{
+"id": "F016",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Tesla founded?",
+"year": 2003,
+"wikidata": "Q478214"
+},
+{
+"id": "F017",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was HEC Paris founded?",
+"year": 1881,
+"wikidata": "Q273535"
+},
+{
+"id": "F018",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Lomonosov Moscow State University founded?",
+"year": 1755,
+"wikidata": "Q13164"
+},
+{
+"id": "F019",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was AFC Ajax founded?",
+"year": 1900,
+"wikidata": "Q81888"
+},
+{
+"id": "F020",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Yale University founded?",
+"year": 1701,
+"wikidata": "Q49112"
+},
+{
+"id": "F021",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Federal University of Minas Gerais founded?",
+"year": 1927,
+"wikidata": "Q132140"
+},
+{
+"id": "F022",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Grupo Televisa founded?",
+"year": 1973,
+"wikidata": "Q47099"
+},
+{
+"id": "F023",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Federal University of Bahia founded?",
+"year": 1946,
+"wikidata": "Q159102"
+},
+{
+"id": "F024",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Federal University of Science and Innovation of Rio de Janeiro founded?",
+"year": 1917,
+"wikidata": "Q756916"
+},
+{
+"id": "F025",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Intel founded?",
+"year": 1968,
+"wikidata": "Q248"
+},
+{
+"id": "F026",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Library of Congress founded?",
+"year": 1800,
+"wikidata": "Q131454"
+},
+{
+"id": "F027",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was State University of Minas Gerais founded?",
+"year": 1989,
+"wikidata": "Q2495760"
+},
+{
+"id": "F028",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the American Broadcasting Company founded?",
+"year": 1943,
+"wikidata": "Q169889"
+},
+{
+"id": "F029",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was IKEA founded?",
+"year": 1943,
+"wikidata": "Q54078"
+},
+{
+"id": "F030",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Instituto Federal da Bahia founded?",
+"year": 1910,
+"wikidata": "Q4842556"
+},
+{
+"id": "F031",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Warner Bros. Entertainment founded?",
+"year": 1923,
+"wikidata": "Q126399"
+},
+{
+"id": "F032",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Princeton University founded?",
+"year": 1746,
+"wikidata": "Q21578"
+},
+{
+"id": "F033",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was CBS founded?",
+"year": 1927,
+"wikidata": "Q43380"
+},
+{
+"id": "F034",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Ferrari founded?",
+"year": 1947,
+"wikidata": "Q27586"
+},
+{
+"id": "F035",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was KFC founded?",
+"year": 1930,
+"wikidata": "Q524757"
+},
+{
+"id": "F036",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Columbia University founded?",
+"year": 1754,
+"wikidata": "Q49088"
+},
+{
+"id": "F037",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Cornell University founded?",
+"year": 1865,
+"wikidata": "Q49115"
+},
+{
+"id": "F038",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Huawei founded?",
+"year": 1987,
+"wikidata": "Q160120"
+},
+{
+"id": "F039",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Pontifícia Universidade Católica de Minas Gerais founded?",
+"year": 1958,
+"wikidata": "Q923610"
+},
+{
+"id": "F040",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Universidade Federal do Recôncavo da Bahia founded?",
+"year": 2005,
+"wikidata": "Q6614109"
+},
+{
+"id": "F041",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the East India Company founded?",
+"year": 1600,
+"wikidata": "Q83164"
+},
+{
+"id": "F042",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was NBC founded?",
+"year": 1926,
+"wikidata": "Q13974"
+},
+{
+"id": "F043",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Pixar founded?",
+"year": 1986,
+"wikidata": "Q127552"
+},
+{
+"id": "F044",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Universal Pictures founded?",
+"year": 1912,
+"wikidata": "Q168383"
+},
+{
+"id": "F045",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Yamaha Motor Company founded?",
+"year": 1955,
+"wikidata": "Q158888"
+},
+{
+"id": "F046",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Starbucks founded?",
+"year": 1971,
+"wikidata": "Q37158"
+},
+{
+"id": "F047",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Bibliothèque nationale de France founded?",
+"year": 1994,
+"wikidata": "Q193563"
+},
+{
+"id": "F048",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Fox Broadcasting Company founded?",
+"year": 1986,
+"wikidata": "Q166419"
+},
+{
+"id": "F049",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Metropolitan Museum of Art founded?",
+"year": 1870,
+"wikidata": "Q160236"
+},
+{
+"id": "F050",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Nestlé founded?",
+"year": 1866,
+"wikidata": "Q160746"
+},
+{
+"id": "F051",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Dutch East India Company founded?",
+"year": 1602,
+"wikidata": "Q159766"
+},
+{
+"id": "F052",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Porsche founded?",
+"year": 1931,
+"wikidata": "Q40993"
+},
+{
+"id": "F053",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the Royal Society of London founded?",
+"year": 1660,
+"wikidata": "Q123885"
+},
+{
+"id": "F054",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was the University of Edinburgh founded?",
+"year": 1583,
+"wikidata": "Q160302"
+},
+{
+"id": "F055",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was General Motors founded?",
+"year": 1908,
+"wikidata": "Q81965"
+},
+{
+"id": "F056",
+"set": "famous",
+"kind": "company or league",
+"question": "In what year was Nissan founded?",
+"year": 1933,
+"wikidata": "Q20165"
+},
+{
+"id": "F057",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Vienna founded?",
+"year": 1365,
+"wikidata": "Q165980"
+},
+{
+"id": "F058",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Hebrew University of Jerusalem founded?",
+"year": 1918,
+"wikidata": "Q174158"
+},
+{
+"id": "F059",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of California, Berkeley founded?",
+"year": 1868,
+"wikidata": "Q168756"
+},
+{
+"id": "F060",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Chicago founded?",
+"year": 1890,
+"wikidata": "Q131252"
+},
+{
+"id": "F061",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of London founded?",
+"year": 1836,
+"wikidata": "Q170027"
+},
+{
+"id": "F062",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Michigan founded?",
+"year": 1817,
+"wikidata": "Q230492"
+},
+{
+"id": "F063",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Pennsylvania founded?",
+"year": 1740,
+"wikidata": "Q49117"
+},
+{
+"id": "F064",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Tübingen founded?",
+"year": 1477,
+"wikidata": "Q153978"
+},
+{
+"id": "F065",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the California Institute of Technology founded?",
+"year": 1891,
+"wikidata": "Q161562"
+},
+{
+"id": "F066",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Heidelberg University founded?",
+"year": 1386,
+"wikidata": "Q151510"
+},
+{
+"id": "F067",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Tokyo founded?",
+"year": 1877,
+"wikidata": "Q7842"
+},
+{
+"id": "F068",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Charles University founded?",
+"year": 1348,
+"wikidata": "Q31519"
+},
+{
+"id": "F069",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of California, Los Angeles founded?",
+"year": 1919,
+"wikidata": "Q174710"
+},
+{
+"id": "F070",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Göttingen founded?",
+"year": 1734,
+"wikidata": "Q152838"
+},
+{
+"id": "F071",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Toronto founded?",
+"year": 1827,
+"wikidata": "Q180865"
+},
+{
+"id": "F072",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Universidade Federal de Goiás founded?",
+"year": 1960,
+"wikidata": "Q7894375"
+},
+{
+"id": "F073",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Humboldt-Universität zu Berlin founded?",
+"year": 1809,
+"wikidata": "Q152087"
+},
+{
+"id": "F074",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Johns Hopkins University founded?",
+"year": 1876,
+"wikidata": "Q193727"
+},
+{
+"id": "F075",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Leiden University founded?",
+"year": 1575,
+"wikidata": "Q156598"
+},
+{
+"id": "F076",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Peking University founded?",
+"year": 1898,
+"wikidata": "Q16952"
+},
+{
+"id": "F077",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Versailles Saint-Quentin-en-Yvelines founded?",
+"year": 1991,
+"wikidata": "Q186638"
+},
+{
+"id": "F078",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of the Bío-Bío founded?",
+"year": 1947,
+"wikidata": "Q38779"
+},
+{
+"id": "F079",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Paris-Saclay University founded?",
+"year": 2019,
+"wikidata": "Q109409389"
+},
+{
+"id": "F080",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Brown University founded?",
+"year": 1765,
+"wikidata": "Q49114"
+},
+{
+"id": "F081",
+"set": "famous",
+"kind": "university",
+"question": "In what year was LMU Munich founded?",
+"year": 1472,
+"wikidata": "Q55044"
+},
+{
+"id": "F082",
+"set": "famous",
+"kind": "university",
+"question": "In what year was London School of Economics and Political Science founded?",
+"year": 1895,
+"wikidata": "Q174570"
+},
+{
+"id": "F083",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Duke University founded?",
+"year": 1838,
+"wikidata": "Q168751"
+},
+{
+"id": "F084",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Jagiellonian University founded?",
+"year": 1364,
+"wikidata": "Q189441"
+},
+{
+"id": "F085",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Uppsala University founded?",
+"year": 1477,
+"wikidata": "Q185246"
+},
+{
+"id": "F086",
+"set": "famous",
+"kind": "university",
+"question": "In what year was ETH Zurich founded?",
+"year": 1855,
+"wikidata": "Q11942"
+},
+{
+"id": "F087",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Boston University founded?",
+"year": 1869,
+"wikidata": "Q49110"
+},
+{
+"id": "F088",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Glasgow founded?",
+"year": 1451,
+"wikidata": "Q192775"
+},
+{
+"id": "F089",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Sapienza University of Rome founded?",
+"year": 1303,
+"wikidata": "Q209344"
+},
+{
+"id": "F090",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Tsinghua University founded?",
+"year": 1911,
+"wikidata": "Q16955"
+},
+{
+"id": "F091",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Baku State University founded?",
+"year": 1919,
+"wikidata": "Q1633799"
+},
+{
+"id": "F092",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Leipzig University founded?",
+"year": 1409,
+"wikidata": "Q154804"
+},
+{
+"id": "F093",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of California founded?",
+"year": 1868,
+"wikidata": "Q184478"
+},
+{
+"id": "F094",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Pula founded?",
+"year": 2006,
+"wikidata": "Q633782"
+},
+{
+"id": "F095",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Indiana University Bloomington founded?",
+"year": 1820,
+"wikidata": "Q1079140"
+},
+{
+"id": "F096",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Paris Institute of Political Studies founded?",
+"year": 1872,
+"wikidata": "Q859363"
+},
+{
+"id": "F097",
+"set": "famous",
+"kind": "university",
+"question": "In what year was Central European University founded?",
+"year": 1991,
+"wikidata": "Q757391"
+},
+{
+"id": "F098",
+"set": "famous",
+"kind": "university",
+"question": "In what year was McGill University founded?",
+"year": 1821,
+"wikidata": "Q201492"
+},
+{
+"id": "F099",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Helsinki founded?",
+"year": 1640,
+"wikidata": "Q28695"
+},
+{
+"id": "F100",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Oslo founded?",
+"year": 1811,
+"wikidata": "Q486156"
+},
+{
+"id": "F101",
+"set": "famous",
+"kind": "university",
+"question": "In what year was the University of Southern California founded?",
+"year": 1880,
+"wikidata": "Q4614"
+},
+{
+"id": "F102",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was FC Barcelona founded?",
+"year": 1899,
+"wikidata": "Q7156"
+},
+{
+"id": "F103",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Real Madrid Club de Fútbol founded?",
+"year": 1902,
+"wikidata": "Q8682"
+},
+{
+"id": "F104",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Manchester United F.C. founded?",
+"year": 1878,
+"wikidata": "Q18656"
+},
+{
+"id": "F105",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Liverpool F.C. founded?",
+"year": 1892,
+"wikidata": "Q1130849"
+},
+{
+"id": "F106",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was AC Milan founded?",
+"year": 1899,
+"wikidata": "Q1543"
+},
+{
+"id": "F107",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Chelsea F.C. founded?",
+"year": 1905,
+"wikidata": "Q9616"
+},
+{
+"id": "F108",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Arsenal F.C. founded?",
+"year": 1886,
+"wikidata": "Q9617"
+},
+{
+"id": "F109",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Coritiba F.C. founded?",
+"year": 1909,
+"wikidata": "Q478317"
+},
+{
+"id": "F110",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was FC Bayern Munich founded?",
+"year": 1900,
+"wikidata": "Q15789"
+},
+{
+"id": "F111",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Inter Milan founded?",
+"year": 1908,
+"wikidata": "Q631"
+},
+{
+"id": "F112",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Manchester City F.C. founded?",
+"year": 1894,
+"wikidata": "Q50602"
+},
+{
+"id": "F113",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Atlético Madrid founded?",
+"year": 1903,
+"wikidata": "Q8701"
+},
+{
+"id": "F114",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was AS Roma founded?",
+"year": 1927,
+"wikidata": "Q2739"
+},
+{
+"id": "F115",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Paris Saint-Germain FC founded?",
+"year": 1970,
+"wikidata": "Q483020"
+},
+{
+"id": "F116",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was S.C. Corinthians Paulista founded?",
+"year": 1910,
+"wikidata": "Q35933"
+},
+{
+"id": "F117",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Aston Villa F.C. founded?",
+"year": 1874,
+"wikidata": "Q18711"
+},
+{
+"id": "F118",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Eintracht Frankfurt founded?",
+"year": 1899,
+"wikidata": "Q38245"
+},
+{
+"id": "F119",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Everton F.C. founded?",
+"year": 1878,
+"wikidata": "Q5794"
+},
+{
+"id": "F120",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Tottenham Hotspur F.C. founded?",
+"year": 1882,
+"wikidata": "Q18741"
+},
+{
+"id": "F121",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was FC Kuban Krasnodar founded?",
+"year": 1928,
+"wikidata": "Q29103"
+},
+{
+"id": "F122",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was SS Lazio founded?",
+"year": 1900,
+"wikidata": "Q2609"
+},
+{
+"id": "F123",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Borussia Dortmund founded?",
+"year": 1909,
+"wikidata": "Q41420"
+},
+{
+"id": "F124",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Newcastle United F.C. founded?",
+"year": 1892,
+"wikidata": "Q18716"
+},
+{
+"id": "F125",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Leicester City F.C. founded?",
+"year": 1884,
+"wikidata": "Q19481"
+},
+{
+"id": "F126",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was São Paulo FC founded?",
+"year": 1930,
+"wikidata": "Q38568"
+},
+{
+"id": "F127",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was FC Porto founded?",
+"year": 1893,
+"wikidata": "Q128446"
+},
+{
+"id": "F128",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Fenerbahçe Istanbul founded?",
+"year": 1907,
+"wikidata": "Q6601875"
+},
+{
+"id": "F129",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Galatasaray S.K. founded?",
+"year": 1905,
+"wikidata": "Q495299"
+},
+{
+"id": "F130",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Valencia CF founded?",
+"year": 1919,
+"wikidata": "Q10333"
+},
+{
+"id": "F131",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Club Social y Deportivo Colo-Colo founded?",
+"year": 1925,
+"wikidata": "Q207373"
+},
+{
+"id": "F132",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was S.L. Benfica founded?",
+"year": 1904,
+"wikidata": "Q131499"
+},
+{
+"id": "F133",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Clube de Regatas do Flamengo founded?",
+"year": 1895,
+"wikidata": "Q17479"
+},
+{
+"id": "F134",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Nea Salamis Famagusta FC founded?",
+"year": 1948,
+"wikidata": "Q714581"
+},
+{
+"id": "F135",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Athletic Club founded?",
+"year": 1898,
+"wikidata": "Q8687"
+},
+{
+"id": "F136",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Genoa CFC founded?",
+"year": 1893,
+"wikidata": "Q2074"
+},
+{
+"id": "F137",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Persepolis F.C. founded?",
+"year": 1963,
+"wikidata": "Q242260"
+},
+{
+"id": "F138",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was VfB Stuttgart founded?",
+"year": 1893,
+"wikidata": "Q4512"
+},
+{
+"id": "F139",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Beşiktaş J.K. founded?",
+"year": 1903,
+"wikidata": "Q172567"
+},
+{
+"id": "F140",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Leeds United F.C. founded?",
+"year": 1919,
+"wikidata": "Q1128631"
+},
+{
+"id": "F141",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was West Ham United F.C. founded?",
+"year": 1895,
+"wikidata": "Q18747"
+},
+{
+"id": "F142",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Borussia Mönchengladbach founded?",
+"year": 1900,
+"wikidata": "Q101959"
+},
+{
+"id": "F143",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Feyenoord Rotterdam founded?",
+"year": 1908,
+"wikidata": "Q134241"
+},
+{
+"id": "F144",
+"set": "famous",
+"kind": "sports club",
+"question": "In what year was Olympique de Marseille founded?",
+"year": 1899,
+"wikidata": "Q132885"
+},
+{
+"id": "F145",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the European Union founded?",
+"year": 1993,
+"wikidata": "Q458"
+},
+{
+"id": "F146",
+"set": "famous",
+"kind": "other",
+"question": "In what year was UNESCO founded?",
+"year": 1945,
+"wikidata": "Q7809"
+},
+{
+"id": "F147",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the African Union founded?",
+"year": 1999,
+"wikidata": "Q7159"
+},
+{
+"id": "F148",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Louvre Museum founded?",
+"year": 1793,
+"wikidata": "Q19675"
+},
+{
+"id": "F149",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Commonwealth of Nations founded?",
+"year": 1931,
+"wikidata": "Q7785"
+},
+{
+"id": "F150",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Arab League founded?",
+"year": 1945,
+"wikidata": "Q7172"
+},
+{
+"id": "F151",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Organization of the Petroleum Exporting Countries founded?",
+"year": 1960,
+"wikidata": "Q7795"
+},
+{
+"id": "F152",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Commonwealth of Independent States founded?",
+"year": 1991,
+"wikidata": "Q7779"
+},
+{
+"id": "F153",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the United Nations Security Council founded?",
+"year": 1945,
+"wikidata": "Q37470"
+},
+{
+"id": "F154",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Council of Europe founded?",
+"year": 1949,
+"wikidata": "Q8908"
+},
+{
+"id": "F155",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Union of European Football Associations founded?",
+"year": 1954,
+"wikidata": "Q35572"
+},
+{
+"id": "F156",
+"set": "famous",
+"kind": "other",
+"question": "In what year was Benelux founded?",
+"year": 1944,
+"wikidata": "Q13116"
+},
+{
+"id": "F157",
+"set": "famous",
+"kind": "other",
+"question": "In what year was Musée d'Orsay founded?",
+"year": 1986,
+"wikidata": "Q23402"
+},
+{
+"id": "F158",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the European Space Agency founded?",
+"year": 1975,
+"wikidata": "Q42262"
+},
+{
+"id": "F159",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the United Nations General Assembly founded?",
+"year": 1945,
+"wikidata": "Q47423"
+},
+{
+"id": "F160",
+"set": "famous",
+"kind": "other",
+"question": "In what year was Warsaw Pact founded?",
+"year": 1955,
+"wikidata": "Q41644"
+},
+{
+"id": "F161",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the British Museum founded?",
+"year": 1753,
+"wikidata": "Q6373"
+},
+{
+"id": "F162",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Food and Agriculture Organization of the United Nations founded?",
+"year": 1945,
+"wikidata": "Q82151"
+},
+{
+"id": "F163",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Interpol founded?",
+"year": 1923,
+"wikidata": "Q8475"
+},
+{
+"id": "F164",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the European Commission founded?",
+"year": 1958,
+"wikidata": "Q8880"
+},
+{
+"id": "F165",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Non-Aligned Movement founded?",
+"year": 1955,
+"wikidata": "Q83201"
+},
+{
+"id": "F166",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Organization for Security and Co-operation in Europe founded?",
+"year": 1975,
+"wikidata": "Q81299"
+},
+{
+"id": "F167",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Shanghai Cooperation Organisation founded?",
+"year": 2001,
+"wikidata": "Q485207"
+},
+{
+"id": "F168",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Asian Football Confederation founded?",
+"year": 1954,
+"wikidata": "Q83276"
+},
+{
+"id": "F169",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the European Council founded?",
+"year": 1974,
+"wikidata": "Q8886"
+},
+{
+"id": "F170",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Asia-Pacific Economic Cooperation founded?",
+"year": 1989,
+"wikidata": "Q170481"
+},
+{
+"id": "F171",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Israel Museum founded?",
+"year": 1965,
+"wikidata": "Q46815"
+},
+{
+"id": "F172",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Organisation of Islamic Cooperation founded?",
+"year": 1969,
+"wikidata": "Q47543"
+},
+{
+"id": "F173",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the European Central Bank founded?",
+"year": 1998,
+"wikidata": "Q8901"
+},
+{
+"id": "F174",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the European Court of Human Rights founded?",
+"year": 1959,
+"wikidata": "Q122880"
+},
+{
+"id": "F175",
+"set": "famous",
+"kind": "other",
+"question": "In what year was Médecins Sans Frontières founded?",
+"year": 1971,
+"wikidata": "Q49330"
+},
+{
+"id": "F176",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Hermitage Museum founded?",
+"year": 1764,
+"wikidata": "Q132783"
+},
+{
+"id": "F177",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Office of the United Nations High Commissioner for Refugees founded?",
+"year": 1950,
+"wikidata": "Q132551"
+},
+{
+"id": "F178",
+"set": "famous",
+"kind": "other",
+"question": "In what year was World Economic Forum founded?",
+"year": 1971,
+"wikidata": "Q170418"
+},
+{
+"id": "F179",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Council of the European Union founded?",
+"year": 1957,
+"wikidata": "Q8896"
+},
+{
+"id": "F180",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the World Food Programme founded?",
+"year": 1961,
+"wikidata": "Q204344"
+},
+{
+"id": "F181",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the World Meteorological Organization founded?",
+"year": 1950,
+"wikidata": "Q170424"
+},
+{
+"id": "F182",
+"set": "famous",
+"kind": "other",
+"question": "In what year was CONCACAF founded?",
+"year": 1961,
+"wikidata": "Q160549"
+},
+{
+"id": "F183",
+"set": "famous",
+"kind": "other",
+"question": "In what year was CONMEBOL founded?",
+"year": 1916,
+"wikidata": "Q58733"
+},
+{
+"id": "F184",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Intergovernmental Panel on Climate Change founded?",
+"year": 1958,
+"wikidata": "Q171183"
+},
+{
+"id": "F185",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Museo del Prado founded?",
+"year": 1819,
+"wikidata": "Q160112"
+},
+{
+"id": "F186",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the United Nations Development Programme founded?",
+"year": 1965,
+"wikidata": "Q161718"
+},
+{
+"id": "F187",
+"set": "famous",
+"kind": "other",
+"question": "In what year was Confederation of African Football founded?",
+"year": 1957,
+"wikidata": "Q168360"
+},
+{
+"id": "F188",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the German Confederation founded?",
+"year": 1815,
+"wikidata": "Q151624"
+},
+{
+"id": "F189",
+"set": "famous",
+"kind": "other",
+"question": "In what year was FIDE founded?",
+"year": 1924,
+"wikidata": "Q102178"
+},
+{
+"id": "F190",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the United Nations Economic and Social Council founded?",
+"year": 1945,
+"wikidata": "Q170075"
+},
+{
+"id": "F191",
+"set": "famous",
+"kind": "other",
+"question": "In what year was French Indochina founded?",
+"year": 1887,
+"wikidata": "Q185682"
+},
+{
+"id": "F192",
+"set": "famous",
+"kind": "other",
+"question": "In what year was Habsburg monarchy founded?",
+"year": 1526,
+"wikidata": "Q153136"
+},
+{
+"id": "F193",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Temple Institute founded?",
+"year": 1987,
+"wikidata": "Q2909160"
+},
+{
+"id": "F194",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Union of South American Nations founded?",
+"year": 2008,
+"wikidata": "Q4230"
+},
+{
+"id": "F195",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the United Nations Secretariat founded?",
+"year": 1945,
+"wikidata": "Q220563"
+},
+{
+"id": "F196",
+"set": "famous",
+"kind": "other",
+"question": "In what year was the Asian Development Bank founded?",
+"year": 1966,
+"wikidata": "Q188822"
+},
+{
+"id": "N001",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Premier League founded?",
+"year": 1992,
+"wikidata": "Q9448"
+},
+{
+"id": "N002",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was La Liga founded?",
+"year": 1929,
+"wikidata": "Q324867"
+},
+{
+"id": "N003",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Donkervoort founded?",
+"year": 1978,
+"wikidata": "Q27571"
+},
+{
+"id": "N004",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Reuters founded?",
+"year": 1851,
+"wikidata": "Q130879"
+},
+{
+"id": "N005",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was WWE founded?",
+"year": 1952,
+"wikidata": "Q35339"
+},
+{
+"id": "N006",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Nike founded?",
+"year": 1964,
+"wikidata": "Q483915"
+},
+{
+"id": "N007",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Turkish Airlines founded?",
+"year": 1933,
+"wikidata": "Q4548"
+},
+{
+"id": "N008",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Fiat founded?",
+"year": 1899,
+"wikidata": "Q27597"
+},
+{
+"id": "N009",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the French Civil Aviation University founded?",
+"year": 1949,
+"wikidata": "Q174335"
+},
+{
+"id": "N010",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Meta Platforms founded?",
+"year": 2004,
+"wikidata": "Q380"
+},
+{
+"id": "N011",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Opel founded?",
+"year": 1862,
+"wikidata": "Q40966"
+},
+{
+"id": "N012",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Paramount Pictures founded?",
+"year": 1912,
+"wikidata": "Q159846"
+},
+{
+"id": "N013",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Xiaomi founded?",
+"year": 2010,
+"wikidata": "Q1636958"
+},
+{
+"id": "N014",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Adobe founded?",
+"year": 1982,
+"wikidata": "Q11463"
+},
+{
+"id": "N015",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was HBO founded?",
+"year": 1972,
+"wikidata": "Q23633"
+},
+{
+"id": "N016",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Internet Archive founded?",
+"year": 1996,
+"wikidata": "Q461"
+},
+{
+"id": "N017",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Lamborghini founded?",
+"year": 1948,
+"wikidata": "Q35886"
+},
+{
+"id": "N018",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Nvidia founded?",
+"year": 1993,
+"wikidata": "Q182477"
+},
+{
+"id": "N019",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Chevrolet founded?",
+"year": 1911,
+"wikidata": "Q29570"
+},
+{
+"id": "N020",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Hewlett-Packard founded?",
+"year": 1939,
+"wikidata": "Q80978"
+},
+{
+"id": "N021",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was DC Comics founded?",
+"year": 1977,
+"wikidata": "Q2924461"
+},
+{
+"id": "N022",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was TV Azteca founded?",
+"year": 1993,
+"wikidata": "Q1281055"
+},
+{
+"id": "N023",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was British Airways founded?",
+"year": 1919,
+"wikidata": "Q8766"
+},
+{
+"id": "N024",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Associated Press founded?",
+"year": 1846,
+"wikidata": "Q40469"
+},
+{
+"id": "N025",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Disney Channel founded?",
+"year": 1983,
+"wikidata": "Q178837"
+},
+{
+"id": "N026",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Lenovo founded?",
+"year": 1984,
+"wikidata": "Q14799"
+},
+{
+"id": "N027",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Studio Ghibli founded?",
+"year": 1985,
+"wikidata": "Q182950"
+},
+{
+"id": "N028",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Suzuki Motor Corporation founded?",
+"year": 1909,
+"wikidata": "Q181642"
+},
+{
+"id": "N029",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was VietJet Air founded?",
+"year": 2012,
+"wikidata": "Q853878"
+},
+{
+"id": "N030",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Mazda founded?",
+"year": 1920,
+"wikidata": "Q35996"
+},
+{
+"id": "N031",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Institut Polytechnique des Sciences Avancées founded?",
+"year": 1961,
+"wikidata": "Q183213"
+},
+{
+"id": "N032",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Project Gutenberg founded?",
+"year": 1971,
+"wikidata": "Q22673"
+},
+{
+"id": "N033",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Kia founded?",
+"year": 1944,
+"wikidata": "Q35349"
+},
+{
+"id": "N034",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was AMD founded?",
+"year": 1969,
+"wikidata": "Q128896"
+},
+{
+"id": "N035",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Académie Française founded?",
+"year": 1635,
+"wikidata": "Q161806"
+},
+{
+"id": "N036",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Billboard founded?",
+"year": 1894,
+"wikidata": "Q485240"
+},
+{
+"id": "N037",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Oracle Corporation founded?",
+"year": 1977,
+"wikidata": "Q19900"
+},
+{
+"id": "N038",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Panasonic Holdings Corporation founded?",
+"year": 1918,
+"wikidata": "Q53247"
+},
+{
+"id": "N039",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Siemens founded?",
+"year": 1847,
+"wikidata": "Q81230"
+},
+{
+"id": "N040",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was United Airlines founded?",
+"year": 1926,
+"wikidata": "Q174769"
+},
+{
+"id": "N041",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Alfa Romeo founded?",
+"year": 1910,
+"wikidata": "Q26921"
+},
+{
+"id": "N042",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the British Library founded?",
+"year": 1973,
+"wikidata": "Q23308"
+},
+{
+"id": "N043",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Gazprom founded?",
+"year": 1989,
+"wikidata": "Q102673"
+},
+{
+"id": "N044",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Koninklijke Philips NV founded?",
+"year": 1891,
+"wikidata": "Q170416"
+},
+{
+"id": "N045",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was LG Group founded?",
+"year": 1947,
+"wikidata": "Q136778"
+},
+{
+"id": "N046",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Motorola founded?",
+"year": 1928,
+"wikidata": "Q259011"
+},
+{
+"id": "N047",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Citroën founded?",
+"year": 1919,
+"wikidata": "Q6746"
+},
+{
+"id": "N048",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Federal Reserve System founded?",
+"year": 1913,
+"wikidata": "Q53536"
+},
+{
+"id": "N049",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Hyundai Motor Company founded?",
+"year": 1967,
+"wikidata": "Q55931"
+},
+{
+"id": "N050",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Metro-Goldwyn-Mayer founded?",
+"year": 1924,
+"wikidata": "Q179200"
+},
+{
+"id": "N051",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was OCLC, Inc. founded?",
+"year": 1967,
+"wikidata": "Q190593"
+},
+{
+"id": "N052",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was École polytechnique founded?",
+"year": 1794,
+"wikidata": "Q273626"
+},
+{
+"id": "N053",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Alphabet Inc. founded?",
+"year": 2015,
+"wikidata": "Q20800404"
+},
+{
+"id": "N054",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Bolshoi Theatre founded?",
+"year": 1776,
+"wikidata": "Q138908"
+},
+{
+"id": "N055",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Columbia Pictures founded?",
+"year": 1918,
+"wikidata": "Q186941"
+},
+{
+"id": "N056",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was GMA Network, Inc. founded?",
+"year": 1950,
+"wikidata": "Q15548065"
+},
+{
+"id": "N057",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was KLM founded?",
+"year": 1919,
+"wikidata": "Q181912"
+},
+{
+"id": "N058",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Pfizer founded?",
+"year": 1849,
+"wikidata": "Q206921"
+},
+{
+"id": "N059",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Rotten Tomatoes founded?",
+"year": 1998,
+"wikidata": "Q105584"
+},
+{
+"id": "N060",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Shell founded?",
+"year": 1890,
+"wikidata": "Q154950"
+},
+{
+"id": "N061",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Valve Corporation founded?",
+"year": 1996,
+"wikidata": "Q193559"
+},
+{
+"id": "N062",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Aeroflot founded?",
+"year": 1923,
+"wikidata": "Q58707"
+},
+{
+"id": "N063",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Gucci founded?",
+"year": 1921,
+"wikidata": "Q178516"
+},
+{
+"id": "N064",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Korean Broadcasting System founded?",
+"year": 1973,
+"wikidata": "Q498825"
+},
+{
+"id": "N065",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Ryanair founded?",
+"year": 1985,
+"wikidata": "Q170614"
+},
+{
+"id": "N066",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Emirates founded?",
+"year": 1985,
+"wikidata": "Q180432"
+},
+{
+"id": "N067",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Roscosmos State Corporation founded?",
+"year": 1992,
+"wikidata": "Q190795"
+},
+{
+"id": "N068",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Sun Microsystems founded?",
+"year": 1982,
+"wikidata": "Q14647"
+},
+{
+"id": "N069",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was AB Volvo founded?",
+"year": 1927,
+"wikidata": "Q163810"
+},
+{
+"id": "N070",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Alexa Internet founded?",
+"year": 1996,
+"wikidata": "Q230051"
+},
+{
+"id": "N071",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Japan Aerospace Exploration Agency founded?",
+"year": 2003,
+"wikidata": "Q179103"
+},
+{
+"id": "N072",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Norwegian Air Shuttle founded?",
+"year": 1993,
+"wikidata": "Q215392"
+},
+{
+"id": "N073",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Uber founded?",
+"year": 2009,
+"wikidata": "Q780442"
+},
+{
+"id": "N074",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was ASUS founded?",
+"year": 1989,
+"wikidata": "Q152864"
+},
+{
+"id": "N075",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Togg founded?",
+"year": 2018,
+"wikidata": "Q6039733"
+},
+{
+"id": "N076",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Baidu founded?",
+"year": 2000,
+"wikidata": "Q14772"
+},
+{
+"id": "N077",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Bamboo Airways founded?",
+"year": 2018,
+"wikidata": "Q51779763"
+},
+{
+"id": "N078",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Canon Inc. founded?",
+"year": 1937,
+"wikidata": "Q62621"
+},
+{
+"id": "N079",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Collège de France founded?",
+"year": 1530,
+"wikidata": "Q202660"
+},
+{
+"id": "N080",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Electronic Arts founded?",
+"year": 1982,
+"wikidata": "Q173941"
+},
+{
+"id": "N081",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was ExxonMobil founded?",
+"year": 1882,
+"wikidata": "Q156238"
+},
+{
+"id": "N082",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the École Normale Supérieure founded?",
+"year": 1794,
+"wikidata": "Q83259"
+},
+{
+"id": "N083",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Deutsche Bank founded?",
+"year": 1870,
+"wikidata": "Q66048"
+},
+{
+"id": "N084",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Fox News founded?",
+"year": 1996,
+"wikidata": "Q186068"
+},
+{
+"id": "N085",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was H&M founded?",
+"year": 1947,
+"wikidata": "Q188326"
+},
+{
+"id": "N086",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was JSTOR founded?",
+"year": 1995,
+"wikidata": "Q1420342"
+},
+{
+"id": "N087",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Lockheed Martin founded?",
+"year": 1995,
+"wikidata": "Q7240"
+},
+{
+"id": "N088",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Puma founded?",
+"year": 1948,
+"wikidata": "Q157064"
+},
+{
+"id": "N089",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Radio Free Europe/Radio Liberty founded?",
+"year": 1949,
+"wikidata": "Q485500"
+},
+{
+"id": "N090",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Rijksmuseum founded?",
+"year": 1800,
+"wikidata": "Q190804"
+},
+{
+"id": "N091",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the World Wide Web Consortium founded?",
+"year": 1994,
+"wikidata": "Q37033"
+},
+{
+"id": "N092",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Air Canada founded?",
+"year": 1937,
+"wikidata": "Q185339"
+},
+{
+"id": "N093",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Institute of Electrical and Electronics Engineers founded?",
+"year": 1963,
+"wikidata": "Q131566"
+},
+{
+"id": "N094",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Jaguar Cars founded?",
+"year": 1934,
+"wikidata": "Q30055"
+},
+{
+"id": "N095",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Major League Baseball founded?",
+"year": 1903,
+"wikidata": "Q1163715"
+},
+{
+"id": "N096",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Seoul Broadcasting System founded?",
+"year": 1990,
+"wikidata": "Q928831"
+},
+{
+"id": "N097",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was University College London founded?",
+"year": 1826,
+"wikidata": "Q193196"
+},
+{
+"id": "N098",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Cadillac founded?",
+"year": 1902,
+"wikidata": "Q27436"
+},
+{
+"id": "N099",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Malaysia Airlines founded?",
+"year": 1972,
+"wikidata": "Q308952"
+},
+{
+"id": "N100",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Coursera founded?",
+"year": 2012,
+"wikidata": "Q499962"
+},
+{
+"id": "N101",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was GMM Grammy founded?",
+"year": 1983,
+"wikidata": "Q4923294"
+},
+{
+"id": "N102",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was HTC founded?",
+"year": 1997,
+"wikidata": "Q186012"
+},
+{
+"id": "N103",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Jeep founded?",
+"year": 1941,
+"wikidata": "Q30113"
+},
+{
+"id": "N104",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was Land Rover founded?",
+"year": 1978,
+"wikidata": "Q35907"
+},
+{
+"id": "N105",
+"set": "new",
+"kind": "company or league",
+"question": "In what year was the Museum of Modern Art founded?",
+"year": 1929,
+"wikidata": "Q188740"
+},
+{
+"id": "N106",
+"set": "new",
+"kind": "university",
+"question": "In what year was Lund University founded?",
+"year": 1666,
+"wikidata": "Q218506"
+},
+{
+"id": "N107",
+"set": "new",
+"kind": "university",
+"question": "In what year was the Technical University of Munich founded?",
+"year": 1868,
+"wikidata": "Q157808"
+},
+{
+"id": "N108",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Calcutta founded?",
+"year": 1857,
+"wikidata": "Q1145306"
+},
+{
+"id": "N109",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Salamanca founded?",
+"year": 1218,
+"wikidata": "Q308963"
+},
+{
+"id": "N110",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Virginia founded?",
+"year": 1819,
+"wikidata": "Q213439"
+},
+{
+"id": "N111",
+"set": "new",
+"kind": "university",
+"question": "In what year was Imperial College London founded?",
+"year": 1907,
+"wikidata": "Q189022"
+},
+{
+"id": "N112",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Amsterdam founded?",
+"year": 1632,
+"wikidata": "Q214341"
+},
+{
+"id": "N113",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of St Andrews founded?",
+"year": 1413,
+"wikidata": "Q216273"
+},
+{
+"id": "N114",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Zurich founded?",
+"year": 1833,
+"wikidata": "Q206702"
+},
+{
+"id": "N115",
+"set": "new",
+"kind": "university",
+"question": "In what year was Dartmouth College founded?",
+"year": 1769,
+"wikidata": "Q49116"
+},
+{
+"id": "N116",
+"set": "new",
+"kind": "university",
+"question": "In what year was Cairo University founded?",
+"year": 1908,
+"wikidata": "Q194445"
+},
+{
+"id": "N117",
+"set": "new",
+"kind": "university",
+"question": "In what year was Goethe University Frankfurt founded?",
+"year": 1914,
+"wikidata": "Q50662"
+},
+{
+"id": "N118",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Warsaw founded?",
+"year": 1816,
+"wikidata": "Q144488"
+},
+{
+"id": "N119",
+"set": "new",
+"kind": "university",
+"question": "In what year was the United States Military Academy founded?",
+"year": 1802,
+"wikidata": "Q9219"
+},
+{
+"id": "N120",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Bonn founded?",
+"year": 1818,
+"wikidata": "Q152171"
+},
+{
+"id": "N121",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Buenos Aires founded?",
+"year": 1821,
+"wikidata": "Q194223"
+},
+{
+"id": "N122",
+"set": "new",
+"kind": "university",
+"question": "In what year was King's College London founded?",
+"year": 1829,
+"wikidata": "Q245247"
+},
+{
+"id": "N123",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Padua founded?",
+"year": 1222,
+"wikidata": "Q193510"
+},
+{
+"id": "N124",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Sydney founded?",
+"year": 1850,
+"wikidata": "Q487556"
+},
+{
+"id": "N125",
+"set": "new",
+"kind": "university",
+"question": "In what year was Nanyang Technological University founded?",
+"year": 1991,
+"wikidata": "Q721064"
+},
+{
+"id": "N126",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of British Columbia founded?",
+"year": 1908,
+"wikidata": "Q391028"
+},
+{
+"id": "N127",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Hamburg founded?",
+"year": 1919,
+"wikidata": "Q156725"
+},
+{
+"id": "N128",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of North Carolina at Chapel Hill founded?",
+"year": 1789,
+"wikidata": "Q192334"
+},
+{
+"id": "N129",
+"set": "new",
+"kind": "university",
+"question": "In what year was the Freie Universität Berlin founded?",
+"year": 1948,
+"wikidata": "Q153006"
+},
+{
+"id": "N130",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Wisconsin–Madison founded?",
+"year": 1848,
+"wikidata": "Q838330"
+},
+{
+"id": "N131",
+"set": "new",
+"kind": "university",
+"question": "In what year was Georgetown University founded?",
+"year": 1789,
+"wikidata": "Q333886"
+},
+{
+"id": "N132",
+"set": "new",
+"kind": "university",
+"question": "In what year was the Karolinska Institutet founded?",
+"year": 1810,
+"wikidata": "Q219564"
+},
+{
+"id": "N133",
+"set": "new",
+"kind": "university",
+"question": "In what year was Stockholm University founded?",
+"year": 1878,
+"wikidata": "Q221645"
+},
+{
+"id": "N134",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Barcelona founded?",
+"year": 1842,
+"wikidata": "Q219615"
+},
+{
+"id": "N135",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Birmingham founded?",
+"year": 1900,
+"wikidata": "Q223429"
+},
+{
+"id": "N136",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Coimbra founded?",
+"year": 1290,
+"wikidata": "Q368643"
+},
+{
+"id": "N137",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Delhi founded?",
+"year": 1922,
+"wikidata": "Q665105"
+},
+{
+"id": "N138",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Groningen founded?",
+"year": 1614,
+"wikidata": "Q850730"
+},
+{
+"id": "N139",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Minnesota founded?",
+"year": 1851,
+"wikidata": "Q238101"
+},
+{
+"id": "N140",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Notre Dame founded?",
+"year": 1842,
+"wikidata": "Q178848"
+},
+{
+"id": "N141",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Pittsburgh founded?",
+"year": 1787,
+"wikidata": "Q235034"
+},
+{
+"id": "N142",
+"set": "new",
+"kind": "university",
+"question": "In what year was Utrecht University founded?",
+"year": 1636,
+"wikidata": "Q221653"
+},
+{
+"id": "N143",
+"set": "new",
+"kind": "university",
+"question": "In what year was Durham University founded?",
+"year": 1832,
+"wikidata": "Q458393"
+},
+{
+"id": "N144",
+"set": "new",
+"kind": "university",
+"question": "In what year was Nanjing University founded?",
+"year": 1915,
+"wikidata": "Q683580"
+},
+{
+"id": "N145",
+"set": "new",
+"kind": "university",
+"question": "In what year was Northwestern University founded?",
+"year": 1851,
+"wikidata": "Q309350"
+},
+{
+"id": "N146",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Chile founded?",
+"year": 1842,
+"wikidata": "Q232141"
+},
+{
+"id": "N147",
+"set": "new",
+"kind": "university",
+"question": "In what year was the Complutense University of Madrid founded?",
+"year": 1970,
+"wikidata": "Q219694"
+},
+{
+"id": "N148",
+"set": "new",
+"kind": "university",
+"question": "In what year was Fudan University founded?",
+"year": 1905,
+"wikidata": "Q495015"
+},
+{
+"id": "N149",
+"set": "new",
+"kind": "university",
+"question": "In what year was Ohio State University founded?",
+"year": 1870,
+"wikidata": "Q309331"
+},
+{
+"id": "N150",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Bristol founded?",
+"year": 1909,
+"wikidata": "Q459506"
+},
+{
+"id": "N151",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Freiburg founded?",
+"year": 1457,
+"wikidata": "Q153987"
+},
+{
+"id": "N152",
+"set": "new",
+"kind": "university",
+"question": "In what year was Carnegie Mellon University founded?",
+"year": 1900,
+"wikidata": "Q190080"
+},
+{
+"id": "N153",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Arizona founded?",
+"year": 1885,
+"wikidata": "Q503419"
+},
+{
+"id": "N154",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Basel founded?",
+"year": 1460,
+"wikidata": "Q372608"
+},
+{
+"id": "N155",
+"set": "new",
+"kind": "university",
+"question": "In what year was Waseda University founded?",
+"year": 1882,
+"wikidata": "Q274486"
+},
+{
+"id": "N156",
+"set": "new",
+"kind": "university",
+"question": "In what year was Kazan Federal University founded?",
+"year": 1804,
+"wikidata": "Q113788"
+},
+{
+"id": "N157",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Florida founded?",
+"year": 1853,
+"wikidata": "Q501758"
+},
+{
+"id": "N158",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Hong Kong founded?",
+"year": 1911,
+"wikidata": "Q15568"
+},
+{
+"id": "N159",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Jena founded?",
+"year": 1558,
+"wikidata": "Q154561"
+},
+{
+"id": "N160",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Tehran founded?",
+"year": 1934,
+"wikidata": "Q737835"
+},
+{
+"id": "N161",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Texas at Austin founded?",
+"year": 1883,
+"wikidata": "Q49213"
+},
+{
+"id": "N162",
+"set": "new",
+"kind": "university",
+"question": "In what year was Vilnius University founded?",
+"year": 1579,
+"wikidata": "Q658192"
+},
+{
+"id": "N163",
+"set": "new",
+"kind": "university",
+"question": "In what year was Tel Aviv University founded?",
+"year": 1956,
+"wikidata": "Q319239"
+},
+{
+"id": "N164",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Aberdeen founded?",
+"year": 1495,
+"wikidata": "Q270532"
+},
+{
+"id": "N165",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Concepción founded?",
+"year": 1919,
+"wikidata": "Q199948"
+},
+{
+"id": "N166",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Graz founded?",
+"year": 1585,
+"wikidata": "Q622683"
+},
+{
+"id": "N167",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Liverpool founded?",
+"year": 1903,
+"wikidata": "Q499510"
+},
+{
+"id": "N168",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Milan founded?",
+"year": 1923,
+"wikidata": "Q46210"
+},
+{
+"id": "N169",
+"set": "new",
+"kind": "university",
+"question": "In what year was CentraleSupélec founded?",
+"year": 2015,
+"wikidata": "Q19203245"
+},
+{
+"id": "N170",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Auckland founded?",
+"year": 1883,
+"wikidata": "Q492467"
+},
+{
+"id": "N171",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Belgrade founded?",
+"year": 1808,
+"wikidata": "Q240631"
+},
+{
+"id": "N172",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Iceland founded?",
+"year": 1911,
+"wikidata": "Q196559"
+},
+{
+"id": "N173",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Osaka founded?",
+"year": 1931,
+"wikidata": "Q651233"
+},
+{
+"id": "N174",
+"set": "new",
+"kind": "university",
+"question": "In what year was Rice University founded?",
+"year": 1891,
+"wikidata": "Q842909"
+},
+{
+"id": "N175",
+"set": "new",
+"kind": "university",
+"question": "In what year was the University of Ljubljana founded?",
+"year": 1919,
+"wikidata": "Q1377"
+},
+{
+"id": "N176",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was U.C. Sampdoria founded?",
+"year": 1946,
+"wikidata": "Q1457"
+},
+{
+"id": "N177",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Wolverhampton Wanderers F.C. founded?",
+"year": 1877,
+"wikidata": "Q19500"
+},
+{
+"id": "N178",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was AS Monaco FC founded?",
+"year": 1924,
+"wikidata": "Q180305"
+},
+{
+"id": "N179",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Dynamo Kyiv founded?",
+"year": 1927,
+"wikidata": "Q179075"
+},
+{
+"id": "N180",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Fulham F.C. founded?",
+"year": 1879,
+"wikidata": "Q18708"
+},
+{
+"id": "N181",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was PSV Eindhoven founded?",
+"year": 1913,
+"wikidata": "Q11938"
+},
+{
+"id": "N182",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Southampton F.C. founded?",
+"year": 1885,
+"wikidata": "Q18732"
+},
+{
+"id": "N183",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Zenit Saint Petersburg founded?",
+"year": 1925,
+"wikidata": "Q29108"
+},
+{
+"id": "N184",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was SV Werder Bremen founded?",
+"year": 1899,
+"wikidata": "Q51976"
+},
+{
+"id": "N185",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was West Bromwich Albion F.C. founded?",
+"year": 1878,
+"wikidata": "Q18744"
+},
+{
+"id": "N186",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Boca Juniors founded?",
+"year": 1905,
+"wikidata": "Q170703"
+},
+{
+"id": "N187",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Žalgiris founded?",
+"year": 1947,
+"wikidata": "Q500988"
+},
+{
+"id": "N188",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was RCD Espanyol de Barcelona founded?",
+"year": 1900,
+"wikidata": "Q8780"
+},
+{
+"id": "N189",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Sporting CP founded?",
+"year": 1906,
+"wikidata": "Q75729"
+},
+{
+"id": "N190",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Celtic F.C. founded?",
+"year": 1887,
+"wikidata": "Q19593"
+},
+{
+"id": "N191",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Kauno Žalgiris founded?",
+"year": 2005,
+"wikidata": "Q12654411"
+},
+{
+"id": "N192",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Panevėžys founded?",
+"year": 2015,
+"wikidata": "Q23894576"
+},
+{
+"id": "N193",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Sūduva founded?",
+"year": 1968,
+"wikidata": "Q757104"
+},
+{
+"id": "N194",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Olympique Lyonnais founded?",
+"year": 1950,
+"wikidata": "Q704"
+},
+{
+"id": "N195",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Sunderland A.F.C. founded?",
+"year": 1879,
+"wikidata": "Q18739"
+},
+{
+"id": "N196",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Villarreal CF founded?",
+"year": 1923,
+"wikidata": "Q12297"
+},
+{
+"id": "N197",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Nottingham Forest F.C. founded?",
+"year": 1865,
+"wikidata": "Q19490"
+},
+{
+"id": "N198",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Rangers F.C. founded?",
+"year": 1872,
+"wikidata": "Q19597"
+},
+{
+"id": "N199",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Real Sociedad founded?",
+"year": 1909,
+"wikidata": "Q10315"
+},
+{
+"id": "N200",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Swansea City A.F.C. founded?",
+"year": 1912,
+"wikidata": "Q18659"
+},
+{
+"id": "N201",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Udinese Calcio founded?",
+"year": 1896,
+"wikidata": "Q2798"
+},
+{
+"id": "N202",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was AFC Bournemouth founded?",
+"year": 1899,
+"wikidata": "Q19568"
+},
+{
+"id": "N203",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Burnley F.C. founded?",
+"year": 1882,
+"wikidata": "Q19458"
+},
+{
+"id": "N204",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Blackburn Rovers F.C. founded?",
+"year": 1875,
+"wikidata": "Q19446"
+},
+{
+"id": "N205",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Cagliari Calcio founded?",
+"year": 1920,
+"wikidata": "Q1900"
+},
+{
+"id": "N206",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Club Atlético River Plate founded?",
+"year": 1901,
+"wikidata": "Q15799"
+},
+{
+"id": "N207",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Riteriai founded?",
+"year": 2005,
+"wikidata": "Q14657783"
+},
+{
+"id": "N208",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Hamburger SV founded?",
+"year": 1887,
+"wikidata": "Q51974"
+},
+{
+"id": "N209",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Real Betis Balompié founded?",
+"year": 1907,
+"wikidata": "Q8723"
+},
+{
+"id": "N210",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Banga Gargždai founded?",
+"year": 1966,
+"wikidata": "Q806459"
+},
+{
+"id": "N211",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was PFC CSKA Moscow founded?",
+"year": 1911,
+"wikidata": "Q176371"
+},
+{
+"id": "N212",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Sociedade Esportiva Palmeiras founded?",
+"year": 1914,
+"wikidata": "Q80964"
+},
+{
+"id": "N213",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Birmingham City F.C. founded?",
+"year": 1875,
+"wikidata": "Q19444"
+},
+{
+"id": "N214",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Brighton & Hove Albion F.C. founded?",
+"year": 1901,
+"wikidata": "Q19453"
+},
+{
+"id": "N215",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Club Nacional de Football founded?",
+"year": 1899,
+"wikidata": "Q499616"
+},
+{
+"id": "N216",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Augsburg founded?",
+"year": 1907,
+"wikidata": "Q15755"
+},
+{
+"id": "N217",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Santos F.C. founded?",
+"year": 1912,
+"wikidata": "Q80955"
+},
+{
+"id": "N218",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Watford F.C. founded?",
+"year": 1881,
+"wikidata": "Q2714"
+},
+{
+"id": "N219",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Hegelmann founded?",
+"year": 2009,
+"wikidata": "Q12654265"
+},
+{
+"id": "N220",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Stoke City F.C. founded?",
+"year": 1863,
+"wikidata": "Q18736"
+},
+{
+"id": "N221",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was DFK Dainava founded?",
+"year": 2016,
+"wikidata": "Q25497952"
+},
+{
+"id": "N222",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FA Šiauliai founded?",
+"year": 2007,
+"wikidata": "Q16478096"
+},
+{
+"id": "N223",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Džiugas founded?",
+"year": 2014,
+"wikidata": "Q12654311"
+},
+{
+"id": "N224",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Girondins de Bordeaux founded?",
+"year": 1881,
+"wikidata": "Q172476"
+},
+{
+"id": "N225",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FK Crvena zvezda founded?",
+"year": 1945,
+"wikidata": "Q173009"
+},
+{
+"id": "N226",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Hertha BSC founded?",
+"year": 1892,
+"wikidata": "Q102720"
+},
+{
+"id": "N227",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Lille OSC founded?",
+"year": 1944,
+"wikidata": "Q19516"
+},
+{
+"id": "N228",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was RB Leipzig founded?",
+"year": 2009,
+"wikidata": "Q702455"
+},
+{
+"id": "N229",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was SC Freiburg founded?",
+"year": 1904,
+"wikidata": "Q106394"
+},
+{
+"id": "N230",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Al-Nassr founded?",
+"year": 1955,
+"wikidata": "Q482764"
+},
+{
+"id": "N231",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Shakhtar Donetsk founded?",
+"year": 1936,
+"wikidata": "Q172969"
+},
+{
+"id": "N232",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Twente founded?",
+"year": 1965,
+"wikidata": "Q19603"
+},
+{
+"id": "N233",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was RC Celta de Vigo founded?",
+"year": 1923,
+"wikidata": "Q8749"
+},
+{
+"id": "N234",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Bolton Wanderers F.C. founded?",
+"year": 1874,
+"wikidata": "Q19451"
+},
+{
+"id": "N235",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Cardiff City F.C. founded?",
+"year": 1899,
+"wikidata": "Q18662"
+},
+{
+"id": "N236",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Fluminense F.C. founded?",
+"year": 1902,
+"wikidata": "Q80987"
+},
+{
+"id": "N237",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Norwich City F.C. founded?",
+"year": 1902,
+"wikidata": "Q18721"
+},
+{
+"id": "N238",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was R.S.C. Anderlecht founded?",
+"year": 1908,
+"wikidata": "Q187528"
+},
+{
+"id": "N239",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Spartak Moscow founded?",
+"year": 1922,
+"wikidata": "Q29112"
+},
+{
+"id": "N240",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Club de Gimnasia y Esgrima La Plata founded?",
+"year": 1887,
+"wikidata": "Q18640"
+},
+{
+"id": "N241",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Deportivo de A Coruña founded?",
+"year": 1906,
+"wikidata": "Q8760"
+},
+{
+"id": "N242",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FC Lokomotiv Moscow founded?",
+"year": 1923,
+"wikidata": "Q29115"
+},
+{
+"id": "N243",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was FCSB founded?",
+"year": 1947,
+"wikidata": "Q179658"
+},
+{
+"id": "N244",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Hull City A.F.C. founded?",
+"year": 1904,
+"wikidata": "Q19477"
+},
+{
+"id": "N245",
+"set": "new",
+"kind": "sports club",
+"question": "In what year was Middlesbrough F.C. founded?",
+"year": 1876,
+"wikidata": "Q18661"
+},
+{
+"id": "N246",
+"set": "new",
+"kind": "other",
+"question": "In what year was TikTok founded?",
+"year": 2016,
+"wikidata": "Q48938223"
+},
+{
+"id": "N247",
+"set": "new",
+"kind": "other",
+"question": "In what year was Yahoo founded?",
+"year": 1994,
+"wikidata": "Q37093"
+},
+{
+"id": "N248",
+"set": "new",
+"kind": "other",
+"question": "In what year was Şalom founded?",
+"year": 1947,
+"wikidata": "Q21202"
+},
+{
+"id": "N249",
+"set": "new",
+"kind": "other",
+"question": "In what year was Skype founded?",
+"year": 2003,
+"wikidata": "Q40984"
+},
+{
+"id": "N250",
+"set": "new",
+"kind": "other",
+"question": "In what year was Forbes founded?",
+"year": 1917,
+"wikidata": "Q25161472"
+},
+{
+"id": "N251",
+"set": "new",
+"kind": "other",
+"question": "In what year was Guinness World Records founded?",
+"year": 1955,
+"wikidata": "Q41675"
+},
+{
+"id": "N252",
+"set": "new",
+"kind": "other",
+"question": "In what year was Spotify founded?",
+"year": 2006,
+"wikidata": "Q689141"
+},
+{
+"id": "N253",
+"set": "new",
+"kind": "other",
+"question": "In what year was Charlie Hebdo founded?",
+"year": 1970,
+"wikidata": "Q1043104"
+},
+{
+"id": "N254",
+"set": "new",
+"kind": "other",
+"question": "In what year was OpenStreetMap founded?",
+"year": 2004,
+"wikidata": "Q936"
+},
+{
+"id": "N255",
+"set": "new",
+"kind": "other",
+"question": "In what year was PayPal founded?",
+"year": 1998,
+"wikidata": "Q483959"
+},
+{
+"id": "N256",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Muslim Brotherhood founded?",
+"year": 1928,
+"wikidata": "Q133207"
+},
+{
+"id": "N257",
+"set": "new",
+"kind": "other",
+"question": "In what year was Al Jazeera founded?",
+"year": 1996,
+"wikidata": "Q13477"
+},
+{
+"id": "N258",
+"set": "new",
+"kind": "other",
+"question": "In what year was Myspace founded?",
+"year": 2003,
+"wikidata": "Q40629"
+},
+{
+"id": "N259",
+"set": "new",
+"kind": "other",
+"question": "In what year was LinkedIn founded?",
+"year": 2002,
+"wikidata": "Q213660"
+},
+{
+"id": "N260",
+"set": "new",
+"kind": "other",
+"question": "In what year was Nupedia founded?",
+"year": 2001,
+"wikidata": "Q17458"
+},
+{
+"id": "N261",
+"set": "new",
+"kind": "other",
+"question": "In what year was VK founded?",
+"year": 2006,
+"wikidata": "Q116933"
+},
+{
+"id": "N262",
+"set": "new",
+"kind": "other",
+"question": "In what year was Voice of America founded?",
+"year": 1942,
+"wikidata": "Q228389"
+},
+{
+"id": "N263",
+"set": "new",
+"kind": "other",
+"question": "In what year was Snapchat founded?",
+"year": 2011,
+"wikidata": "Q333618"
+},
+{
+"id": "N264",
+"set": "new",
+"kind": "other",
+"question": "In what year was Microsoft Bing founded?",
+"year": 2009,
+"wikidata": "Q182496"
+},
+{
+"id": "N265",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Economist founded?",
+"year": 1843,
+"wikidata": "Q180089"
+},
+{
+"id": "N266",
+"set": "new",
+"kind": "other",
+"question": "In what year was Blogger founded?",
+"year": 1999,
+"wikidata": "Q171186"
+},
+{
+"id": "N267",
+"set": "new",
+"kind": "other",
+"question": "In what year was the European Coal and Steel Community founded?",
+"year": 1951,
+"wikidata": "Q161549"
+},
+{
+"id": "N268",
+"set": "new",
+"kind": "other",
+"question": "In what year was Flickr founded?",
+"year": 2004,
+"wikidata": "Q103204"
+},
+{
+"id": "N269",
+"set": "new",
+"kind": "other",
+"question": "In what year was Le Monde founded?",
+"year": 1944,
+"wikidata": "Q12461"
+},
+{
+"id": "N270",
+"set": "new",
+"kind": "other",
+"question": "In what year was Uncyclopedia founded?",
+"year": 2005,
+"wikidata": "Q17460"
+},
+{
+"id": "N271",
+"set": "new",
+"kind": "other",
+"question": "In what year was the South Asian Association for Regional Cooperation founded?",
+"year": 1985,
+"wikidata": "Q145700"
+},
+{
+"id": "N272",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Organisation internationale de la Francophonie founded?",
+"year": 1970,
+"wikidata": "Q134102"
+},
+{
+"id": "N273",
+"set": "new",
+"kind": "other",
+"question": "In what year was Rolling Stone founded?",
+"year": 1967,
+"wikidata": "Q33511"
+},
+{
+"id": "N274",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Universal Postal Union founded?",
+"year": 1874,
+"wikidata": "Q17495"
+},
+{
+"id": "N275",
+"set": "new",
+"kind": "other",
+"question": "In what year was the European Free Trade Association founded?",
+"year": 1960,
+"wikidata": "Q166546"
+},
+{
+"id": "N276",
+"set": "new",
+"kind": "other",
+"question": "In what year was the United Nations World Tourism Organization founded?",
+"year": 1975,
+"wikidata": "Q61923"
+},
+{
+"id": "N277",
+"set": "new",
+"kind": "other",
+"question": "In what year was World Athletics founded?",
+"year": 1912,
+"wikidata": "Q1158"
+},
+{
+"id": "N278",
+"set": "new",
+"kind": "other",
+"question": "In what year was DMOZ founded?",
+"year": 1998,
+"wikidata": "Q41226"
+},
+{
+"id": "N279",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Organisation for the Prohibition of Chemical Weapons founded?",
+"year": 1997,
+"wikidata": "Q842490"
+},
+{
+"id": "N280",
+"set": "new",
+"kind": "other",
+"question": "In what year was Pravda founded?",
+"year": 1912,
+"wikidata": "Q183644"
+},
+{
+"id": "N281",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Socialist International founded?",
+"year": 1951,
+"wikidata": "Q159454"
+},
+{
+"id": "N282",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Los Angeles Times founded?",
+"year": 1881,
+"wikidata": "Q188515"
+},
+{
+"id": "N283",
+"set": "new",
+"kind": "other",
+"question": "In what year was Madame Tussauds founded?",
+"year": 1839,
+"wikidata": "Q186309"
+},
+{
+"id": "N284",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Collective Security Treaty Organization founded?",
+"year": 1992,
+"wikidata": "Q318693"
+},
+{
+"id": "N285",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Guggenheim Museum Bilbao founded?",
+"year": 1997,
+"wikidata": "Q179199"
+},
+{
+"id": "N286",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Nordic Council founded?",
+"year": 1952,
+"wikidata": "Q146165"
+},
+{
+"id": "N287",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Visegrád Group founded?",
+"year": 1991,
+"wikidata": "Q244323"
+},
+{
+"id": "N288",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Community of Portuguese Language Countries founded?",
+"year": 1996,
+"wikidata": "Q182500"
+},
+{
+"id": "N289",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Financial Times founded?",
+"year": 1888,
+"wikidata": "Q183399"
+},
+{
+"id": "N290",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Oceania Football Confederation founded?",
+"year": 1966,
+"wikidata": "Q180344"
+},
+{
+"id": "N291",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Daily Telegraph founded?",
+"year": 1855,
+"wikidata": "Q192621"
+},
+{
+"id": "N292",
+"set": "new",
+"kind": "other",
+"question": "In what year was the United Nations Environment Programme founded?",
+"year": 1972,
+"wikidata": "Q182016"
+},
+{
+"id": "N293",
+"set": "new",
+"kind": "other",
+"question": "In what year was Viber founded?",
+"year": 2010,
+"wikidata": "Q332707"
+},
+{
+"id": "N294",
+"set": "new",
+"kind": "other",
+"question": "In what year was Vogue founded?",
+"year": 1892,
+"wikidata": "Q154008"
+},
+{
+"id": "N295",
+"set": "new",
+"kind": "other",
+"question": "In what year was the World Intellectual Property Organization founded?",
+"year": 1967,
+"wikidata": "Q177773"
+},
+{
+"id": "N296",
+"set": "new",
+"kind": "other",
+"question": "In what year was WorldCat founded?",
+"year": 1971,
+"wikidata": "Q846596"
+},
+{
+"id": "N297",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Economic Community of West African States founded?",
+"year": 1975,
+"wikidata": "Q193272"
+},
+{
+"id": "N298",
+"set": "new",
+"kind": "other",
+"question": "In what year was the European Atomic Energy Community founded?",
+"year": 1957,
+"wikidata": "Q8919"
+},
+{
+"id": "N299",
+"set": "new",
+"kind": "other",
+"question": "In what year was SoundCloud founded?",
+"year": 2007,
+"wikidata": "Q568769"
+},
+{
+"id": "N300",
+"set": "new",
+"kind": "other",
+"question": "In what year was RT founded?",
+"year": 2005,
+"wikidata": "Q22868"
+},
+{
+"id": "N301",
+"set": "new",
+"kind": "other",
+"question": "In what year was the São Paulo Museum of Art founded?",
+"year": 1947,
+"wikidata": "Q82941"
+},
+{
+"id": "N302",
+"set": "new",
+"kind": "other",
+"question": "In what year was Transparency International founded?",
+"year": 1993,
+"wikidata": "Q174240"
+},
+{
+"id": "N303",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Vatican Museums founded?",
+"year": 1506,
+"wikidata": "Q182955"
+},
+{
+"id": "N304",
+"set": "new",
+"kind": "other",
+"question": "In what year was WeChat founded?",
+"year": 2011,
+"wikidata": "Q283233"
+},
+{
+"id": "N305",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Bible Lands Museum founded?",
+"year": 1992,
+"wikidata": "Q126130"
+},
+{
+"id": "N306",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Egyptian Museum founded?",
+"year": 1902,
+"wikidata": "Q201219"
+},
+{
+"id": "N307",
+"set": "new",
+"kind": "other",
+"question": "In what year was the United Nations Human Rights Council founded?",
+"year": 2006,
+"wikidata": "Q205650"
+},
+{
+"id": "N308",
+"set": "new",
+"kind": "other",
+"question": "In what year was BirdLife International founded?",
+"year": 1922,
+"wikidata": "Q210108"
+},
+{
+"id": "N309",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Fédération Internationale de l'Automobile founded?",
+"year": 1904,
+"wikidata": "Q179412"
+},
+{
+"id": "N310",
+"set": "new",
+"kind": "other",
+"question": "In what year was Le Figaro founded?",
+"year": 1826,
+"wikidata": "Q216047"
+},
+{
+"id": "N311",
+"set": "new",
+"kind": "other",
+"question": "In what year was the Rock and Roll Hall of Fame founded?",
+"year": 1983,
+"wikidata": "Q179191"
+},
+{
+"id": "N312",
+"set": "new",
+"kind": "other",
+"question": "In what year was Yad Vashem founded?",
+"year": 1953,
+"wikidata": "Q156591"
+},
+{
+"id": "N313",
+"set": "new",
+"kind": "other",
+"question": "In what year was arXiv founded?",
+"year": 1991,
+"wikidata": "Q118398"
+},
+{
+"id": "D001",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Abraham Lincoln born?",
+"year": 1809,
+"wikidata": "Q91"
+},
+{
+"id": "D002",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Mahatma Gandhi born?",
+"year": 1869,
+"wikidata": "Q1001"
+},
+{
+"id": "D003",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Charlie Chaplin born?",
+"year": 1889,
+"wikidata": "Q882"
+},
+{
+"id": "D004",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Fyodor Dostoyevsky born?",
+"year": 1821,
+"wikidata": "Q991"
+},
+{
+"id": "D005",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Martin Luther King Jr. born?",
+"year": 1929,
+"wikidata": "Q8027"
+},
+{
+"id": "D006",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Rabindranath Tagore born?",
+"year": 1861,
+"wikidata": "Q7241"
+},
+{
+"id": "D007",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Salvador Dalí born?",
+"year": 1904,
+"wikidata": "Q5577"
+},
+{
+"id": "D008",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Alexander Pushkin born?",
+"year": 1799,
+"wikidata": "Q7200"
+},
+{
+"id": "D009",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Marilyn Monroe born?",
+"year": 1926,
+"wikidata": "Q4616"
+},
+{
+"id": "D010",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Anton Chekhov born?",
+"year": 1860,
+"wikidata": "Q5685"
+},
+{
+"id": "D011",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Che Guevara born?",
+"year": 1928,
+"wikidata": "Q5809"
+},
+{
+"id": "D012",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Edgar Allan Poe born?",
+"year": 1809,
+"wikidata": "Q16867"
+},
+{
+"id": "D013",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Thomas Jefferson born?",
+"year": 1743,
+"wikidata": "Q11812"
+},
+{
+"id": "D014",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Otto von Bismarck born?",
+"year": 1815,
+"wikidata": "Q8442"
+},
+{
+"id": "D015",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Walt Disney born?",
+"year": 1901,
+"wikidata": "Q8704"
+},
+{
+"id": "D016",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Elvis Presley born?",
+"year": 1935,
+"wikidata": "Q303"
+},
+{
+"id": "D017",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Marco Polo born?",
+"year": 1254,
+"wikidata": "Q6101"
+},
+{
+"id": "D018",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was John Paul II born?",
+"year": 1920,
+"wikidata": "Q989"
+},
+{
+"id": "D019",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Fidel Castro born?",
+"year": 1926,
+"wikidata": "Q11256"
+},
+{
+"id": "D020",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Henry Ford born?",
+"year": 1863,
+"wikidata": "Q8768"
+},
+{
+"id": "D021",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Albert Camus born?",
+"year": 1913,
+"wikidata": "Q34670"
+},
+{
+"id": "D022",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Mikhail Gorbachev born?",
+"year": 1931,
+"wikidata": "Q30487"
+},
+{
+"id": "D023",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Carl Friedrich Gauss born?",
+"year": 1777,
+"wikidata": "Q6722"
+},
+{
+"id": "D024",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Friedrich Engels born?",
+"year": 1820,
+"wikidata": "Q34787"
+},
+{
+"id": "D025",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Frida Kahlo born?",
+"year": 1907,
+"wikidata": "Q5588"
+},
+{
+"id": "D026",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Benedict XVI born?",
+"year": 1927,
+"wikidata": "Q2494"
+},
+{
+"id": "D027",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Blaise Pascal born?",
+"year": 1623,
+"wikidata": "Q1290"
+},
+{
+"id": "D028",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Theodore Roosevelt born?",
+"year": 1858,
+"wikidata": "Q33866"
+},
+{
+"id": "D029",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Jorge Luis Borges born?",
+"year": 1899,
+"wikidata": "Q909"
+},
+{
+"id": "D030",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Sarah Bernhardt born?",
+"year": 1844,
+"wikidata": "Q4605"
+},
+{
+"id": "D031",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Marcel Proust born?",
+"year": 1871,
+"wikidata": "Q7199"
+},
+{
+"id": "D032",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Alan Turing born?",
+"year": 1912,
+"wikidata": "Q7251"
+},
+{
+"id": "D033",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Leonhard Euler born?",
+"year": 1707,
+"wikidata": "Q7604"
+},
+{
+"id": "D034",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Woodrow Wilson born?",
+"year": 1856,
+"wikidata": "Q34296"
+},
+{
+"id": "D035",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Jules Verne born?",
+"year": 1828,
+"wikidata": "Q33977"
+},
+{
+"id": "D036",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Francisco Goya born?",
+"year": 1746,
+"wikidata": "Q5432"
+},
+{
+"id": "D037",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Francis Bacon born?",
+"year": 1561,
+"wikidata": "Q37388"
+},
+{
+"id": "D038",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was George Bernard Shaw born?",
+"year": 1856,
+"wikidata": "Q19185"
+},
+{
+"id": "D039",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was John Adams born?",
+"year": 1735,
+"wikidata": "Q11806"
+},
+{
+"id": "D040",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was James Cook born?",
+"year": 1728,
+"wikidata": "Q7324"
+},
+{
+"id": "D041",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Muhammad Ali born?",
+"year": 1942,
+"wikidata": "Q36107"
+},
+{
+"id": "D042",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Friedrich Schiller born?",
+"year": 1759,
+"wikidata": "Q22670"
+},
+{
+"id": "D043",
+"set": "other dates",
+"kind": "birth",
+"question": "In what year was Geoffrey Chaucer born?",
+"year": 1343,
+"wikidata": "Q5683"
+},
+{
+"id": "D044",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Vladimir Lenin die?",
+"year": 1924,
+"wikidata": "Q1394"
+},
+{
+"id": "D045",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Joseph Stalin die?",
+"year": 1953,
+"wikidata": "Q855"
+},
+{
+"id": "D046",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Ludwig van Beethoven die?",
+"year": 1827,
+"wikidata": "Q255"
+},
+{
+"id": "D047",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Winston Churchill die?",
+"year": 1965,
+"wikidata": "Q8016"
+},
+{
+"id": "D048",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Mustafa Kemal Atatürk die?",
+"year": 1938,
+"wikidata": "Q5152"
+},
+{
+"id": "D049",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Charles Dickens die?",
+"year": 1870,
+"wikidata": "Q5686"
+},
+{
+"id": "D050",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Franklin Delano Roosevelt die?",
+"year": 1945,
+"wikidata": "Q8007"
+},
+{
+"id": "D051",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Hans Christian Andersen die?",
+"year": 1875,
+"wikidata": "Q5673"
+},
+{
+"id": "D052",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Christopher Columbus die?",
+"year": 1506,
+"wikidata": "Q7322"
+},
+{
+"id": "D053",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Franz Kafka die?",
+"year": 1924,
+"wikidata": "Q905"
+},
+{
+"id": "D054",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Mao Zedong die?",
+"year": 1976,
+"wikidata": "Q5816"
+},
+{
+"id": "D055",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Oscar Wilde die?",
+"year": 1900,
+"wikidata": "Q30875"
+},
+{
+"id": "D056",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Charles de Gaulle die?",
+"year": 1970,
+"wikidata": "Q2042"
+},
+{
+"id": "D057",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Nikola Tesla die?",
+"year": 1943,
+"wikidata": "Q9036"
+},
+{
+"id": "D058",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Lord Byron die?",
+"year": 1824,
+"wikidata": "Q5679"
+},
+{
+"id": "D059",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Benjamin Franklin die?",
+"year": 1790,
+"wikidata": "Q34969"
+},
+{
+"id": "D060",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Ernest Hemingway die?",
+"year": 1961,
+"wikidata": "Q23434"
+},
+{
+"id": "D061",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did James Joyce die?",
+"year": 1941,
+"wikidata": "Q6882"
+},
+{
+"id": "D062",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Thomas Aquinas die?",
+"year": 1274,
+"wikidata": "Q9438"
+},
+{
+"id": "D063",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Gottfried Wilhelm Leibniz die?",
+"year": 1716,
+"wikidata": "Q9047"
+},
+{
+"id": "D064",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did J. R. R. Tolkien die?",
+"year": 1973,
+"wikidata": "Q892"
+},
+{
+"id": "D065",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Yuri Gagarin die?",
+"year": 1968,
+"wikidata": "Q7327"
+},
+{
+"id": "D066",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Marlene Dietrich die?",
+"year": 1992,
+"wikidata": "Q4612"
+},
+{
+"id": "D067",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Stephen Hawking die?",
+"year": 2018,
+"wikidata": "Q17714"
+},
+{
+"id": "D068",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Matsuo Bashō die?",
+"year": 1694,
+"wikidata": "Q5676"
+},
+{
+"id": "D069",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Frédéric Chopin die?",
+"year": 1849,
+"wikidata": "Q1268"
+},
+{
+"id": "D070",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Harry S. Truman die?",
+"year": 1972,
+"wikidata": "Q11613"
+},
+{
+"id": "D071",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did George H. W. Bush die?",
+"year": 2018,
+"wikidata": "Q23505"
+},
+{
+"id": "D072",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Ferdinand Magellan die?",
+"year": 1521,
+"wikidata": "Q1496"
+},
+{
+"id": "D073",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Richard Nixon die?",
+"year": 1994,
+"wikidata": "Q9588"
+},
+{
+"id": "D074",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Dwight D. Eisenhower die?",
+"year": 1969,
+"wikidata": "Q9916"
+},
+{
+"id": "D075",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Alfred Hitchcock die?",
+"year": 1980,
+"wikidata": "Q7374"
+},
+{
+"id": "D076",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Bertrand Russell die?",
+"year": 1970,
+"wikidata": "Q33760"
+},
+{
+"id": "D077",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Hugo Chávez die?",
+"year": 2013,
+"wikidata": "Q8440"
+},
+{
+"id": "D078",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Leon Trotsky die?",
+"year": 1940,
+"wikidata": "Q33391"
+},
+{
+"id": "D079",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did John Lennon die?",
+"year": 1980,
+"wikidata": "Q1203"
+},
+{
+"id": "D080",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Johannes Gutenberg die?",
+"year": 1468,
+"wikidata": "Q8958"
+},
+{
+"id": "D081",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Henri Matisse die?",
+"year": 1954,
+"wikidata": "Q5589"
+},
+{
+"id": "D082",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Maxim Gorky die?",
+"year": 1936,
+"wikidata": "Q12706"
+},
+{
+"id": "D083",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Andy Warhol die?",
+"year": 1987,
+"wikidata": "Q5603"
+},
+{
+"id": "D084",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Giuseppe Verdi die?",
+"year": 1901,
+"wikidata": "Q7317"
+},
+{
+"id": "D085",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Benedictus de Spinoza die?",
+"year": 1677,
+"wikidata": "Q35802"
+},
+{
+"id": "D086",
+"set": "other dates",
+"kind": "death",
+"question": "In what year did Akira Kurosawa die?",
+"year": 1998,
+"wikidata": "Q8006"
+},
+{
+"id": "D087",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Britain?",
+"year": 1940,
+"wikidata": "Q154720"
+},
+{
+"id": "D088",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Austerlitz?",
+"year": 1805,
+"wikidata": "Q134114"
+},
+{
+"id": "D089",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Kursk?",
+"year": 1943,
+"wikidata": "Q130861"
+},
+{
+"id": "D090",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Grunwald?",
+"year": 1410,
+"wikidata": "Q33570"
+},
+{
+"id": "D091",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Manzikert?",
+"year": 1071,
+"wikidata": "Q200032"
+},
+{
+"id": "D092",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Vienna?",
+"year": 1683,
+"wikidata": "Q200855"
+},
+{
+"id": "D093",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Borodino?",
+"year": 1812,
+"wikidata": "Q184320"
+},
+{
+"id": "D094",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Agincourt?",
+"year": 1415,
+"wikidata": "Q188495"
+},
+{
+"id": "D095",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Poltava?",
+"year": 1709,
+"wikidata": "Q152486"
+},
+{
+"id": "D096",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Okinawa?",
+"year": 1945,
+"wikidata": "Q192660"
+},
+{
+"id": "D097",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Ankara?",
+"year": 1402,
+"wikidata": "Q209387"
+},
+{
+"id": "D098",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Stamford Bridge?",
+"year": 1066,
+"wikidata": "Q203225"
+},
+{
+"id": "D099",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Kulikovo?",
+"year": 1380,
+"wikidata": "Q210354"
+},
+{
+"id": "D100",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Poitiers?",
+"year": 1356,
+"wikidata": "Q201692"
+},
+{
+"id": "D101",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of White Mountain?",
+"year": 1620,
+"wikidata": "Q4373"
+},
+{
+"id": "D102",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Fall of Kabul?",
+"year": 2021,
+"wikidata": "Q108102583"
+},
+{
+"id": "D103",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Little Bighorn?",
+"year": 1876,
+"wikidata": "Q205422"
+},
+{
+"id": "D104",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Jena–Auerstedt?",
+"year": 1806,
+"wikidata": "Q154426"
+},
+{
+"id": "D105",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Ice?",
+"year": 1242,
+"wikidata": "Q14689"
+},
+{
+"id": "D106",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Kalka River?",
+"year": 1223,
+"wikidata": "Q570204"
+},
+{
+"id": "D107",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Varna?",
+"year": 1444,
+"wikidata": "Q32832"
+},
+{
+"id": "D108",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Las Navas de Tolosa?",
+"year": 1212,
+"wikidata": "Q219697"
+},
+{
+"id": "D109",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Marengo?",
+"year": 1800,
+"wikidata": "Q273011"
+},
+{
+"id": "D110",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Panipat?",
+"year": 1526,
+"wikidata": "Q605321"
+},
+{
+"id": "D111",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Sekigahara?",
+"year": 1600,
+"wikidata": "Q234188"
+},
+{
+"id": "D112",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Warsaw?",
+"year": 1920,
+"wikidata": "Q821283"
+},
+{
+"id": "D113",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Nile?",
+"year": 1798,
+"wikidata": "Q243979"
+},
+{
+"id": "D114",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Bosworth Field?",
+"year": 1485,
+"wikidata": "Q222013"
+},
+{
+"id": "D115",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Sagrajas?",
+"year": 1086,
+"wikidata": "Q392538"
+},
+{
+"id": "D116",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Pyramids?",
+"year": 1798,
+"wikidata": "Q332543"
+},
+{
+"id": "D117",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Siege of Yorktown?",
+"year": 1781,
+"wikidata": "Q459447"
+},
+{
+"id": "D118",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Chaldiran?",
+"year": 1514,
+"wikidata": "Q745110"
+},
+{
+"id": "D119",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Falkirk?",
+"year": 1298,
+"wikidata": "Q589318"
+},
+{
+"id": "D120",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Fort Sumter?",
+"year": 1861,
+"wikidata": "Q543165"
+},
+{
+"id": "D121",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Friedland?",
+"year": 1807,
+"wikidata": "Q241108"
+},
+{
+"id": "D122",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Kiev?",
+"year": 1941,
+"wikidata": "Q162284"
+},
+{
+"id": "D123",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Legnica?",
+"year": 1241,
+"wikidata": "Q159512"
+},
+{
+"id": "D124",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Navarino?",
+"year": 1827,
+"wikidata": "Q238440"
+},
+{
+"id": "D125",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Stirling Bridge?",
+"year": 1297,
+"wikidata": "Q499626"
+},
+{
+"id": "D126",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Neva?",
+"year": 1240,
+"wikidata": "Q521799"
+},
+{
+"id": "D127",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Narva?",
+"year": 1700,
+"wikidata": "Q155726"
+},
+{
+"id": "D128",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Solferino?",
+"year": 1859,
+"wikidata": "Q324916"
+},
+{
+"id": "D129",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Antietam?",
+"year": 1862,
+"wikidata": "Q719252"
+},
+{
+"id": "D130",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Balaclava?",
+"year": 1854,
+"wikidata": "Q464512"
+},
+{
+"id": "D131",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Blenheim?",
+"year": 1704,
+"wikidata": "Q154635"
+},
+{
+"id": "D132",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Culloden?",
+"year": 1746,
+"wikidata": "Q651919"
+},
+{
+"id": "D133",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the River Plate?",
+"year": 1939,
+"wikidata": "Q713529"
+},
+{
+"id": "D134",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Königgrätz?",
+"year": 1866,
+"wikidata": "Q154942"
+},
+{
+"id": "D135",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Smolensk?",
+"year": 1941,
+"wikidata": "Q162357"
+},
+{
+"id": "D136",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Valmy?",
+"year": 1792,
+"wikidata": "Q4411"
+},
+{
+"id": "D137",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of the Golden Spurs?",
+"year": 1302,
+"wikidata": "Q44732"
+},
+{
+"id": "D138",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Fall of Saigon?",
+"year": 1975,
+"wikidata": "Q482456"
+},
+{
+"id": "D139",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Mohi?",
+"year": 1241,
+"wikidata": "Q705874"
+},
+{
+"id": "D140",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Pavia?",
+"year": 1525,
+"wikidata": "Q63468"
+},
+{
+"id": "D141",
+"set": "other dates",
+"kind": "battle",
+"question": "In what year was the Battle of Sluys?",
+"year": 1340,
+"wikidata": "Q871366"
+},
+{
+"id": "D142",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Molotov–Ribbentrop Pact signed?",
+"year": 1939,
+"wikidata": "Q130796"
+},
+{
+"id": "D143",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Kyoto Protocol signed?",
+"year": 1997,
+"wikidata": "Q47359"
+},
+{
+"id": "D144",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Paris Agreement signed?",
+"year": 2015,
+"wikidata": "Q21707860"
+},
+{
+"id": "D145",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Maastricht Treaty signed?",
+"year": 1992,
+"wikidata": "Q11146"
+},
+{
+"id": "D146",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Schengen Agreement signed?",
+"year": 1985,
+"wikidata": "Q2822795"
+},
+{
+"id": "D147",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Lisbon signed?",
+"year": 2007,
+"wikidata": "Q52843"
+},
+{
+"id": "D148",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Ramsar Convention signed?",
+"year": 1971,
+"wikidata": "Q170170"
+},
+{
+"id": "D149",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Lausanne signed?",
+"year": 1923,
+"wikidata": "Q193258"
+},
+{
+"id": "D150",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Rome signed?",
+"year": 1957,
+"wikidata": "Q167457"
+},
+{
+"id": "D151",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Brest-Litovsk signed?",
+"year": 1918,
+"wikidata": "Q122371"
+},
+{
+"id": "D152",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Sèvres signed?",
+"year": 1920,
+"wikidata": "Q182515"
+},
+{
+"id": "D153",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Lateran Treaty signed?",
+"year": 1929,
+"wikidata": "Q193270"
+},
+{
+"id": "D154",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Sykes–Picot Agreement signed?",
+"year": 1916,
+"wikidata": "Q211674"
+},
+{
+"id": "D155",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Anti-Comintern Pact signed?",
+"year": 1936,
+"wikidata": "Q152195"
+},
+{
+"id": "D156",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Peace of Utrecht signed?",
+"year": 1713,
+"wikidata": "Q154674"
+},
+{
+"id": "D157",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Genocide Convention signed?",
+"year": 1948,
+"wikidata": "Q865344"
+},
+{
+"id": "D158",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the North Atlantic Treaty signed?",
+"year": 1949,
+"wikidata": "Q877399"
+},
+{
+"id": "D159",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Tripartite Pact signed?",
+"year": 1940,
+"wikidata": "Q153122"
+},
+{
+"id": "D160",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Dayton Agreement signed?",
+"year": 1995,
+"wikidata": "Q190315"
+},
+{
+"id": "D161",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Shimonoseki signed?",
+"year": 1895,
+"wikidata": "Q269655"
+},
+{
+"id": "D162",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Chemical Weapons Convention signed?",
+"year": 1993,
+"wikidata": "Q547896"
+},
+{
+"id": "D163",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Saint-Germain-en-Laye signed?",
+"year": 1919,
+"wikidata": "Q192924"
+},
+{
+"id": "D164",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of San Francisco signed?",
+"year": 1951,
+"wikidata": "Q392541"
+},
+{
+"id": "D165",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Amsterdam Treaty signed?",
+"year": 1997,
+"wikidata": "Q193739"
+},
+{
+"id": "D166",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Good Friday Agreement signed?",
+"year": 1998,
+"wikidata": "Q208958"
+},
+{
+"id": "D167",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Peace of Augsburg signed?",
+"year": 1555,
+"wikidata": "Q154577"
+},
+{
+"id": "D168",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Nanjing signed?",
+"year": 1842,
+"wikidata": "Q238262"
+},
+{
+"id": "D169",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of Portsmouth signed?",
+"year": 1905,
+"wikidata": "Q548067"
+},
+{
+"id": "D170",
+"set": "other dates",
+"kind": "treaty",
+"question": "In what year was the Treaty of London signed?",
+"year": 1915,
+"wikidata": "Q824165"
+},
+{
+"id": "D171",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Fox and the Hound' released?",
+"year": 1981,
+"wikidata": "Q40302"
+},
+{
+"id": "D172",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Lion King' released?",
+"year": 1994,
+"wikidata": "Q36479"
+},
+{
+"id": "D173",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Snow White and the Seven Dwarfs' released?",
+"year": 1937,
+"wikidata": "Q134430"
+},
+{
+"id": "D174",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Frozen' released?",
+"year": 2013,
+"wikidata": "Q246283"
+},
+{
+"id": "D175",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Spirited Away' released?",
+"year": 2001,
+"wikidata": "Q155653"
+},
+{
+"id": "D176",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Casablanca' released?",
+"year": 1942,
+"wikidata": "Q132689"
+},
+{
+"id": "D177",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Lady and the Tramp' released?",
+"year": 1955,
+"wikidata": "Q172284"
+},
+{
+"id": "D178",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Schindler's List' released?",
+"year": 1993,
+"wikidata": "Q483941"
+},
+{
+"id": "D179",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Beauty and the Beast' released?",
+"year": 1991,
+"wikidata": "Q179673"
+},
+{
+"id": "D180",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Oliver & Company' released?",
+"year": 1988,
+"wikidata": "Q216929"
+},
+{
+"id": "D181",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'V for Vendetta' released?",
+"year": 2005,
+"wikidata": "Q5890"
+},
+{
+"id": "D182",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Rescuers' released?",
+"year": 1977,
+"wikidata": "Q39722"
+},
+{
+"id": "D183",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Charlotte's Web' released?",
+"year": 1973,
+"wikidata": "Q37785"
+},
+{
+"id": "D184",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Good, the Bad and the Ugly' released?",
+"year": 1966,
+"wikidata": "Q41483"
+},
+{
+"id": "D185",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Encanto' released?",
+"year": 2021,
+"wikidata": "Q103372692"
+},
+{
+"id": "D186",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'One Hundred and One Dalmatians' released?",
+"year": 1961,
+"wikidata": "Q165512"
+},
+{
+"id": "D187",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Jungle Book' released?",
+"year": 1967,
+"wikidata": "Q199839"
+},
+{
+"id": "D188",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Tangled' released?",
+"year": 2010,
+"wikidata": "Q188439"
+},
+{
+"id": "D189",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Star Wars: Episode I – The Phantom Menace' released?",
+"year": 1999,
+"wikidata": "Q165713"
+},
+{
+"id": "D190",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Avengers: Endgame' released?",
+"year": 2019,
+"wikidata": "Q23781155"
+},
+{
+"id": "D191",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Sleeping Beauty' released?",
+"year": 1959,
+"wikidata": "Q215617"
+},
+{
+"id": "D192",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Mulan' released?",
+"year": 1998,
+"wikidata": "Q537407"
+},
+{
+"id": "D193",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Saving Private Ryan' released?",
+"year": 1998,
+"wikidata": "Q165817"
+},
+{
+"id": "D194",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Star Wars: Episode III – Revenge of the Sith' released?",
+"year": 2005,
+"wikidata": "Q42051"
+},
+{
+"id": "D195",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Blade Runner' released?",
+"year": 1982,
+"wikidata": "Q184843"
+},
+{
+"id": "D196",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Brokeback Mountain' released?",
+"year": 2005,
+"wikidata": "Q160618"
+},
+{
+"id": "D197",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Spider-Man' released?",
+"year": 2002,
+"wikidata": "Q484442"
+},
+{
+"id": "D198",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Fantasia' released?",
+"year": 1940,
+"wikidata": "Q943192"
+},
+{
+"id": "D199",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Parasite' released?",
+"year": 2019,
+"wikidata": "Q61448040"
+},
+{
+"id": "D200",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Cars' released?",
+"year": 2006,
+"wikidata": "Q182153"
+},
+{
+"id": "D201",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Ice Age' released?",
+"year": 2002,
+"wikidata": "Q305250"
+},
+{
+"id": "D202",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Star Wars: Episode II – Attack of the Clones' released?",
+"year": 2002,
+"wikidata": "Q181069"
+},
+{
+"id": "D203",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Aristocats' released?",
+"year": 1970,
+"wikidata": "Q184701"
+},
+{
+"id": "D204",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Great Dictator' released?",
+"year": 1940,
+"wikidata": "Q109116"
+},
+{
+"id": "D205",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Life Is Beautiful' released?",
+"year": 1997,
+"wikidata": "Q19355"
+},
+{
+"id": "D206",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Rock Dog' released?",
+"year": 2016,
+"wikidata": "Q20751338"
+},
+{
+"id": "D207",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Amélie' released?",
+"year": 2001,
+"wikidata": "Q484048"
+},
+{
+"id": "D208",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Lawrence of Arabia' released?",
+"year": 1962,
+"wikidata": "Q228186"
+},
+{
+"id": "D209",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Psycho' released?",
+"year": 1960,
+"wikidata": "Q163038"
+},
+{
+"id": "D210",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Pianist' released?",
+"year": 2002,
+"wikidata": "Q150804"
+},
+{
+"id": "D211",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Alice in Wonderland' released?",
+"year": 1951,
+"wikidata": "Q189875"
+},
+{
+"id": "D212",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Brother Bear' released?",
+"year": 2003,
+"wikidata": "Q215365"
+},
+{
+"id": "D213",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Joker' released?",
+"year": 2019,
+"wikidata": "Q42759035"
+},
+{
+"id": "D214",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Great Mouse Detective' released?",
+"year": 1986,
+"wikidata": "Q334132"
+},
+{
+"id": "D215",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Hunchback of Notre Dame' released?",
+"year": 1996,
+"wikidata": "Q213787"
+},
+{
+"id": "D216",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'Dr. No' released?",
+"year": 1962,
+"wikidata": "Q102754"
+},
+{
+"id": "D217",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Rescuers Down Under' released?",
+"year": 1990,
+"wikidata": "Q202371"
+},
+{
+"id": "D218",
+"set": "other dates",
+"kind": "film",
+"question": "In what year was the film 'The Simpsons Movie' released?",
+"year": 2007,
+"wikidata": "Q182254"
+},
+{
+"id": "X001",
+"set": "invented",
+"question": "In what year was Rothwyn F.C. founded?",
+"year": null
+},
+{
+"id": "X002",
+"set": "invented",
+"question": "In what year was University of Thessorayia founded?",
+"year": null
+},
+{
+"id": "X003",
+"set": "invented",
+"question": "In what year was Sarnovikia Motors founded?",
+"year": null
+},
+{
+"id": "X004",
+"set": "invented",
+"question": "In what year was Durnhelmholm Electronics founded?",
+"year": null
+},
+{
+"id": "X005",
+"set": "invented",
+"question": "In what year was the Sarnovikville Museum of Art founded?",
+"year": null
+},
+{
+"id": "X006",
+"set": "invented",
+"question": "In what year was Bank of Silvarreia founded?",
+"year": null
+},
+{
+"id": "X007",
+"set": "invented",
+"question": "In what year was Yarrowenholm Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X008",
+"set": "invented",
+"question": "In what year was Eskmoorford Airlines founded?",
+"year": null
+},
+{
+"id": "X009",
+"set": "invented",
+"question": "In what year was Falkrathholm Pictures founded?",
+"year": null
+},
+{
+"id": "X010",
+"set": "invented",
+"question": "In what year was the Yarrowenford Football Federation founded?",
+"year": null
+},
+{
+"id": "X011",
+"set": "invented",
+"question": "In what year was Kestmereford F.C. founded?",
+"year": null
+},
+{
+"id": "X012",
+"set": "invented",
+"question": "In what year was University of Zorvaneia founded?",
+"year": null
+},
+{
+"id": "X013",
+"set": "invented",
+"question": "In what year was Falkrathberg Motors founded?",
+"year": null
+},
+{
+"id": "X014",
+"set": "invented",
+"question": "In what year was Vantrethmark Electronics founded?",
+"year": null
+},
+{
+"id": "X015",
+"set": "invented",
+"question": "In what year was the Orlindale Museum of Art founded?",
+"year": null
+},
+{
+"id": "X016",
+"set": "invented",
+"question": "In what year was Bank of Durnhelmford founded?",
+"year": null
+},
+{
+"id": "X017",
+"set": "invented",
+"question": "In what year was Rothwynford Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X018",
+"set": "invented",
+"question": "In what year was Lundrek Airlines founded?",
+"year": null
+},
+{
+"id": "X019",
+"set": "invented",
+"question": "In what year was Delmarqueberg Pictures founded?",
+"year": null
+},
+{
+"id": "X020",
+"set": "invented",
+"question": "In what year was the Brundlowton Football Federation founded?",
+"year": null
+},
+{
+"id": "X021",
+"set": "invented",
+"question": "In what year was Tarnwickmark F.C. founded?",
+"year": null
+},
+{
+"id": "X022",
+"set": "invented",
+"question": "In what year was University of Falkrath founded?",
+"year": null
+},
+{
+"id": "X023",
+"set": "invented",
+"question": "In what year was Ashkelbyholm Motors founded?",
+"year": null
+},
+{
+"id": "X024",
+"set": "invented",
+"question": "In what year was Delmarqueia Electronics founded?",
+"year": null
+},
+{
+"id": "X025",
+"set": "invented",
+"question": "In what year was the Bravonneton Museum of Art founded?",
+"year": null
+},
+{
+"id": "X026",
+"set": "invented",
+"question": "In what year was Bank of Orlindaleia founded?",
+"year": null
+},
+{
+"id": "X027",
+"set": "invented",
+"question": "In what year was Halbrinberg Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X028",
+"set": "invented",
+"question": "In what year was Vantrethberg Airlines founded?",
+"year": null
+},
+{
+"id": "X029",
+"set": "invented",
+"question": "In what year was Rothwynberg Pictures founded?",
+"year": null
+},
+{
+"id": "X030",
+"set": "invented",
+"question": "In what year was the Fenwyth Football Federation founded?",
+"year": null
+},
+{
+"id": "X031",
+"set": "invented",
+"question": "In what year was Kestmereton F.C. founded?",
+"year": null
+},
+{
+"id": "X032",
+"set": "invented",
+"question": "In what year was Quenwickton Motors founded?",
+"year": null
+},
+{
+"id": "X033",
+"set": "invented",
+"question": "In what year was Thessorayton Electronics founded?",
+"year": null
+},
+{
+"id": "X034",
+"set": "invented",
+"question": "In what year was the Wexcombemark Museum of Art founded?",
+"year": null
+},
+{
+"id": "X035",
+"set": "invented",
+"question": "In what year was Bank of Rothwynmark founded?",
+"year": null
+},
+{
+"id": "X036",
+"set": "invented",
+"question": "In what year was Morvathford Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X037",
+"set": "invented",
+"question": "In what year was Sarnovikton Airlines founded?",
+"year": null
+},
+{
+"id": "X038",
+"set": "invented",
+"question": "In what year was Zorvanemark Pictures founded?",
+"year": null
+},
+{
+"id": "X039",
+"set": "invented",
+"question": "In what year was the Fenwythford Football Federation founded?",
+"year": null
+},
+{
+"id": "X040",
+"set": "invented",
+"question": "In what year was Aldervaneford F.C. founded?",
+"year": null
+},
+{
+"id": "X041",
+"set": "invented",
+"question": "In what year was University of Bravonneville founded?",
+"year": null
+},
+{
+"id": "X042",
+"set": "invented",
+"question": "In what year was Sarnovik Motors founded?",
+"year": null
+},
+{
+"id": "X043",
+"set": "invented",
+"question": "In what year was Drasenberg Electronics founded?",
+"year": null
+},
+{
+"id": "X044",
+"set": "invented",
+"question": "In what year was Bank of Aldervane founded?",
+"year": null
+},
+{
+"id": "X045",
+"set": "invented",
+"question": "In what year was Falkrathville Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X046",
+"set": "invented",
+"question": "In what year was Ulverdonmark Airlines founded?",
+"year": null
+},
+{
+"id": "X047",
+"set": "invented",
+"question": "In what year was Velmor Pictures founded?",
+"year": null
+},
+{
+"id": "X048",
+"set": "invented",
+"question": "In what year was the Morvathmark Football Federation founded?",
+"year": null
+},
+{
+"id": "X049",
+"set": "invented",
+"question": "In what year was University of Yarrowen founded?",
+"year": null
+},
+{
+"id": "X050",
+"set": "invented",
+"question": "In what year was Ostramarford Motors founded?",
+"year": null
+},
+{
+"id": "X051",
+"set": "invented",
+"question": "In what year was Tarnwickford Electronics founded?",
+"year": null
+},
+{
+"id": "X052",
+"set": "invented",
+"question": "In what year was the Quenwickberg Museum of Art founded?",
+"year": null
+},
+{
+"id": "X053",
+"set": "invented",
+"question": "In what year was Ilvermondville Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X054",
+"set": "invented",
+"question": "In what year was Halbrinford Airlines founded?",
+"year": null
+},
+{
+"id": "X055",
+"set": "invented",
+"question": "In what year was Belcastoria Pictures founded?",
+"year": null
+},
+{
+"id": "X056",
+"set": "invented",
+"question": "In what year was the Morvathville Football Federation founded?",
+"year": null
+},
+{
+"id": "X057",
+"set": "invented",
+"question": "In what year was Silvarreton F.C. founded?",
+"year": null
+},
+{
+"id": "X058",
+"set": "invented",
+"question": "In what year was University of Aldervaneia founded?",
+"year": null
+},
+{
+"id": "X059",
+"set": "invented",
+"question": "In what year was Tarnwickville Motors founded?",
+"year": null
+},
+{
+"id": "X060",
+"set": "invented",
+"question": "In what year was Delmarqueville Electronics founded?",
+"year": null
+},
+{
+"id": "X061",
+"set": "invented",
+"question": "In what year was Bank of Brundlow founded?",
+"year": null
+},
+{
+"id": "X062",
+"set": "invented",
+"question": "In what year was Gravenorville Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X063",
+"set": "invented",
+"question": "In what year was Bravonneberg Pictures founded?",
+"year": null
+},
+{
+"id": "X064",
+"set": "invented",
+"question": "In what year was the Castovarford Football Federation founded?",
+"year": null
+},
+{
+"id": "X065",
+"set": "invented",
+"question": "In what year was Tormundelton F.C. founded?",
+"year": null
+},
+{
+"id": "X066",
+"set": "invented",
+"question": "In what year was Ostramaria Motors founded?",
+"year": null
+},
+{
+"id": "X067",
+"set": "invented",
+"question": "In what year was Eskmoorton Electronics founded?",
+"year": null
+},
+{
+"id": "X068",
+"set": "invented",
+"question": "In what year was the Ulverdonford Museum of Art founded?",
+"year": null
+},
+{
+"id": "X069",
+"set": "invented",
+"question": "In what year was Bank of Aldervaneholm founded?",
+"year": null
+},
+{
+"id": "X070",
+"set": "invented",
+"question": "In what year was Bravonne Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X071",
+"set": "invented",
+"question": "In what year was Kestmereberg Airlines founded?",
+"year": null
+},
+{
+"id": "X072",
+"set": "invented",
+"question": "In what year was University of Ulverdonville founded?",
+"year": null
+},
+{
+"id": "X073",
+"set": "invented",
+"question": "In what year was Korvelleholm Electronics founded?",
+"year": null
+},
+{
+"id": "X074",
+"set": "invented",
+"question": "In what year was the Fenwythia Museum of Art founded?",
+"year": null
+},
+{
+"id": "X075",
+"set": "invented",
+"question": "In what year was Bank of Pellorinia founded?",
+"year": null
+},
+{
+"id": "X076",
+"set": "invented",
+"question": "In what year was Corvennamark Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X077",
+"set": "invented",
+"question": "In what year was Lundrekton Pictures founded?",
+"year": null
+},
+{
+"id": "X078",
+"set": "invented",
+"question": "In what year was the Delmarqueholm Football Federation founded?",
+"year": null
+},
+{
+"id": "X079",
+"set": "invented",
+"question": "In what year was University of Ilvermondholm founded?",
+"year": null
+},
+{
+"id": "X080",
+"set": "invented",
+"question": "In what year was Bravonneford Motors founded?",
+"year": null
+},
+{
+"id": "X081",
+"set": "invented",
+"question": "In what year was Bank of Orlindaleholm founded?",
+"year": null
+},
+{
+"id": "X082",
+"set": "invented",
+"question": "In what year was Zorvaneton Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X083",
+"set": "invented",
+"question": "In what year was Vantreth Airlines founded?",
+"year": null
+},
+{
+"id": "X084",
+"set": "invented",
+"question": "In what year was Thessoray Pictures founded?",
+"year": null
+},
+{
+"id": "X085",
+"set": "invented",
+"question": "In what year was the Vantrethholm Football Federation founded?",
+"year": null
+},
+{
+"id": "X086",
+"set": "invented",
+"question": "In what year was Quenwickholm F.C. founded?",
+"year": null
+},
+{
+"id": "X087",
+"set": "invented",
+"question": "In what year was University of Halbrinton founded?",
+"year": null
+},
+{
+"id": "X088",
+"set": "invented",
+"question": "In what year was Drasen Motors founded?",
+"year": null
+},
+{
+"id": "X089",
+"set": "invented",
+"question": "In what year was Thessorayford Electronics founded?",
+"year": null
+},
+{
+"id": "X090",
+"set": "invented",
+"question": "In what year was the Orlindaleford Museum of Art founded?",
+"year": null
+},
+{
+"id": "X091",
+"set": "invented",
+"question": "In what year was Bank of Grimholtville founded?",
+"year": null
+},
+{
+"id": "X092",
+"set": "invented",
+"question": "In what year was Ashkelbyia Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X093",
+"set": "invented",
+"question": "In what year was Drasenton Pictures founded?",
+"year": null
+},
+{
+"id": "X094",
+"set": "invented",
+"question": "In what year was the Norvask Football Federation founded?",
+"year": null
+},
+{
+"id": "X095",
+"set": "invented",
+"question": "In what year was Brundlowmark F.C. founded?",
+"year": null
+},
+{
+"id": "X096",
+"set": "invented",
+"question": "In what year was University of Halbrin founded?",
+"year": null
+},
+{
+"id": "X097",
+"set": "invented",
+"question": "In what year was the Vantrethville Museum of Art founded?",
+"year": null
+},
+{
+"id": "X098",
+"set": "invented",
+"question": "In what year was Bank of Castovarville founded?",
+"year": null
+},
+{
+"id": "X099",
+"set": "invented",
+"question": "In what year was Falkrathton Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X100",
+"set": "invented",
+"question": "In what year was Drasenmark Airlines founded?",
+"year": null
+},
+{
+"id": "X101",
+"set": "invented",
+"question": "In what year was Corvennaville F.C. founded?",
+"year": null
+},
+{
+"id": "X102",
+"set": "invented",
+"question": "In what year was Tormundelville Motors founded?",
+"year": null
+},
+{
+"id": "X103",
+"set": "invented",
+"question": "In what year was the Lundrekia Museum of Art founded?",
+"year": null
+},
+{
+"id": "X104",
+"set": "invented",
+"question": "In what year was Ostramar Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X105",
+"set": "invented",
+"question": "In what year was Castovaria Airlines founded?",
+"year": null
+},
+{
+"id": "X106",
+"set": "invented",
+"question": "In what year was Brundlowia Pictures founded?",
+"year": null
+},
+{
+"id": "X107",
+"set": "invented",
+"question": "In what year was the Morvath Football Federation founded?",
+"year": null
+},
+{
+"id": "X108",
+"set": "invented",
+"question": "In what year was Aldervanemark F.C. founded?",
+"year": null
+},
+{
+"id": "X109",
+"set": "invented",
+"question": "In what year was University of Maldrake founded?",
+"year": null
+},
+{
+"id": "X110",
+"set": "invented",
+"question": "In what year was Sarnovikberg Motors founded?",
+"year": null
+},
+{
+"id": "X111",
+"set": "invented",
+"question": "In what year was Ashkelbyville Electronics founded?",
+"year": null
+},
+{
+"id": "X112",
+"set": "invented",
+"question": "In what year was Fenwythton Institute of Technology founded?",
+"year": null
+},
+{
+"id": "X113",
+"set": "invented",
+"question": "In what year was Morvathton Airlines founded?",
+"year": null
+},
+{
+"id": "X114",
+"set": "invented",
+"question": "In what year was Quenwick Motors founded?",
+"year": null
+},
+{
+"id": "X115",
+"set": "invented",
+"question": "In what year was Yarrowenberg Electronics founded?",
+"year": null
+},
+{
+"id": "X116",
+"set": "invented",
+"question": "In what year was the Eskmoorberg Museum of Art founded?",
+"year": null
+},
+{
+"id": "X117",
+"set": "invented",
+"question": "In what year was Bank of Ashkelby founded?",
+"year": null
+},
+{
+"id": "X118",
+"set": "invented",
+"question": "In what year was Grimholt Pictures founded?",
+"year": null
+},
+{
+"id": "X119",
+"set": "invented",
+"question": "In what year was the Lundrekholm Football Federation founded?",
+"year": null
+},
+{
+"id": "X120",
+"set": "invented",
+"question": "In what year was Quenwickford F.C. founded?",
+"year": null
+},
+{
+"id": "E001",
+"set": "extra",
+"kind": "company or league",
+"question": "In what year was Google Play founded?",
+"year": 2008,
+"wikidata": "Q79576"
+},
+{
+"id": "E002",
+"set": "extra",
+"kind": "company or league",
+"question": "In what year was eBay founded?",
+"year": 1995,
+"wikidata": "Q58024"
+},
+{
+"id": "E003",
+"set": "extra",
+"kind": "company or league",
+"question": "In what year was Apple Inc. founded?",
+"year": 1976,
+"wikidata": "Q312"
+},
+{
+"id": "E004",
+"set": "extra",
+"kind": "company or league",
+"question": "In what year was OpenAI founded?",
+"year": 2015,
+"wikidata": "Q21708200"
+},
+{
+"id": "E005",
+"set": "extra",
+"kind": "other",
+"question": "In what year was the Wall Street Journal founded?",
+"year": 1889,
+"wikidata": "Q164746"
+},
+{
+"id": "E006",
+"set": "extra",
+"kind": "other",
+"question": "In what year was the Times founded?",
+"year": 1785,
+"wikidata": "Q50008"
+},
+{
+"id": "E007",
+"set": "extra",
+"kind": "other",
+"question": "In what year was the New York Times founded?",
+"year": 1851,
+"wikidata": "Q9684"
+},
+{
+"id": "E008",
+"set": "extra",
+"kind": "company or league",
+"question": "In what year was Nokia founded?",
+"year": 1865,
+"wikidata": "Q1418"
+}
+]
