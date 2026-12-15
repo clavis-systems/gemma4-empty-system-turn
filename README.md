@@ -199,8 +199,12 @@ are not the same: only 150 of the 500 are Unknown in both.
   [RefusalBench](https://arxiv.org/abs/2605.21545) shows it for some questions on biology.
 - Models say that they don't know things that they do know. [Ling et al.](https://arxiv.org/abs/2507.16199) see it when
   "unknown" is added to the options, in Gemma 4 too.
-- On the hard questions of SimpleQA-Verified, Gemma 4 E4B says that it doesn't know more often than it gives a wrong
+- On the hard questions of SimpleQA Verified, Gemma 4 E4B says that it doesn't know more often than it gives a wrong
   answer. It is in the [Jais 3](https://arxiv.org/abs/2611.10224) report.
+- On SimpleQA Verified, [Epoch AI](https://epoch.ai/benchmarks/simple-qa-verified/review) found that with the
+  question alone, models declined to answer on up to 82% of the questions, depending on the model. Epoch added
+  an instruction after the question to encourage an answer. Of the 9 wordings they tried, the best ones brought
+  that rate below 1% for 10 of the 12 models.
 - No system message and an empty one are not the same thing. [Arditi et al.](https://arxiv.org/abs/2406.11717) already
   kept them apart in 2024, for harmful requests.
 - An empty system message can change a model in strange ways. In the [Hermes 3](https://arxiv.org/abs/2408.11857) report
