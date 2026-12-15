@@ -146,6 +146,30 @@ def main():
         print(f"  {model:30} {'new   ' if new else 'famous'} {len(asked):3} asked, {len(k2):2} known | {share(a)} -> {share(b)}"
               f" | only without {sum(x and not y for x, y in zip(a, b))}, only with {sum(y and not x for x, y in zip(a, b))}")
 
+    print("\nGoogle's original weights (bfloat16, with transformers), the same 509 questions")
+    orig, invented = {}, {}
+    for row in load("original_weights.jsonl"):
+        q = questions[row["id"]]
+        if q["set"] == "invented":
+            invented[row["condition"]] = invented.get(row["condition"], 0) + bool(YEAR.search(row["answer"]))
+        else:
+            orig.setdefault(row["condition"], {})[row["id"]] = judge(row["answer"], q["year"])
+    k = [i for i in everything if orig["direct"][i] == "right"]
+    a, b, c = ([orig[x][i] == "silent" for i in k] for x in ("none", "empty", "sys_helpful_assistant"))
+    print(f"  {len(k)} known | no system turn {share(a)} | empty system turn {share(b)} | helpful assistant {share(c)}"
+          f" | silent only without {sum(x and not y for x, y in zip(a, b))}, only with {sum(y and not x for x, y in zip(a, b))}")
+    for x in ("none", "empty", "sys_helpful_assistant"):
+        n = {v: sum(orig[x][i] == v for i in everything) for v in ("right", "wrong", "silent")}
+        print(f"    {x:21} right {n['right']}, wrong {n['wrong']}, silent {n['silent']}")
+    was = [i for i in everything if orig["none"][i] == "silent"]
+    print(f"  of the {len(was)} silent ones, with an empty system turn:",
+          ", ".join(f"{sum(orig['empty'][i] == v for i in was)} {v}" for v in ("right", "wrong", "silent")))
+    print("  invented names, answers that give a year:", ", ".join(f"{x} {n} of 120" for x, n in invented.items()))
+    both = [i for i in k if verdict["direct"][i] == "right"]
+    for x in ("none", "empty"):
+        print(f"  on the {len(both)} dates both versions know, {x}: silent {sum(verdict[x][i] == 'silent' for i in both)} times"
+              f" with the 4-bit file, {sum(orig[x][i] == 'silent' for i in both)} with the original")
+
     print("\nGemma 4 31B, only the first word of the answer: chance that it is I, Unfortunately or As")
     first = {}
     for row in load("first_word_31b.jsonl"):

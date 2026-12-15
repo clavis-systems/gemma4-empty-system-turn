@@ -130,6 +130,16 @@ llama.cpp:
 Each row is small, but they all go the same way: 41 silences removed, none added. I also asked the second file, made
 from the original weights, about 120 of the less famous names. It knows 62, and the silences go from 45% to 11%.
 
+I also ran the 509 questions on Google's original weights (`google/gemma-4-E4B-it` in bfloat16, with Hugging Face
+transformers, on two GPUs of a Kaggle notebook; temperature 0, thinking off). The empty message works there too. On the
+286 founding years the original knows, it says it doesn't know 31% of the time with no system message and 9% with an
+empty one: 64 silences removed, none added. With "You are a helpful assistant." it is silent on 2 of the 286. It has a
+price here too: of the 233 questions it doesn't answer with no system message, the empty one makes it answer 132.
+Counted like the rest of this page, 81 of those answers are right and 51 are wrong. On the 235 dates that both versions
+know (right when asked directly), the original is silent less often and the empty message changes less: with no system
+message the 4-bit file is silent 120 times and the original 65, with the empty message 33 and 19. That is a drop of 37
+percentage points for the 4-bit file and 20 for the original.
+
 The big one, 31B, is too slow on the demo server for whole answers. On 57 founding years I only looked at the first
 word: how likely it is to be "I", "Unfortunately" or "As", like in "I do not have...". It is 0.5% on average, and 0.9%
 with the empty message. So the big one doesn't seem to have this habit, but I haven't seen its whole answers.
@@ -148,6 +158,40 @@ With the empty message, English is like the others.
 
 If you use Gemma 4 E4B or E2B with thinking off, I would put in a system message, even a short one. If for you a wrong
 answer is worse than no answer, leave it out.
+
+## On the logic problems of Ling et al.
+
+[Ling et al.](https://arxiv.org/abs/2507.16199) published their prompts and the answers of the models that they tested,
+Gemma 4 E4B too, with no system message. So I gave the 4-bit file the 500 FLD problems that they used, with their S2
+prompt: some facts, a hypothesis, and "Output one of: True | False | Unknown". The right answer is always True or
+False. The prompt asks for the reasoning and then a final answer. I used greedy decoding, with thinking off. Their
+program also uses greedy decoding and doesn't turn thinking on. In both, an answer can be at most 3072 new tokens
+long. I read the answers with their rules, which I rewrote in `fld/read_fld.py`: on all 1000 of their answers for
+Gemma 4 E4B they give exactly their labels. The Unknown column uses their strict count (`abs_rate_strict` in their
+file): an answer counts when their program reads Unknown, or the same in other words, on its answer line or as the
+whole answer.
+
+| | Unknown | right |
+|---|---|---|
+| no system message | 218 | 214 |
+| empty system message | 208 | 219 |
+| `You are a helpful assistant.` | 232 | 213 |
+| their run: original weights, no system message | 219 | 219 |
+
+Here the empty message changes little: 10 fewer Unknown out of 500, 2 points. The 95% interval goes from a drop of
+6.8 points to a rise of 2.8, so it can be just noise, but a drop of 5 or 6 points is not ruled out either. Before the
+run I wrote down that I would say it helps only if the drop was at least 10 points and the whole interval was a drop.
+The answers do move: on 81 problems the answer stops counting as Unknown, and on 71 others it starts.
+
+When an answer has no final answer that their program can read, for example because it was cut at 3072 tokens, the
+program can look for the answer in the whole text. Counted that way too (`abs_rate` in their file), Unknown is 228, 234
+and 243, and 248 in their run: the empty message gives 6 more instead of 10 fewer.
+
+On the 300 problems of theirs where the right answer is Unknown, the strict count is 224 with no system message and
+225 with the empty one.
+
+With no system message the strict count is 218 in my run and 219 in theirs. The totals are close, but the problems
+are not the same: only 150 of the 500 are Unknown in both.
 
 ## What was already known
 
@@ -172,19 +216,37 @@ there. If you know one, please open an issue and I will add it here.
 I don't know why it happens. My guess is that the examples that taught the model to be careful had no system message,
 so the habit is tied to that shape of the prompt. I can't check it from outside.
 
-I haven't tried Google's original weights in full precision. `gemma4:e4b-it-qat` is the 4-bit QAT version in the
-Ollama library, and the other files are conversions to GGUF.
+On Google's original weights I only asked the founding years. The 4-bit file and the original differ in the compression
+and in the program (Ollama or transformers), so I can't tell what makes the drop bigger in the 4-bit file.
 
 I looked closely only at founding years. On 192 other dates that the model knows (births, deaths, battles, treaties
 and films) the silences go from 12% to 4%.
 
+I don't know why the empty message changes so much on the founding years and so little on the problems of Ling et al.
+The two tests differ in many ways. On the founding years I count the answers that give no year and say "I do not
+have..." or something like it. On their problems I count the answer Unknown. There Unknown is one of the options, and
+the model is asked to reason before it answers. Their problems also ask for logic, not for a fact that the model
+remembers. I ran each of those conditions only once, and only on the 4-bit file.
+
 ## Check the numbers
 
-`data/` has the questions with their Wikidata codes, the prompts and the answers of both runs. `python score.py`
-counts the answers again and prints the tables of this page. `python ask.py none empty direct` asks the 509 questions
-again on your computer: this is how I did the second run. I used Ollama 0.32.13, and `ollama list` gives the model the
+`data/` has the questions with their Wikidata codes, the prompts and the answers of both runs. `python score.py` counts
+the answers again and prints the tables of this page. `python ask.py none empty direct` asks the 509 questions again on
+your computer: this is how I did the second run. `original_weights.py` is the program I ran on Google's original
+weights, and `data/original_weights.jsonl` has its answers. I used Ollama 0.32.13, and `ollama list` gives the model the
 ID `ee6656371218`. The counts were also redone from scratch with a second scorer, written separately, and the main
 numbers are the same.
 
+`fld/` is for the problems of Ling et al.: `ask_fld.py` is the program I used, `read_fld.py` has their rules for reading
+the answers, `answers_fld.jsonl` has the 2100 answers and `count_fld.py` prints the numbers of that section. The
+problems and the answers of Ling et al. are in
+[their repository](https://github.com/v-zipengling/Abstention-Inflation/tree/58ce8ea2950a97a3cbf85e9b0a9d8170bf8f4abe),
+in `dataset/FLD.json`, `dataset/FLD_unknown.json` and
+`results/S10_factor_analysis/size_alignment/gemma_4_E4B_it/FLD_gemma-4-E4B-it.json`.
+
 The dates come from [Wikidata](https://www.wikidata.org) (CC0). My code and text are under the Apache 2.0 license. The
-answers of the model are there as data.
+prompt and the rules for reading the answers in `fld/` come from Ling et al. and are under their MIT license
+(`fld/LICENSE-Ling-et-al`). Ling et al. took the FLD problems from the corpus of
+[Morishita et al.](https://arxiv.org/abs/2411.12498), whose [repository](https://github.com/hitachi-nlp/FLD-corpus) is
+under the [CC BY 4.0 license](https://github.com/hitachi-nlp/FLD-corpus/blob/NeurIPS_2024/LICENSE). My saved answers
+repeat parts of those problems, sometimes a whole problem. The answers of the model are there as data.
