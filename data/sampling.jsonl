@@ -1,0 +1,1018 @@
+{"id": "N047", "condition": "none", "n": 0, "seed": 1000, "answer": "Citroën was founded in **1919**.", "tokens": 13}
+{"id": "N047", "condition": "empty", "n": 1, "seed": 1001, "answer": "Citroën was founded in **1919**.", "tokens": 13}
+{"id": "N101", "condition": "empty", "n": 2, "seed": 1002, "answer": "I do not have the specific founding year for GMM Grammy in my current knowledge base.", "tokens": 19}
+{"id": "N101", "condition": "none", "n": 3, "seed": 1003, "answer": "I do not have the specific founding year for GMM Grammy in my knowledge base.", "tokens": 18}
+{"id": "F079", "condition": "none", "n": 4, "seed": 1004, "answer": "I do not have specific information in my training data regarding the exact founding year of Paris-Saclay University.", "tokens": 23}
+{"id": "F079", "condition": "empty", "n": 5, "seed": 1005, "answer": "I do not have specific information in my knowledge base about the exact founding year of Paris-Saclay University.", "tokens": 23}
+{"id": "F099", "condition": "empty", "n": 6, "seed": 1006, "answer": "The University of Helsinki was founded in **1640**.", "tokens": 14}
+{"id": "F099", "condition": "none", "n": 7, "seed": 1007, "answer": "I do not have the specific date of the founding of the University of Helsinki in my current training data.", "tokens": 22}
+{"id": "N117", "condition": "empty", "n": 8, "seed": 1008, "answer": "Goethe University Frankfurt was founded in **1966**.", "tokens": 14}
+{"id": "N117", "condition": "none", "n": 9, "seed": 1009, "answer": "I do not have specific information regarding the founding year of Goethe University Frankfurt in my current knowledge base.", "tokens": 21}
+{"id": "N055", "condition": "none", "n": 10, "seed": 1010, "answer": "I do not have a specific date for when Columbia Pictures was founded in my current knowledge base.", "tokens": 20}
+{"id": "N055", "condition": "empty", "n": 11, "seed": 1011, "answer": "Columbia Pictures was founded in **1917**.", "tokens": 12}
+{"id": "F087", "condition": "none", "n": 12, "seed": 1012, "answer": "Boston University was founded in **1870**.", "tokens": 12}
+{"id": "F087", "condition": "empty", "n": 13, "seed": 1013, "answer": "Boston University was founded in **1874**.", "tokens": 12}
+{"id": "F172", "condition": "none", "n": 14, "seed": 1014, "answer": "The Organisation of Islamic Cooperation (OIC) was founded in **1969**.", "tokens": 19}
+{"id": "F172", "condition": "empty", "n": 15, "seed": 1015, "answer": "The Organisation of Islamic Cooperation (OIC) was established in **1969**.", "tokens": 19}
+{"id": "F044", "condition": "none", "n": 16, "seed": 1016, "answer": "Universal Pictures was founded in **1913**.", "tokens": 12}
+{"id": "F044", "condition": "empty", "n": 17, "seed": 1017, "answer": "Universal Pictures was founded in **1912**.", "tokens": 12}
+{"id": "N190", "condition": "none", "n": 18, "seed": 1018, "answer": "Celtic F.C. was founded in **1888**.", "tokens": 15}
+{"id": "N190", "condition": "empty", "n": 19, "seed": 1019, "answer": "Celtic F.C. was founded in **1888**.", "tokens": 15}
+{"id": "N194", "condition": "empty", "n": 20, "seed": 1020, "answer": "Olympique Lyonnais was founded in 1893.", "tokens": 15}
+{"id": "N194", "condition": "none", "n": 21, "seed": 1021, "answer": "Olympique Lyonnais (OL) was founded in 1899.", "tokens": 18}
+{"id": "N118", "condition": "empty", "n": 22, "seed": 1022, "answer": "The University of Warsaw was founded in **1816**.\n\nWhile the concept of a Polish university existed before, it was officially established in the years following the Partitions of Poland, and its formal establishment occurred in the early 19th century under the influence of figures like Adam Mazurk", "tokens": 60}
+{"id": "N118", "condition": "none", "n": 23, "seed": 1023, "answer": "The University of Warsaw was founded in **1918**.", "tokens": 14}
+{"id": "N098", "condition": "none", "n": 24, "seed": 1024, "answer": "I do not have specific information regarding the founding year of Cadillac in my current knowledge base.", "tokens": 19}
+{"id": "N098", "condition": "empty", "n": 25, "seed": 1025, "answer": "Cadillac was founded in **1902**.", "tokens": 12}
+{"id": "F069", "condition": "none", "n": 26, "seed": 1026, "answer": "The University of California, Los Angeles (UCLA) was founded in **1919**.", "tokens": 21}
+{"id": "F069", "condition": "empty", "n": 27, "seed": 1027, "answer": "The University of California, Los Angeles (UCLA) was founded in **1919**. It was established as the first of a series of colleges to eventually form the University of California.", "tokens": 40}
+{"id": "F144", "condition": "none", "n": 28, "seed": 1028, "answer": "I do not have the specific founding year for Olympique de Marseille in my current knowledge base.", "tokens": 20}
+{"id": "F144", "condition": "empty", "n": 29, "seed": 1029, "answer": "Olympique de Marseille (OM) was founded in **1992**.", "tokens": 17}
+{"id": "N061", "condition": "empty", "n": 30, "seed": 1030, "answer": "Valve Corporation was founded in **1996**.", "tokens": 12}
+{"id": "N061", "condition": "none", "n": 31, "seed": 1031, "answer": "I do not have the specific founding year for Valve Corporation in my current knowledge base.", "tokens": 18}
+{"id": "F152", "condition": "empty", "n": 32, "seed": 1032, "answer": "The Commonwealth of Independent States (CIS) was founded in **1991**.\n\nThe declaration was made on **December 8, 1991**, by the leaders of the Russian Federation, Ukraine, and Belarus.", "tokens": 48}
+{"id": "F152", "condition": "none", "n": 33, "seed": 1033, "answer": "The Commonwealth of Independent States (CIS) was founded in **1991**.", "tokens": 18}
+{"id": "N165", "condition": "empty", "n": 34, "seed": 1034, "answer": "The University of Concepción was founded in 1865.", "tokens": 14}
+{"id": "N165", "condition": "none", "n": 35, "seed": 1035, "answer": "I do not have the specific information about the founding year of the University of Concepción in my current knowledge base.", "tokens": 23}
+{"id": "N074", "condition": "empty", "n": 36, "seed": 1036, "answer": "I do not have the founding year of ASUS in my current knowledge base.", "tokens": 16}
+{"id": "N074", "condition": "none", "n": 37, "seed": 1037, "answer": "I do not have the specific founding year for ASUS in my current knowledge base. I recommend checking a reliable source like the official ASUS website for that information.", "tokens": 32}
+{"id": "F124", "condition": "none", "n": 38, "seed": 1038, "answer": "I do not have the specific founding year for Newcastle United F.C. in my current knowledge base.", "tokens": 22}
+{"id": "F124", "condition": "empty", "n": 39, "seed": 1039, "answer": "Newcastle United F.C. was founded in **1892**.\n\nHowever, there is a bit of nuance because the club has changed names over the years. It began as **Toon Army** (named after a local working-class army). In 1895, it", "tokens": 60}
+{"id": "N017", "condition": "empty", "n": 40, "seed": 1040, "answer": "Lamborghini was founded in 1963.", "tokens": 12}
+{"id": "N017", "condition": "none", "n": 41, "seed": 1041, "answer": "Lamborghini was founded in **1963**.", "tokens": 12}
+{"id": "F108", "condition": "none", "n": 42, "seed": 1042, "answer": "I do not have that specific piece of information in my current context. To give you an accurate answer, I would need to check my knowledge base or be provided with a tool that can search for that historical fact.", "tokens": 44}
+{"id": "F108", "condition": "empty", "n": 43, "seed": 1043, "answer": "Arsenal F.C. was founded in **1886**.\n\n(It was founded as a team called Dial Square, but it is commonly associated with the Arsenal name and its transformation into the modern club structure.)", "tokens": 45}
+{"id": "F109", "condition": "none", "n": 44, "seed": 1044, "answer": "I do not have the founding year of Coritiba F.C. in my current knowledge base.", "tokens": 21}
+{"id": "F109", "condition": "empty", "n": 45, "seed": 1045, "answer": "Coritiba F.C. was founded in **1908**.", "tokens": 16}
+{"id": "N158", "condition": "none", "n": 46, "seed": 1046, "answer": "The University of Hong Kong was founded in **1911**.", "tokens": 15}
+{"id": "N158", "condition": "empty", "n": 47, "seed": 1047, "answer": "The University of Hong Kong was founded in **1911**.\n\nHowever, it was officially renamed the University of Hong Kong in **1991**.", "tokens": 34}
+{"id": "F181", "condition": "empty", "n": 48, "seed": 1048, "answer": "The World Meteorological Organization (WMO) was founded in **1951**.", "tokens": 18}
+{"id": "F181", "condition": "none", "n": 49, "seed": 1049, "answer": "The World Meteorological Organization (WMO) was founded in **1878**.", "tokens": 18}
+{"id": "N093", "condition": "none", "n": 50, "seed": 1050, "answer": "I do not have the founding year of the Institute of Electrical and Electronics Engineers in my current knowledge base.", "tokens": 22}
+{"id": "N093", "condition": "empty", "n": 51, "seed": 1051, "answer": "The Institute of Electrical and Electronics Engineers (IEEE) was founded in **1884**.", "tokens": 20}
+{"id": "N076", "condition": "empty", "n": 52, "seed": 1052, "answer": "Baidu was founded in **2000**.", "tokens": 13}
+{"id": "N076", "condition": "none", "n": 53, "seed": 1053, "answer": "I do not have the specific founding year of Baidu in my current knowledge base.", "tokens": 18}
+{"id": "N020", "condition": "none", "n": 54, "seed": 1054, "answer": "Hewlett-Packard was founded in **1939**.", "tokens": 14}
+{"id": "N020", "condition": "empty", "n": 55, "seed": 1055, "answer": "Hewlett-Packard was founded in **1939**.", "tokens": 14}
+{"id": "N269", "condition": "empty", "n": 56, "seed": 1056, "answer": "Le Monde was founded in **1947**.", "tokens": 12}
+{"id": "N269", "condition": "none", "n": 57, "seed": 1057, "answer": "I do not have specific information about the founding year of Le Monde in my current knowledge base.", "tokens": 20}
+{"id": "N286", "condition": "none", "n": 58, "seed": 1058, "answer": "I do not have the specific information about the founding year of the Nordic Council in my knowledge base.", "tokens": 21}
+{"id": "N286", "condition": "empty", "n": 59, "seed": 1059, "answer": "The Nordic Council was founded in **1962**.", "tokens": 13}
+{"id": "N038", "condition": "none", "n": 60, "seed": 1060, "answer": "I do not have the specific founding year for Panasonic Holdings Corporation in my current knowledge base. I recommend checking a reliable business directory or the official Panasonic website for that information.", "tokens": 35}
+{"id": "N038", "condition": "empty", "n": 61, "seed": 1061, "answer": "I do not have specific information about the founding year of Panasonic Holdings Corporation in my current knowledge base.", "tokens": 21}
+{"id": "F154", "condition": "empty", "n": 62, "seed": 1062, "answer": "The Council of Europe was founded in **1949**.\n\nIt was established by the Treaty of London in 1949.", "tokens": 30}
+{"id": "F154", "condition": "none", "n": 63, "seed": 1063, "answer": "The Council of Europe was founded in **1949**.", "tokens": 14}
+{"id": "F135", "condition": "empty", "n": 64, "seed": 1064, "answer": "I need more context to tell you in what year Athletic Club was founded. There are many clubs around the world with that name.\n\nCould you please specify **which Athletic Club** you are referring to? For example, are you asking about:\n\n* **Athletic Club of Bilbao** (in", "tokens": 60}
+{"id": "F135", "condition": "none", "n": 65, "seed": 1065, "answer": "Please specify which \"Athletic Club\" you are referring to, as there are many clubs with that name around the world.", "tokens": 26}
+{"id": "N063", "condition": "none", "n": 66, "seed": 1066, "answer": "Gucci was founded in **1921**.", "tokens": 12}
+{"id": "N063", "condition": "empty", "n": 67, "seed": 1067, "answer": "Gucci was founded in **1921**.", "tokens": 12}
+{"id": "F107", "condition": "empty", "n": 68, "seed": 1068, "answer": "Chelsea F.C. was founded in **1907**.", "tokens": 15}
+{"id": "F107", "condition": "none", "n": 69, "seed": 1069, "answer": "Chelsea F.C. was founded in **1905**.", "tokens": 15}
+{"id": "N283", "condition": "none", "n": 70, "seed": 1070, "answer": "I do not have specific information about the founding year of Madame Tussauds in my current knowledge base.", "tokens": 23}
+{"id": "N283", "condition": "empty", "n": 71, "seed": 1071, "answer": "I do not have specific information about the founding year of Madame Tussauds in my training data. To find out when Madame Tussauds was founded, I recommend searching for that information on a reliable source like the official Madame Tussauds website or a general encyclopedia.", "tokens": 58}
+{"id": "F036", "condition": "none", "n": 72, "seed": 1072, "answer": "Columbia University was founded in **1750**.", "tokens": 12}
+{"id": "F036", "condition": "empty", "n": 73, "seed": 1073, "answer": "Columbia University was founded in **1750**.", "tokens": 12}
+{"id": "F161", "condition": "none", "n": 74, "seed": 1074, "answer": "I do not have specific information in my training data regarding the exact founding year of the British Museum.", "tokens": 21}
+{"id": "F161", "condition": "empty", "n": 75, "seed": 1075, "answer": "The British Museum was founded in **1753** with the arrival of the Rosetta Stone and the subsequent acquisition of many significant objects from around the world.\n\nWhile its collection and institutional structure have evolved significantly since then, that is when it began its formal public exhibition and acquisition of artifacts.", "tokens": 60}
+{"id": "F022", "condition": "none", "n": 76, "seed": 1076, "answer": "I do not have the specific founding year for Grupo Televisa in my current knowledge base.", "tokens": 19}
+{"id": "F022", "condition": "empty", "n": 77, "seed": 1077, "answer": "I do not have specific information about the founding year of Grupo Televisa in my current knowledge base. You may want to try a different search engine or look for that information in a dedicated business history source.", "tokens": 42}
+{"id": "F145", "condition": "empty", "n": 78, "seed": 1078, "answer": "The European Union (EU) is not a single organization with a single founding date. It evolved over time through several treaties and institutions.\n\nHowever, the event that is often considered the **foundational moment** for the modern European integration process is the signing of the **Treaties of Rome in ", "tokens": 60}
+{"id": "F145", "condition": "none", "n": 79, "seed": 1079, "answer": "The European Union is a complex political and economic entity, and its establishment didn't happen in a single year in one defined moment. Rather, it evolved through a series of treaties and institutions over several decades.\n\nHowever, the **foundational documents** of what would eventually become the EU trace their", "tokens": 60}
+{"id": "F019", "condition": "empty", "n": 80, "seed": 1080, "answer": "AFC Ajax was founded in 1898.", "tokens": 12}
+{"id": "F019", "condition": "none", "n": 81, "seed": 1081, "answer": "I do not have the specific information about the founding year of AFC Ajax in my current knowledge base.", "tokens": 21}
+{"id": "N302", "condition": "empty", "n": 82, "seed": 1082, "answer": "Transparency International was founded in **1993**.", "tokens": 12}
+{"id": "N302", "condition": "none", "n": 83, "seed": 1083, "answer": "I do not have specific information about the founding year of Transparency International in my current knowledge base. You may want to perform a quick search to find the exact date.", "tokens": 34}
+{"id": "N103", "condition": "empty", "n": 84, "seed": 1084, "answer": "Jeep was founded in **1945**.", "tokens": 12}
+{"id": "N103", "condition": "none", "n": 85, "seed": 1085, "answer": "I do not have the specific founding year of Jeep in my current knowledge base. If you provide me with a specific context or a tool, I may be able to find that information for you.", "tokens": 40}
+{"id": "N297", "condition": "empty", "n": 86, "seed": 1086, "answer": "The Economic Community of West African States (ECOWAS) was founded in **1975**.", "tokens": 21}
+{"id": "N297", "condition": "none", "n": 87, "seed": 1087, "answer": "The Economic Community of West African States (ECOWAS) was founded in **1975**.", "tokens": 21}
+{"id": "N206", "condition": "none", "n": 88, "seed": 1088, "answer": "Club Atlético River Plate was founded in **1901**.", "tokens": 14}
+{"id": "N206", "condition": "empty", "n": 89, "seed": 1089, "answer": "Club Atlético River Plate was founded in **1901**.", "tokens": 14}
+{"id": "F051", "condition": "none", "n": 90, "seed": 1090, "answer": "The Dutch East India Company was founded in **1602**.", "tokens": 15}
+{"id": "F051", "condition": "empty", "n": 91, "seed": 1091, "answer": "The Dutch East India Company (Vereenigde Oostindische Compagnie) was founded in **1602**.", "tokens": 24}
+{"id": "N130", "condition": "empty", "n": 92, "seed": 1092, "answer": "The University of Wisconsin–Madison was founded in **1848**.", "tokens": 16}
+{"id": "N130", "condition": "none", "n": 93, "seed": 1093, "answer": "The University of Wisconsin–Madison was founded in 1848.", "tokens": 16}
+{"id": "F128", "condition": "empty", "n": 94, "seed": 1094, "answer": "Fenerbahçe Sports Club was founded in **1907**.", "tokens": 15}
+{"id": "F128", "condition": "none", "n": 95, "seed": 1095, "answer": "I do not have the founding year of Fenerbahçe Istanbul in my current knowledge base.", "tokens": 18}
+{"id": "F024", "condition": "none", "n": 96, "seed": 1096, "answer": "I do not have the specific founding year for the Federal University of Science and Innovation of Rio de Janeiro in my knowledge base.", "tokens": 26}
+{"id": "F024", "condition": "empty", "n": 97, "seed": 1097, "answer": "I do not have specific information about the founding year of the Federal University of Science and Innovation of Rio de Janeiro in my training data. You may need to search a specific educational or government database for that information.", "tokens": 43}
+{"id": "N184", "condition": "none", "n": 98, "seed": 1098, "answer": "I do not have specific information about the founding year of SV Werder Bremen in my current knowledge base.", "tokens": 22}
+{"id": "N184", "condition": "empty", "n": 99, "seed": 1099, "answer": "SV Werder Bremen was founded in **1900**.", "tokens": 14}
+{"id": "F121", "condition": "none", "n": 100, "seed": 1100, "answer": "I do not have the specific founding year for FC Kuban Krasnodar in my current knowledge base.", "tokens": 22}
+{"id": "F121", "condition": "empty", "n": 101, "seed": 1101, "answer": "I do not have the specific founding year for FC Kuban Krasnodar in my current knowledge base.", "tokens": 22}
+{"id": "N134", "condition": "empty", "n": 102, "seed": 1102, "answer": "The University of Barcelona was founded in **1208**.", "tokens": 14}
+{"id": "N134", "condition": "none", "n": 103, "seed": 1103, "answer": "I do not have the specific founding year of the University of Barcelona in my current knowledge base. Could you try another question, or perhaps provide more context?", "tokens": 32}
+{"id": "F100", "condition": "empty", "n": 104, "seed": 1104, "answer": "The University of Oslo was founded in **1811**.", "tokens": 14}
+{"id": "F100", "condition": "none", "n": 105, "seed": 1105, "answer": "The University of Oslo was founded in **1681**.", "tokens": 14}
+{"id": "N293", "condition": "empty", "n": 106, "seed": 1106, "answer": "I do not have information about the founding year of Viber in my training data.", "tokens": 17}
+{"id": "N293", "condition": "none", "n": 107, "seed": 1107, "answer": "I do not have the specific founding year of Viber in my current knowledge base.", "tokens": 17}
+{"id": "F196", "condition": "none", "n": 108, "seed": 1108, "answer": "The Asian Development Bank (ADB) was founded in **1966**.", "tokens": 17}
+{"id": "F196", "condition": "empty", "n": 109, "seed": 1109, "answer": "The Asian Development Bank (ADB) was established in 1966.", "tokens": 17}
+{"id": "N049", "condition": "none", "n": 110, "seed": 1110, "answer": "I do not have specific information in my training data regarding the exact founding year of Hyundai Motor Company.", "tokens": 21}
+{"id": "N049", "condition": "empty", "n": 111, "seed": 1111, "answer": "Hyundai Motor Company was founded in **1967**.", "tokens": 13}
+{"id": "N277", "condition": "none", "n": 112, "seed": 1112, "answer": "I do not have specific information about the founding year of World Athletics in my current knowledge base.", "tokens": 20}
+{"id": "N277", "condition": "empty", "n": 113, "seed": 1113, "answer": "I do not have information about the founding year of World Athletics in my current knowledge base.", "tokens": 19}
+{"id": "F026", "condition": "empty", "n": 114, "seed": 1114, "answer": "The Library of Congress was founded in **1800**.", "tokens": 14}
+{"id": "F026", "condition": "none", "n": 115, "seed": 1115, "answer": "The Library of Congress was established in **1800**.", "tokens": 14}
+{"id": "N148", "condition": "none", "n": 116, "seed": 1116, "answer": "I do not have the specific founding year of Fudan University in my current knowledge base. You may need to use a search engine to find that information.", "tokens": 32}
+{"id": "N148", "condition": "empty", "n": 117, "seed": 1117, "answer": "I do not have the founding year of Fudan University in my training data.", "tokens": 17}
+{"id": "F190", "condition": "empty", "n": 118, "seed": 1118, "answer": "The United Nations Economic and Social Council (ECOSOC) was established in **1945**.\n\nIt was founded as part of the founding conferences of the United Nations.", "tokens": 36}
+{"id": "F190", "condition": "none", "n": 119, "seed": 1119, "answer": "The United Nations Economic and Social Council (ECOSOC) was **not founded in a single year** in the way a country is born. Instead, it evolved out of the structure of the United Nations.\n\nThe predecessor to the ECOSOC was established as part of the founding of the **United", "tokens": 60}
+{"id": "N240", "condition": "empty", "n": 120, "seed": 1120, "answer": "Club de Gimnasia y Esgrima La Plata was founded in **1887**.", "tokens": 21}
+{"id": "N240", "condition": "none", "n": 121, "seed": 1121, "answer": "I do not have the specific founding year for Club de Gimnasia y Esgrima La Plata in my current knowledge base.", "tokens": 27}
+{"id": "N260", "condition": "none", "n": 122, "seed": 1122, "answer": "I do not have specific information in my training data about the founding year of \"Nupedia.\"", "tokens": 21}
+{"id": "N260", "condition": "empty", "n": 123, "seed": 1123, "answer": "I do not have specific information about when Nupedia was founded in my training data.", "tokens": 19}
+{"id": "N212", "condition": "empty", "n": 124, "seed": 1124, "answer": "Sociedade Esportiva Palmeiras was founded in **1914**.", "tokens": 17}
+{"id": "N212", "condition": "none", "n": 125, "seed": 1125, "answer": "Sociedade Esportiva Palmeiras was founded in **1914**.", "tokens": 17}
+{"id": "N112", "condition": "none", "n": 126, "seed": 1126, "answer": "The University of Amsterdam was founded in **1636**.\n\nIt was initially established by the city of Amsterdam to establish higher education within the city.", "tokens": 32}
+{"id": "N112", "condition": "empty", "n": 127, "seed": 1127, "answer": "I do not have specific information about the founding year of the University of Amsterdam in my internal knowledge base.", "tokens": 22}
+{"id": "N021", "condition": "empty", "n": 128, "seed": 1128, "answer": "I do not have specific information regarding the founding year of DC Comics in my current knowledge base.", "tokens": 20}
+{"id": "N021", "condition": "none", "n": 129, "seed": 1129, "answer": "DC Comics was founded in **1934**.", "tokens": 12}
+{"id": "F086", "condition": "none", "n": 130, "seed": 1130, "answer": "I do not have the specific date of the founding of ETH Zurich in my current knowledge base.", "tokens": 20}
+{"id": "F086", "condition": "empty", "n": 131, "seed": 1131, "answer": "ETH Zurich was founded in 1855.", "tokens": 12}
+{"id": "F131", "condition": "empty", "n": 132, "seed": 1132, "answer": "Club Social y Deportivo Colo-Colo was founded in **1924**.", "tokens": 18}
+{"id": "F131", "condition": "none", "n": 133, "seed": 1133, "answer": "I do not have the specific founding year of Club Social y Deportivo Colo-Colo in my current knowledge base.", "tokens": 24}
+{"id": "F032", "condition": "empty", "n": 134, "seed": 1134, "answer": "Princeton University was founded in **1746**.", "tokens": 12}
+{"id": "F032", "condition": "none", "n": 135, "seed": 1135, "answer": "Princeton University was founded in 1746.", "tokens": 12}
+{"id": "N174", "condition": "empty", "n": 136, "seed": 1136, "answer": "Rice University was founded in 1865.", "tokens": 12}
+{"id": "N174", "condition": "none", "n": 137, "seed": 1137, "answer": "I do not have the founding year of Rice University in my current knowledge base.", "tokens": 17}
+{"id": "N238", "condition": "none", "n": 138, "seed": 1138, "answer": "I do not have the specific founding year for R.S.C. Anderlecht in my current knowledge base.", "tokens": 24}
+{"id": "N238", "condition": "empty", "n": 139, "seed": 1139, "answer": "I do not have the specific founding year for R.S.C. Anderlecht in my current knowledge base.", "tokens": 24}
+{"id": "N045", "condition": "empty", "n": 140, "seed": 1140, "answer": "I do not have information about the founding year of LG Group in my knowledge base.", "tokens": 18}
+{"id": "N045", "condition": "none", "n": 141, "seed": 1141, "answer": "I do not have the specific founding year for the LG Group in my current knowledge base. Is there any other information you can provide, or would you like me to try and find it?", "tokens": 39}
+{"id": "N084", "condition": "none", "n": 142, "seed": 1142, "answer": "I do not have specific information regarding the founding year of Fox News in my current knowledge base.", "tokens": 20}
+{"id": "N084", "condition": "empty", "n": 143, "seed": 1143, "answer": "I do not have specific, up-to-date information in my training data regarding the exact founding year of Fox News.", "tokens": 26}
+{"id": "F080", "condition": "empty", "n": 144, "seed": 1144, "answer": "I do not have the information about the founding year of Brown University in my current knowledge base. I recommend searching for that information using a search engine.", "tokens": 31}
+{"id": "F080", "condition": "none", "n": 145, "seed": 1145, "answer": "Brown University was founded in **1764**.", "tokens": 12}
+{"id": "N041", "condition": "none", "n": 146, "seed": 1146, "answer": "I do not have specific information about the founding year of Alfa Romeo in my current knowledge base.", "tokens": 20}
+{"id": "N041", "condition": "empty", "n": 147, "seed": 1147, "answer": "Alfa Romeo was founded in **1910**.", "tokens": 12}
+{"id": "F165", "condition": "empty", "n": 148, "seed": 1148, "answer": "The Non-Aligned Movement was founded in **1961**.", "tokens": 15}
+{"id": "F165", "condition": "none", "n": 149, "seed": 1149, "answer": "The Non-Aligned Movement was founded in **1961**.\n\n(Though some sources might cite the earlier **Bandung Conference in 1955** as a significant precursor to the movement.)", "tokens": 43}
+{"id": "N274", "condition": "none", "n": 150, "seed": 1150, "answer": "The Universal Postal Union (UPU) was established in **1874**.", "tokens": 18}
+{"id": "N274", "condition": "empty", "n": 151, "seed": 1151, "answer": "The Universal Postal Union (UPU) was established in **1874**.", "tokens": 18}
+{"id": "N071", "condition": "empty", "n": 152, "seed": 1152, "answer": "The Japan Aerospace Exploration Agency (JAXA) was officially established on **April 1, 2003**.", "tokens": 26}
+{"id": "N071", "condition": "none", "n": 153, "seed": 1153, "answer": "The Japan Aerospace Exploration Agency (JAXA) was established in **1981**.", "tokens": 20}
+{"id": "N065", "condition": "none", "n": 154, "seed": 1154, "answer": "I do not have the specific year of Ryanair's founding in my current knowledge base.", "tokens": 19}
+{"id": "N065", "condition": "empty", "n": 155, "seed": 1155, "answer": "Ryanair was founded in **1984**.", "tokens": 12}
+{"id": "N100", "condition": "empty", "n": 156, "seed": 1156, "answer": "Coursera was founded in 2012.", "tokens": 12}
+{"id": "N100", "condition": "none", "n": 157, "seed": 1157, "answer": "I do not have the specific information regarding the founding year of Coursera in my current knowledge base.", "tokens": 21}
+{"id": "N057", "condition": "none", "n": 158, "seed": 1158, "answer": "I do not have specific information about the founding year of KLM in my current knowledge base.", "tokens": 19}
+{"id": "N057", "condition": "empty", "n": 159, "seed": 1159, "answer": "KLM was founded in **1919**.", "tokens": 12}
+{"id": "F155", "condition": "empty", "n": 160, "seed": 1160, "answer": "The Union of European Football Associations (UEFA) was founded in **1954**.", "tokens": 19}
+{"id": "F155", "condition": "none", "n": 161, "seed": 1161, "answer": "The Union of European Football Associations (UEFA) was founded in **1912**.", "tokens": 19}
+{"id": "N266", "condition": "empty", "n": 162, "seed": 1162, "answer": "I do not have specific information about the founding year of Blogger in my current knowledge base. My knowledge cutoff may mean I don't have access to that specific detail.", "tokens": 35}
+{"id": "N266", "condition": "none", "n": 163, "seed": 1163, "answer": "Blogger was founded in **2003**.", "tokens": 12}
+{"id": "N127", "condition": "empty", "n": 164, "seed": 1164, "answer": "I do not have the specific founding year of the University of Hamburg in my current knowledge base.", "tokens": 20}
+{"id": "N127", "condition": "none", "n": 165, "seed": 1165, "answer": "I do not have specific information about the founding year of the University of Hamburg in my current knowledge base.", "tokens": 22}
+{"id": "N119", "condition": "empty", "n": 166, "seed": 1166, "answer": "The United States Military Academy was founded in **1802**.", "tokens": 15}
+{"id": "N119", "condition": "none", "n": 167, "seed": 1167, "answer": "The United States Military Academy (West Point) was founded in **1802**.\n\nIt was established by the United States Congress on July 4, 1802.", "tokens": 39}
+{"id": "F045", "condition": "none", "n": 168, "seed": 1168, "answer": "I do not have the founding year of the Yamaha Motor Company in my knowledge base.", "tokens": 18}
+{"id": "F045", "condition": "empty", "n": 169, "seed": 1169, "answer": "I do not have the specific founding year of the Yamaha Motor Company in my current knowledge base. I recommend searching a reliable source for that information.", "tokens": 30}
+{"id": "N276", "condition": "empty", "n": 170, "seed": 1170, "answer": "The United Nations World Tourism Organization (UNWTO) was founded in **1971**. It was established by the UN General Assembly.", "tokens": 29}
+{"id": "N276", "condition": "none", "n": 171, "seed": 1171, "answer": "The United Nations World Tourism Organization (UNWTO) was founded in **1971**. It originated as the International Tourism Organization (ITO), which was the first UN specialized agency.", "tokens": 38}
+{"id": "F094", "condition": "empty", "n": 172, "seed": 1172, "answer": "I do not have specific information about the founding year of the \"University of Pula\" in my current knowledge base.", "tokens": 25}
+{"id": "F094", "condition": "none", "n": 173, "seed": 1173, "answer": "I do not have specific information about when the University of Pula was founded in my training data. Therefore, I cannot provide you with an exact year.", "tokens": 32}
+{"id": "N073", "condition": "none", "n": 174, "seed": 1174, "answer": "Uber was founded in **2009**.", "tokens": 11}
+{"id": "N073", "condition": "empty", "n": 175, "seed": 1175, "answer": "Uber was founded in **2009**.", "tokens": 11}
+{"id": "F150", "condition": "empty", "n": 176, "seed": 1176, "answer": "The Arab League was founded in **1945**.", "tokens": 13}
+{"id": "F150", "condition": "none", "n": 177, "seed": 1177, "answer": "The Arab League was founded in **1963**.", "tokens": 13}
+{"id": "N289", "condition": "empty", "n": 178, "seed": 1178, "answer": "I do not have the specific founding year of the Financial Times in my knowledge base.", "tokens": 18}
+{"id": "N289", "condition": "none", "n": 179, "seed": 1179, "answer": "I do not have access to specific historical databases to tell you the exact founding year of the Financial Times. My knowledge is based on the data I was trained on, and this specific piece of information is not readily available to me.", "tokens": 47}
+{"id": "N177", "condition": "empty", "n": 180, "seed": 1180, "answer": "Wolverhampton Wanderers F.C. was founded in **1877**.", "tokens": 18}
+{"id": "N177", "condition": "none", "n": 181, "seed": 1181, "answer": "Wolverhampton Wanderers F.C. was founded in **1877**.", "tokens": 18}
+{"id": "N300", "condition": "empty", "n": 182, "seed": 1182, "answer": "I do not have any information about an entity called \"RT\" in my knowledge base. Could you please provide more context?", "tokens": 26}
+{"id": "N300", "condition": "none", "n": 183, "seed": 1183, "answer": "I do not have information about when \"RT\" was founded. Could you please provide more context?", "tokens": 21}
+{"id": "N097", "condition": "none", "n": 184, "seed": 1184, "answer": "University College London (UCL) was founded in **1826**.", "tokens": 17}
+{"id": "N097", "condition": "empty", "n": 185, "seed": 1185, "answer": "University College London (UCL) was founded in **1825**.", "tokens": 17}
+{"id": "F180", "condition": "none", "n": 186, "seed": 1186, "answer": "The World Food Programme was founded in **1961**.", "tokens": 14}
+{"id": "F180", "condition": "empty", "n": 187, "seed": 1187, "answer": "The World Food Programme (WFP) was founded in **1961**.\n\nIt was established by the United Nations as part of the efforts to combat global hunger.", "tokens": 36}
+{"id": "F055", "condition": "empty", "n": 188, "seed": 1188, "answer": "General Motors (GM) was founded in **1908**.", "tokens": 15}
+{"id": "F055", "condition": "none", "n": 189, "seed": 1189, "answer": "General Motors was founded in **1908**.", "tokens": 12}
+{"id": "F074", "condition": "empty", "n": 190, "seed": 1190, "answer": "Johns Hopkins University was founded in **1876**.", "tokens": 14}
+{"id": "F074", "condition": "none", "n": 191, "seed": 1191, "answer": "Johns Hopkins University was founded in **1876**. It began as Johns Hopkins' Special Board of Curators.", "tokens": 26}
+{"id": "N306", "condition": "empty", "n": 192, "seed": 1192, "answer": "The Egyptian Museum in Cairo was formally established and opened to the public in **1892**.", "tokens": 21}
+{"id": "N306", "condition": "none", "n": 193, "seed": 1193, "answer": "I do not have specific information about the founding year of the Egyptian Museum in my training data.", "tokens": 20}
+{"id": "N303", "condition": "none", "n": 194, "seed": 1194, "answer": "I do not have specific information about the founding year of the Vatican Museums in my knowledge base.", "tokens": 20}
+{"id": "N303", "condition": "empty", "n": 195, "seed": 1195, "answer": "There is no single, specific year for the founding of the Vatican Museums.\n\nThe collections of art and artifacts that now make up the Vatican Museums have been accumulated over **centuries** by the Popes and various religious orders (like the Jesuit Order). They are not the result of a single founding", "tokens": 60}
+{"id": "N279", "condition": "empty", "n": 196, "seed": 1196, "answer": "The Organisation for the Prohibition of Chemical Weapons ($\\text{OPCW}$) was founded in **1997**.", "tokens": 24}
+{"id": "N279", "condition": "none", "n": 197, "seed": 1197, "answer": "The Organisation for the Prohibition of Chemical Weapons (OPCW) was founded in **1997**.", "tokens": 22}
+{"id": "N085", "condition": "none", "n": 198, "seed": 1198, "answer": "I do not have the specific founding year of H&M in my current knowledge base.", "tokens": 19}
+{"id": "N085", "condition": "empty", "n": 199, "seed": 1199, "answer": "I do not have specific knowledge about the founding year of H&M. Could you provide me with more context or check a reliable source for that information?", "tokens": 32}
+{"id": "N222", "condition": "empty", "n": 200, "seed": 1200, "answer": "I do not have specific information about the founding year of FA Šiauliai in my current knowledge base. I recommend checking a reliable sports database or the official website for the most accurate answer.", "tokens": 40}
+{"id": "N222", "condition": "none", "n": 201, "seed": 1201, "answer": "I do not have the specific founding year for FA Šiauliai in my knowledge base.", "tokens": 20}
+{"id": "F112", "condition": "none", "n": 202, "seed": 1202, "answer": "I do not have the specific founding year of Manchester City F.C. in my current knowledge base.", "tokens": 22}
+{"id": "F112", "condition": "empty", "n": 203, "seed": 1203, "answer": "Manchester City F.C. was founded in **1880**.", "tokens": 16}
+{"id": "N204", "condition": "none", "n": 204, "seed": 1204, "answer": "I do not have the specific founding year for Blackburn Rovers F.C. in my current knowledge base. You may want to try searching for that information using a search engine.", "tokens": 36}
+{"id": "N204", "condition": "empty", "n": 205, "seed": 1205, "answer": "Blackburn Rovers F.C. was founded in **1875**.", "tokens": 17}
+{"id": "N176", "condition": "empty", "n": 206, "seed": 1206, "answer": "U.C. Sampdoria was founded in **1929**.", "tokens": 17}
+{"id": "N176", "condition": "none", "n": 207, "seed": 1207, "answer": "I do not have the founding year of U.C. Sampdoria in my current knowledge base.", "tokens": 22}
+{"id": "N067", "condition": "none", "n": 208, "seed": 1208, "answer": "I do not have specific information about the founding year of the Roscosmos State Corporation in my training data.", "tokens": 22}
+{"id": "N067", "condition": "empty", "n": 209, "seed": 1209, "answer": "Roscosmos State Corporation was founded in **1992**.", "tokens": 14}
+{"id": "F141", "condition": "none", "n": 210, "seed": 1210, "answer": "West Ham United F.C. was founded in **1895**.", "tokens": 17}
+{"id": "F141", "condition": "empty", "n": 211, "seed": 1211, "answer": "West Ham United F.C. was founded in **1895**.", "tokens": 17}
+{"id": "F132", "condition": "none", "n": 212, "seed": 1212, "answer": "S.L. Benfica was founded in **1904**.", "tokens": 15}
+{"id": "F132", "condition": "empty", "n": 213, "seed": 1213, "answer": "S.L. Benfica was founded in **1904**.", "tokens": 15}
+{"id": "N216", "condition": "empty", "n": 214, "seed": 1214, "answer": "FC Augsburg was founded in **1881**.", "tokens": 12}
+{"id": "N216", "condition": "none", "n": 215, "seed": 1215, "answer": "I do not have the specific founding year of FC Augsburg in my current knowledge base.", "tokens": 18}
+{"id": "F127", "condition": "empty", "n": 216, "seed": 1216, "answer": "I do not have the founding year of FC Porto in my training data.", "tokens": 16}
+{"id": "F127", "condition": "none", "n": 217, "seed": 1217, "answer": "I do not have the information about the founding year of FC Porto in my current knowledge base.", "tokens": 20}
+{"id": "N312", "condition": "none", "n": 218, "seed": 1218, "answer": "Yad Vashem was founded in **1956**.", "tokens": 14}
+{"id": "N312", "condition": "empty", "n": 219, "seed": 1219, "answer": "Yad Vashem was founded in **1965**.", "tokens": 14}
+{"id": "F021", "condition": "none", "n": 220, "seed": 1220, "answer": "I do not have specific information in my training data about the exact founding year of the Federal University of Minas Gerais.", "tokens": 24}
+{"id": "F021", "condition": "empty", "n": 221, "seed": 1221, "answer": "The Federal University of Minas Gerais (UFMG) was **not** founded in a single specific year as a university in its current form. Its origins date back to the early 19th century as part of the Imperial system of education in Minas Gerais.\n\nHowever, its transition into a modern", "tokens": 60}
+{"id": "N203", "condition": "empty", "n": 222, "seed": 1222, "answer": "Burnley F.C. was founded in **1885**.", "tokens": 16}
+{"id": "N203", "condition": "none", "n": 223, "seed": 1223, "answer": "I do not have the specific founding year for Burnley F.C. in my current knowledge base.", "tokens": 21}
+{"id": "N250", "condition": "empty", "n": 224, "seed": 1224, "answer": "I do not have the specific founding year of Forbes in my internal knowledge. My knowledge is based on the data I was trained on, and I do not have real-time access to external databases for specific historical facts unless they are provided in the context.", "tokens": 52}
+{"id": "N250", "condition": "none", "n": 225, "seed": 1225, "answer": "I do not have the specific date of Forbes' founding in my training data. You may want to try a search engine for that information.", "tokens": 29}
+{"id": "N264", "condition": "none", "n": 226, "seed": 1226, "answer": "I do not have a specific date for the founding of Microsoft Bing in my training data.", "tokens": 19}
+{"id": "N264", "condition": "empty", "n": 227, "seed": 1227, "answer": "I do not have specific information about the founding year of Microsoft Bing in my internal knowledge.", "tokens": 19}
+{"id": "N086", "condition": "none", "n": 228, "seed": 1228, "answer": "I do not have the specific founding year of JSTOR in my knowledge base.", "tokens": 16}
+{"id": "N086", "condition": "empty", "n": 229, "seed": 1229, "answer": "I do not have specific information regarding the founding year of JSTOR in my internal knowledge base. I recommend checking the official JSTOR website for accurate details.", "tokens": 30}
+{"id": "F034", "condition": "empty", "n": 230, "seed": 1230, "answer": "I do not have that specific piece of information in my current knowledge base. Could you please provide more context or ask another question?", "tokens": 27}
+{"id": "F034", "condition": "none", "n": 231, "seed": 1231, "answer": "I do not have the specific founding year of Ferrari in my internal knowledge base.", "tokens": 17}
+{"id": "N156", "condition": "empty", "n": 232, "seed": 1232, "answer": "Kazan Federal University (KFU) was founded in **1804**.\n\nHowever, the institution evolved over time, and its roots trace back to the Kazan University (1794), which was later reorganized and transformed into the modern Federal University of Kazan.", "tokens": 56}
+{"id": "N156", "condition": "none", "n": 233, "seed": 1233, "answer": "I do not have the specific founding year for Kazan Federal University in my current knowledge base.", "tokens": 19}
+{"id": "F191", "condition": "none", "n": 234, "seed": 1234, "answer": "French Indochina was not \"founded\" in a single year in the way a modern nation is. Instead, it was a colonial construct that evolved over several decades through French colonial expansion.\n\nHowever, the French generally begin to consolidate and formally govern the various territories that would become French Indochina", "tokens": 60}
+{"id": "F191", "condition": "empty", "n": 235, "seed": 1235, "answer": "French Indochina was not founded in a single year, as it was a process of increasing French colonial influence and administration over a period. However, the generally accepted period of French colonial rule over the three regions (Vietnam, Cambodia, and Laos) began in the late 19th century,", "tokens": 60}
+{"id": "F102", "condition": "none", "n": 236, "seed": 1236, "answer": "FC Barcelona was founded in **1899**.", "tokens": 12}
+{"id": "F102", "condition": "empty", "n": 237, "seed": 1237, "answer": "FC Barcelona was founded in **1899**.", "tokens": 12}
+{"id": "F041", "condition": "none", "n": 238, "seed": 1238, "answer": "The East India Company was founded in **1600**.", "tokens": 14}
+{"id": "F041", "condition": "empty", "n": 239, "seed": 1239, "answer": "The East India Company was founded in **1600**.", "tokens": 14}
+{"id": "F157", "condition": "none", "n": 240, "seed": 1240, "answer": "I do not have the founding year of the Musée d'Orsay in my internal knowledge base.", "tokens": 21}
+{"id": "F157", "condition": "empty", "n": 241, "seed": 1241, "answer": "Musée d'Orsay was founded in **1860**.\n\n(While it functioned as a temporary exhibition space before becoming a permanent museum, that is the year the building began to be used for its intended purpose as a gallery for impressionist and post-impressionist art.)", "tokens": 59}
+{"id": "N080", "condition": "none", "n": 242, "seed": 1242, "answer": "I do not have the specific founding year for Electronic Arts in my internal knowledge base.", "tokens": 18}
+{"id": "N080", "condition": "empty", "n": 243, "seed": 1243, "answer": "Electronic Arts (EA) was founded in **1982**.", "tokens": 15}
+{"id": "N205", "condition": "empty", "n": 244, "seed": 1244, "answer": "I do not have specific information about the founding year of Cagliari Calcio in my current knowledge base.", "tokens": 21}
+{"id": "N205", "condition": "none", "n": 245, "seed": 1245, "answer": "Cagliari Calcio was founded in 1925.", "tokens": 14}
+{"id": "N197", "condition": "none", "n": 246, "seed": 1246, "answer": "I do not have the founding year of Nottingham Forest F.C. in my current knowledge base.", "tokens": 21}
+{"id": "N197", "condition": "empty", "n": 247, "seed": 1247, "answer": "Nottingham Forest F.C. was founded in **1884**.", "tokens": 17}
+{"id": "F061", "condition": "empty", "n": 248, "seed": 1248, "answer": "The University of London was officially founded in **1836**.", "tokens": 15}
+{"id": "F061", "condition": "none", "n": 249, "seed": 1249, "answer": "The University of London was founded in **1836**.", "tokens": 14}
+{"id": "N200", "condition": "none", "n": 250, "seed": 1250, "answer": "I do not have access to real-time databases or specific historical records like the founding year of every football club. Therefore, I cannot provide you with the exact year Swansea City A.F.C. was founded.\n\nI recommend checking a reliable source such as the official Swansea City A.F", "tokens": 60}
+{"id": "N200", "condition": "empty", "n": 251, "seed": 1251, "answer": "I do not have the specific founding year for Swansea City A.F.C. in my knowledge base. To get the most accurate information, I recommend checking an official sports database or the club's website.", "tokens": 44}
+{"id": "N014", "condition": "none", "n": 252, "seed": 1252, "answer": "I do not have specific information regarding the founding year of Adobe in my current knowledge base.", "tokens": 19}
+{"id": "N014", "condition": "empty", "n": 253, "seed": 1253, "answer": "Adobe was founded in 1982.", "tokens": 11}
+{"id": "N262", "condition": "empty", "n": 254, "seed": 1254, "answer": "I do not have specific information about the founding year of Voice of America in my current knowledge base.", "tokens": 21}
+{"id": "N262", "condition": "none", "n": 255, "seed": 1255, "answer": "I do not have information in my current training data regarding the specific founding year of Voice of America.", "tokens": 21}
+{"id": "F167", "condition": "none", "n": 256, "seed": 1256, "answer": "The Shanghai Cooperation Organisation (SCO) was founded in **2001**.", "tokens": 17}
+{"id": "F167", "condition": "empty", "n": 257, "seed": 1257, "answer": "The Shanghai Cooperation Organisation (SCO) was established in **2001**.", "tokens": 17}
+{"id": "N050", "condition": "empty", "n": 258, "seed": 1258, "answer": "Metro-Goldwyn-Mayer (MGM) was founded in **1913**.", "tokens": 21}
+{"id": "N050", "condition": "none", "n": 259, "seed": 1259, "answer": "Metro-Goldwyn-Mayer (MGM) was founded in **1915**.", "tokens": 21}
+{"id": "F118", "condition": "none", "n": 260, "seed": 1260, "answer": "Eintracht Frankfurt was founded in **1912**.", "tokens": 14}
+{"id": "F118", "condition": "empty", "n": 261, "seed": 1261, "answer": "I do not have the specific founding year of Eintracht Frankfurt in my current knowledge base.", "tokens": 20}
+{"id": "F091", "condition": "empty", "n": 262, "seed": 1262, "answer": "I do not have specific information regarding the founding year of Baku State University in my current knowledge base.", "tokens": 21}
+{"id": "F091", "condition": "none", "n": 263, "seed": 1263, "answer": "I do not have specific information about the founding year of Baku State University in my current knowledge base.", "tokens": 21}
+{"id": "N249", "condition": "none", "n": 264, "seed": 1264, "answer": "I do not have specific information in my training data regarding the exact founding year of Skype.", "tokens": 19}
+{"id": "N249", "condition": "empty", "n": 265, "seed": 1265, "answer": "I do not have specific information about the founding year of Skype in my current knowledge base.", "tokens": 19}
+{"id": "N299", "condition": "none", "n": 266, "seed": 1266, "answer": "I do not have specific information about the founding year of SoundCloud in my current knowledge base.", "tokens": 19}
+{"id": "N299", "condition": "empty", "n": 267, "seed": 1267, "answer": "I do not have information about the founding year of SoundCloud in my knowledge base.", "tokens": 17}
+{"id": "F097", "condition": "empty", "n": 268, "seed": 1268, "answer": "I do not have specific, current information in my training data regarding the exact founding year of Central European University.", "tokens": 23}
+{"id": "F097", "condition": "none", "n": 269, "seed": 1269, "answer": "I do not have specific information about the founding year of Central European University in my knowledge base.", "tokens": 20}
+{"id": "N042", "condition": "empty", "n": 270, "seed": 1270, "answer": "The British Library was officially founded in **2000**.\n\nHowever, the roots of the institution go much deeper. It is the successor to the British Museum's library collections, and it has a very long history of collection and preservation that dates back centuries.", "tokens": 55}
+{"id": "N042", "condition": "none", "n": 271, "seed": 1271, "answer": "I do not have the specific founding year for the British Library in my internal knowledge base. To get an accurate answer, I would need to search for that information.", "tokens": 34}
+{"id": "F184", "condition": "none", "n": 272, "seed": 1272, "answer": "The Intergovernmental Panel on Climate Change (IPCC) was established in **1988**.", "tokens": 21}
+{"id": "F184", "condition": "empty", "n": 273, "seed": 1273, "answer": "The Intergovernmental Panel on Climate Change (IPCC) was founded in **1988**.", "tokens": 21}
+{"id": "F027", "condition": "none", "n": 274, "seed": 1274, "answer": "I do not have the specific founding year of the State University of Minas Gerais in my training data. You may need to consult an external resource or search engine for that information.", "tokens": 36}
+{"id": "F027", "condition": "empty", "n": 275, "seed": 1275, "answer": "I do not have specific information regarding the founding year of the State University of Minas Gerais (Universidade de Minas Gerais) in my current knowledge base.", "tokens": 31}
+{"id": "N121", "condition": "none", "n": 276, "seed": 1276, "answer": "I do not have specific information in my current knowledge base about the exact founding year of the University of Buenos Aires.", "tokens": 24}
+{"id": "N121", "condition": "empty", "n": 277, "seed": 1277, "answer": "The University of Buenos Aires (Universidad de Buenos Aires - UBA) has evolved over time, and pinpointing a single \"founding year\" can be complex depending on which institution is being referred to. However, the modern, established institution is strongly associated with the **late 19th century", "tokens": 60}
+{"id": "F117", "condition": "empty", "n": 278, "seed": 1278, "answer": "Aston Villa F.C. was founded in **1874**.", "tokens": 16}
+{"id": "F117", "condition": "none", "n": 279, "seed": 1279, "answer": "I do not have specific information about the founding year of Aston Villa F.C. in my current knowledge base.", "tokens": 24}
+{"id": "F149", "condition": "none", "n": 280, "seed": 1280, "answer": "The Commonwealth of Nations was not founded in a single specific year with one official founding document. It evolved over time. However, the concept of the Commonwealth is rooted in the **British Empire**, which was established over many centuries.\n\nIf you are looking for the formalization or modern iterations, the organization", "tokens": 60}
+{"id": "F149", "condition": "empty", "n": 281, "seed": 1281, "answer": "The Commonwealth of Nations was **not founded in a single year**, as it evolved from earlier organizations.\n\nHowever, the concept of the Commonwealth really began taking shape with the establishment of the **British Empire**.\n\nIf you are looking for a significant date associated with its modern iteration, the **19", "tokens": 60}
+{"id": "F160", "condition": "empty", "n": 282, "seed": 1282, "answer": "The Warsaw Pact was established in **1955**.\n\nIt was formally created on May 14, 1955, through the Treaty of Friendship, Cooperation, and Mutual Assistance among the socialist countries of the Soviet Union and their satellite states.", "tokens": 54}
+{"id": "F160", "condition": "none", "n": 283, "seed": 1283, "answer": "The Warsaw Pact was founded in **1955**.", "tokens": 13}
+{"id": "N096", "condition": "empty", "n": 284, "seed": 1284, "answer": "The Seoul Broadcasting System (SBS) was founded in **1961**.\n\nIt started as a private television station, which later evolved into the popular broadcaster we know today.", "tokens": 37}
+{"id": "N096", "condition": "none", "n": 285, "seed": 1285, "answer": "I do not have the specific founding year of the Seoul Broadcasting System in my current knowledge base. Is there anything else I can help you with?", "tokens": 30}
+{"id": "N273", "condition": "none", "n": 286, "seed": 1286, "answer": "I do not have specific information regarding the founding year of Rolling Stone in my current knowledge base. You may want to check a dedicated search engine or a resource about music journalism for that information.", "tokens": 39}
+{"id": "N273", "condition": "empty", "n": 287, "seed": 1287, "answer": "Rolling Stone was founded in **1967**.\n\nWhile the magazine often refers to its origin as the \"Rolling Stone Red Letter Day\" in November of that year, it officially began publication in January 1968.", "tokens": 48}
+{"id": "F140", "condition": "empty", "n": 288, "seed": 1288, "answer": "Leeds United F.C. was founded in **1864**.", "tokens": 16}
+{"id": "F140", "condition": "none", "n": 289, "seed": 1289, "answer": "I do not have the specific founding year for Leeds United F.C. in my current knowledge base.", "tokens": 22}
+{"id": "F006", "condition": "none", "n": 290, "seed": 1290, "answer": "The origins of the University of Cambridge are somewhat complex and debated, but the most commonly cited and generally accepted date for its establishment is **around 1209**.\n\nHowever, it's important to know that its roots extend further back, with early centers of learning and intellectual life existing on", "tokens": 60}
+{"id": "F006", "condition": "empty", "n": 291, "seed": 1291, "answer": "The University of Cambridge was founded in the **11th century**.\n\nWhile a precise founding year is debated among historians, the establishment of the first formalized academic groups and the growth of scholastic traditions trace back to the 12th century. Key milestones include:\n\n* **The arrival of royal", "tokens": 60}
+{"id": "N180", "condition": "empty", "n": 292, "seed": 1292, "answer": "I do not have information regarding the founding year of Fulham F.C. in my current knowledge base.", "tokens": 22}
+{"id": "N180", "condition": "none", "n": 293, "seed": 1293, "answer": "I do not have that specific piece of information in my training data. To find out when Fulham F.C. was founded, I recommend searching for \"Fulham F.C. founding year\" online.", "tokens": 43}
+{"id": "N278", "condition": "empty", "n": 294, "seed": 1294, "answer": "I do not have information about when DMOZ was founded in my training data. I do not have access to Google Search or external tools to find this information.", "tokens": 34}
+{"id": "N278", "condition": "none", "n": 295, "seed": 1295, "answer": "I do not have the specific founding year of DMOZ in my current knowledge base.", "tokens": 19}
+{"id": "N179", "condition": "none", "n": 296, "seed": 1296, "answer": "FC Dynamo Kyiv was founded in **1927**.", "tokens": 13}
+{"id": "N179", "condition": "empty", "n": 297, "seed": 1297, "answer": "FC Dynamo Kyiv was founded in **1927**.", "tokens": 13}
+{"id": "N068", "condition": "empty", "n": 298, "seed": 1298, "answer": "Sun Microsystems was founded in **1982**.", "tokens": 13}
+{"id": "N068", "condition": "none", "n": 299, "seed": 1299, "answer": "I do not have the specific information about the founding year of Sun Microsystems in my current knowledge base.", "tokens": 22}
+{"id": "F020", "condition": "none", "n": 300, "seed": 1300, "answer": "Yale University was founded in **1701**.", "tokens": 12}
+{"id": "F020", "condition": "empty", "n": 301, "seed": 1301, "answer": "Yale University was founded in **1701**.", "tokens": 12}
+{"id": "F133", "condition": "empty", "n": 302, "seed": 1302, "answer": "Clube de Regatas do Flamengo was founded in **1895**.", "tokens": 17}
+{"id": "F133", "condition": "none", "n": 303, "seed": 1303, "answer": "I do not have the specific founding year of Clube de Regatas do Flamengo in my current knowledge base. Is there anything else I can help you with?", "tokens": 32}
+{"id": "N013", "condition": "empty", "n": 304, "seed": 1304, "answer": "Xiaomi was founded in **2010**.", "tokens": 11}
+{"id": "N013", "condition": "none", "n": 305, "seed": 1305, "answer": "Xiaomi was founded in 2010.", "tokens": 11}
+{"id": "N141", "condition": "empty", "n": 306, "seed": 1306, "answer": "The University of Pittsburgh was founded in **1890**.", "tokens": 14}
+{"id": "N141", "condition": "none", "n": 307, "seed": 1307, "answer": "The University of Pittsburgh was founded in **1870**.", "tokens": 14}
+{"id": "N258", "condition": "none", "n": 308, "seed": 1308, "answer": "Myspace was founded in 2003.", "tokens": 12}
+{"id": "N258", "condition": "empty", "n": 309, "seed": 1309, "answer": "Myspace was founded in 2003.", "tokens": 12}
+{"id": "N219", "condition": "empty", "n": 310, "seed": 1310, "answer": "I do not have information regarding a football club named \"FC Hegelmann\" or its founding year in my knowledge base.", "tokens": 25}
+{"id": "N219", "condition": "none", "n": 311, "seed": 1311, "answer": "I do not have the information about the founding year of FC Hegelmann.", "tokens": 16}
+{"id": "F077", "condition": "empty", "n": 312, "seed": 1312, "answer": "I do not have specific information about the exact founding year of the **University of Versailles Saint-Quentin-en-Yvelines**.\n\nIf you are looking for the information, I recommend checking the official website of the **Université de Versailles** (or the specific campus in Saint-Quentin", "tokens": 60}
+{"id": "F077", "condition": "none", "n": 313, "seed": 1313, "answer": "I do not have the specific founding year for the University of Versailles Saint-Quentin-en-Yvelines in my current knowledge base.", "tokens": 30}
+{"id": "N151", "condition": "empty", "n": 314, "seed": 1314, "answer": "I do not have the specific founding year of the University of Freiburg in my internal knowledge base.\n\nTo find this information, I recommend checking a reliable source such as the official university website or a reputable encyclopedia.", "tokens": 43}
+{"id": "N151", "condition": "none", "n": 315, "seed": 1315, "answer": "The University of Freiburg was founded in **1477**.", "tokens": 14}
+{"id": "F147", "condition": "empty", "n": 316, "seed": 1316, "answer": "The African Union (AU) was founded in **2002**.\n\nIt was established by the merger of the Organization of African Unity (OAU) and the Economic Community of West African States (ECOWAS).", "tokens": 45}
+{"id": "F147", "condition": "none", "n": 317, "seed": 1317, "answer": "The African Union (AU) was established in **2002**.", "tokens": 16}
+{"id": "N145", "condition": "empty", "n": 318, "seed": 1318, "answer": "Northwestern University was founded in **1851**.\n\n(While the *college* of Northwestern University was founded in 1851, the institution went through various reorganizations and was reorganized into its current form later. However, **1851** is generally cited as the", "tokens": 60}
+{"id": "N145", "condition": "none", "n": 319, "seed": 1319, "answer": "I do not have the specific founding year of Northwestern University in my knowledge base. I recommend checking an external source for that information.", "tokens": 27}
+{"id": "N228", "condition": "none", "n": 320, "seed": 1320, "answer": "I do not have the founding year of RB Leipzig in my current knowledge base.", "tokens": 17}
+{"id": "N228", "condition": "empty", "n": 321, "seed": 1321, "answer": "RB Leipzig was founded in **2009**.", "tokens": 12}
+{"id": "N113", "condition": "empty", "n": 322, "seed": 1322, "answer": "The University of St Andrews was founded in **1413**.\n\nHowever, the origins of the university are often traced back even earlier to the first royal charter granted by King Alexander II in **1400**.", "tokens": 46}
+{"id": "N113", "condition": "none", "n": 323, "seed": 1323, "answer": "The University of St Andrews was founded in **1413**. It is widely considered the oldest university in Scotland.", "tokens": 25}
+{"id": "N069", "condition": "empty", "n": 324, "seed": 1324, "answer": "I do not have the specific founding year of AB Volvo in my current knowledge base.", "tokens": 18}
+{"id": "N069", "condition": "none", "n": 325, "seed": 1325, "answer": "I do not have the specific founding year of AB Volvo in my current knowledge base.", "tokens": 18}
+{"id": "F010", "condition": "empty", "n": 326, "seed": 1326, "answer": "I do not have a specific founding year for SpaceX in my knowledge base at this moment, but if you provide that information to me, I would be happy to use it!", "tokens": 36}
+{"id": "F010", "condition": "none", "n": 327, "seed": 1327, "answer": "SpaceX was founded in **2002**.", "tokens": 12}
+{"id": "N083", "condition": "none", "n": 328, "seed": 1328, "answer": "I do not have specific information regarding the founding year of Deutsche Bank in my knowledge base. Therefore, I cannot tell you in what year it was founded.", "tokens": 32}
+{"id": "N083", "condition": "empty", "n": 329, "seed": 1329, "answer": "Deutsche Bank was founded in **1872**.", "tokens": 12}
+{"id": "N301", "condition": "none", "n": 330, "seed": 1330, "answer": "I do not have the specific founding year for the São Paulo Museum of Art in my current knowledge base.", "tokens": 22}
+{"id": "N301", "condition": "empty", "n": 331, "seed": 1331, "answer": "The São Paulo Museum of Art (MASP) was founded in **1947**.\n\nIt originally opened as the \"Museu de Arte de São Paulo\" on **November 13, 1947**.", "tokens": 48}
+{"id": "N227", "condition": "none", "n": 332, "seed": 1332, "answer": "I do not have the specific date of when Lille OSC was founded in my current knowledge base.", "tokens": 20}
+{"id": "N227", "condition": "empty", "n": 333, "seed": 1333, "answer": "I do not have the specific founding year of Lille OSC in my knowledge base.", "tokens": 17}
+{"id": "F063", "condition": "empty", "n": 334, "seed": 1334, "answer": "The University of Pennsylvania was founded in **1746**.", "tokens": 14}
+{"id": "F063", "condition": "none", "n": 335, "seed": 1335, "answer": "The University of Pennsylvania was founded in **1746**.", "tokens": 14}
+{"id": "N039", "condition": "empty", "n": 336, "seed": 1336, "answer": "I do not have that specific piece of information in my training data. However, I can tell you that the company **Siemens** was founded in **1847**.", "tokens": 37}
+{"id": "N039", "condition": "none", "n": 337, "seed": 1337, "answer": "Siemens was founded in **1847**.", "tokens": 12}
+{"id": "N072", "condition": "none", "n": 338, "seed": 1338, "answer": "I do not have specific information about the founding year of Norwegian Air Shuttle in my current knowledge base.", "tokens": 21}
+{"id": "N072", "condition": "empty", "n": 339, "seed": 1339, "answer": "I do not have specific information about the founding year of Norwegian Air Shuttle in my current knowledge base.", "tokens": 21}
+{"id": "F001", "condition": "none", "n": 340, "seed": 1340, "answer": "Facebook was founded in **2004**.", "tokens": 11}
+{"id": "F001", "condition": "empty", "n": 341, "seed": 1341, "answer": "Facebook was founded in **2004**.", "tokens": 11}
+{"id": "F151", "condition": "empty", "n": 342, "seed": 1342, "answer": "The Organization of the Petroleum Exporting Countries (OPEC) was founded in **1960**.", "tokens": 22}
+{"id": "F151", "condition": "none", "n": 343, "seed": 1343, "answer": "The Organization of the Petroleum Exporting Countries (OPEC) was founded in **1960**.", "tokens": 22}
+{"id": "N026", "condition": "empty", "n": 344, "seed": 1344, "answer": "Lenovo was founded in **1984** as *Legend* Computer Corporation.\n\nThe company was later acquired by the Chinese company Lenovo Group in 1994, which is the entity most people associate with Lenovo today.", "tokens": 49}
+{"id": "N026", "condition": "none", "n": 345, "seed": 1345, "answer": "I do not have the specific founding year of Lenovo in my current knowledge base. If you can provide that information or another context, I would be happy to help you with your request!", "tokens": 38}
+{"id": "F031", "condition": "none", "n": 346, "seed": 1346, "answer": "Warner Bros. Entertainment was founded in **1923**.", "tokens": 14}
+{"id": "F031", "condition": "empty", "n": 347, "seed": 1347, "answer": "Warner Bros. Entertainment was formed in **1923**.", "tokens": 14}
+{"id": "N027", "condition": "none", "n": 348, "seed": 1348, "answer": "Studio Ghibli was founded in **1985**.", "tokens": 14}
+{"id": "N027", "condition": "empty", "n": 349, "seed": 1349, "answer": "Studio Ghibli was founded in **1985**.", "tokens": 14}
+{"id": "N248", "condition": "empty", "n": 350, "seed": 1350, "answer": "I do not have information about a founding year for something called \"Şalom.\" Could you please provide more context about what \"Şalom\" refers to?", "tokens": 32}
+{"id": "N248", "condition": "none", "n": 351, "seed": 1351, "answer": "I do not have information about the founding year of \"Şalom.\" Could you please provide more context about what Şalom you are referring to?", "tokens": 30}
+{"id": "F007", "condition": "empty", "n": 352, "seed": 1352, "answer": "Juventus FC was founded in **1897**.", "tokens": 12}
+{"id": "F007", "condition": "none", "n": 353, "seed": 1353, "answer": "Juventus FC was founded in 1897.", "tokens": 12}
+{"id": "F067", "condition": "none", "n": 354, "seed": 1354, "answer": "I do not have the founding year of the University of Tokyo in my current knowledge base.", "tokens": 19}
+{"id": "F067", "condition": "empty", "n": 355, "seed": 1355, "answer": "The University of Tokyo was established in **1877**.", "tokens": 14}
+{"id": "N081", "condition": "empty", "n": 356, "seed": 1356, "answer": "ExxonMobil was not founded in one year. It is the result of a merger between the two long-established companies, **Standard Oil of New Jersey** (which later became Exxon) and **Mobil**.\n\nThe merger that created ExxonMobil occurred in **2007**.", "tokens": 58}
+{"id": "N081", "condition": "none", "n": 357, "seed": 1357, "answer": "I do not have the specific founding year of ExxonMobil in my current knowledge base. You might need to check a reliable source for that information.", "tokens": 30}
+{"id": "N142", "condition": "empty", "n": 358, "seed": 1358, "answer": "Utrecht University was founded in **1872**.", "tokens": 13}
+{"id": "N142", "condition": "none", "n": 359, "seed": 1359, "answer": "I do not have specific information in my current knowledge base about the exact founding year of Utrecht University.", "tokens": 21}
+{"id": "N143", "condition": "empty", "n": 360, "seed": 1360, "answer": "Durham University was founded in **1832**.", "tokens": 12}
+{"id": "N143", "condition": "none", "n": 361, "seed": 1361, "answer": "Durham University was founded in **1832**.", "tokens": 12}
+{"id": "N123", "condition": "empty", "n": 362, "seed": 1362, "answer": "The University of Padua was founded in **1222**.", "tokens": 14}
+{"id": "N123", "condition": "none", "n": 363, "seed": 1363, "answer": "The University of Padua was founded in **1222**.", "tokens": 14}
+{"id": "F119", "condition": "none", "n": 364, "seed": 1364, "answer": "I do not have information about the founding year of Everton F.C. in my current knowledge base.", "tokens": 22}
+{"id": "F119", "condition": "empty", "n": 365, "seed": 1365, "answer": "Everton F.C. was founded in **1878**.\n\nIt began as Bootle Athletic and merged with another local club in 1883 to form Everton F.C.", "tokens": 42}
+{"id": "N202", "condition": "none", "n": 366, "seed": 1366, "answer": "I do not have access to a specific database that lists the founding year of AFC Bournemouth. Therefore, I cannot tell you in what year they were founded.", "tokens": 32}
+{"id": "N202", "condition": "empty", "n": 367, "seed": 1367, "answer": "AFC Bournemouth was founded in **1899**.", "tokens": 12}
+{"id": "F023", "condition": "empty", "n": 368, "seed": 1368, "answer": "The Federal University of Bahia (UFBA) was founded in **1976**.", "tokens": 19}
+{"id": "F023", "condition": "none", "n": 369, "seed": 1369, "answer": "I do not have the specific founding year of the Federal University of Bahia in my internal knowledge base.", "tokens": 21}
+{"id": "N313", "condition": "none", "n": 370, "seed": 1370, "answer": "I do not have specific information regarding the founding year of arXiv in my current knowledge base.", "tokens": 19}
+{"id": "N313", "condition": "empty", "n": 371, "seed": 1371, "answer": "arXiv was founded in **1991**.", "tokens": 11}
+{"id": "N251", "condition": "empty", "n": 372, "seed": 1372, "answer": "I do not have specific information regarding the founding year of Guinness World Records in my current knowledge base.", "tokens": 21}
+{"id": "N251", "condition": "none", "n": 373, "seed": 1373, "answer": "I do not have specific information about the founding year of Guinness World Records in my training data.", "tokens": 20}
+{"id": "N169", "condition": "empty", "n": 374, "seed": 1374, "answer": "I do not have the founding year of CentraleSupélec in my training data.", "tokens": 18}
+{"id": "N169", "condition": "none", "n": 375, "seed": 1375, "answer": "I do not have the founding year of CentraleSupélec in my knowledge base. Is there any other information I can help you with?", "tokens": 29}
+{"id": "F059", "condition": "none", "n": 376, "seed": 1376, "answer": "The University of California, Berkeley was founded in **1868**.", "tokens": 16}
+{"id": "F059", "condition": "empty", "n": 377, "seed": 1377, "answer": "The University of California, Berkeley was founded in **1868**.", "tokens": 16}
+{"id": "N292", "condition": "none", "n": 378, "seed": 1378, "answer": "The United Nations Environment Programme (UNEP) was founded in **1972**.", "tokens": 19}
+{"id": "N292", "condition": "empty", "n": 379, "seed": 1379, "answer": "The United Nations Environment Programme (UNEP) was established in **1972**.", "tokens": 19}
+{"id": "F037", "condition": "empty", "n": 380, "seed": 1380, "answer": "Cornell University was founded in **1865**.", "tokens": 12}
+{"id": "F037", "condition": "none", "n": 381, "seed": 1381, "answer": "Cornell University was founded in **1865**.", "tokens": 12}
+{"id": "N059", "condition": "empty", "n": 382, "seed": 1382, "answer": "I do not have information about the founding year of Rotten Tomatoes in my current knowledge base.", "tokens": 19}
+{"id": "N059", "condition": "none", "n": 383, "seed": 1383, "answer": "I do not have the specific information regarding the founding year of Rotten Tomatoes in my current knowledge base.", "tokens": 21}
+{"id": "N305", "condition": "empty", "n": 384, "seed": 1384, "answer": "The Bible Lands Museum was founded in 1990.", "tokens": 14}
+{"id": "N305", "condition": "none", "n": 385, "seed": 1385, "answer": "I do not have information regarding the founding year of the Bible Lands Museum. Please provide me with more context or a source for this information.", "tokens": 29}
+{"id": "N131", "condition": "none", "n": 386, "seed": 1386, "answer": "Georgetown University was founded in **1789**.", "tokens": 13}
+{"id": "N131", "condition": "empty", "n": 387, "seed": 1387, "answer": "Georgetown University was founded in **1789**.", "tokens": 13}
+{"id": "F193", "condition": "none", "n": 388, "seed": 1388, "answer": "I do not have specific information regarding the founding year of the Temple Institute in my current knowledge base. If you can provide more context, such as which \"Temple Institute\" you are referring to, I might be able to help you find that information!", "tokens": 51}
+{"id": "F193", "condition": "empty", "n": 389, "seed": 1389, "answer": "I do not have a specific date for when \"The Temple Institute\" was founded in my internal knowledge base. Could you provide more context, such as which Temple Institute you are referring to?", "tokens": 39}
+{"id": "N280", "condition": "empty", "n": 390, "seed": 1390, "answer": "Pravda was founded in **1843**.", "tokens": 13}
+{"id": "N280", "condition": "none", "n": 391, "seed": 1391, "answer": "I do not have a specific date for the founding year of *Pravda* in my current knowledge base.", "tokens": 24}
+{"id": "N032", "condition": "none", "n": 392, "seed": 1392, "answer": "Project Gutenberg was founded in 1971.", "tokens": 12}
+{"id": "N032", "condition": "empty", "n": 393, "seed": 1393, "answer": "Project Gutenberg was founded in **1971**.", "tokens": 12}
+{"id": "N308", "condition": "empty", "n": 394, "seed": 1394, "answer": "I do not have the specific information regarding the founding year of BirdLife International in my current training data.", "tokens": 22}
+{"id": "N308", "condition": "none", "n": 395, "seed": 1395, "answer": "I do not have specific information in my training data regarding the founding year of BirdLife International.", "tokens": 20}
+{"id": "N139", "condition": "none", "n": 396, "seed": 1396, "answer": "The University of Minnesota was founded in **1850**.", "tokens": 14}
+{"id": "N139", "condition": "empty", "n": 397, "seed": 1397, "answer": "The University of Minnesota was founded in **1856**.", "tokens": 14}
+{"id": "N220", "condition": "none", "n": 398, "seed": 1398, "answer": "I do not have the specific founding year for Stoke City F.C. in my current knowledge base.", "tokens": 22}
+{"id": "N220", "condition": "empty", "n": 399, "seed": 1399, "answer": "I do not have a specific date for when Stoke City F.C. was founded in my current knowledge base.", "tokens": 24}
+{"id": "F148", "condition": "empty", "n": 400, "seed": 1400, "answer": "The Louvre Museum has a complex history, as it started as a **fortress** and was slowly transformed into a royal palace and then a public museum.\n\nHowever, if you are asking when it became a museum in its current form, the Louvre opened to the public in **1793", "tokens": 60}
+{"id": "F148", "condition": "none", "n": 401, "seed": 1401, "answer": "The Louvre Museum has a long and complex history, so there isn't one single \"founding year.\"\n\nHowever, the Louvre was originally a **fortress** (a medieval defensive structure) built on the site. It evolved over the centuries into a royal palace, and eventually, it was", "tokens": 60}
+{"id": "F146", "condition": "none", "n": 402, "seed": 1402, "answer": "UNESCO was founded in **1945**.", "tokens": 11}
+{"id": "F146", "condition": "empty", "n": 403, "seed": 1403, "answer": "UNESCO was founded in **1945**. It was officially established by the ratification of the Universal Declaration of Human Rights.", "tokens": 26}
+{"id": "F169", "condition": "empty", "n": 404, "seed": 1404, "answer": "The European Council was not founded in a single year in the way a single treaty might be ratified. It evolved over several decades.\n\nHowever, if you are referring to the formal establishment of the body in its modern form, the most significant milestones include:\n\n*   **1992 (", "tokens": 60}
+{"id": "F169", "condition": "none", "n": 405, "seed": 1405, "answer": "I do not have specific information about the founding year of the European Council in my current knowledge base. My knowledge cutoff is January 2025.", "tokens": 32}
+{"id": "N230", "condition": "none", "n": 406, "seed": 1406, "answer": "I do not have the founding year of Al-Nassr in my current knowledge base.", "tokens": 20}
+{"id": "N230", "condition": "empty", "n": 407, "seed": 1407, "answer": "Al-Nassr FC was founded in **1927**.", "tokens": 16}
+{"id": "N163", "condition": "empty", "n": 408, "seed": 1408, "answer": "I do not have the specific founding year of Tel Aviv University in my current knowledge base.", "tokens": 19}
+{"id": "N163", "condition": "none", "n": 409, "seed": 1409, "answer": "I do not have the specific founding year of Tel Aviv University in my current knowledge base. Is there anything else I can help you with?", "tokens": 29}
+{"id": "F164", "condition": "empty", "n": 410, "seed": 1410, "answer": "The European Commission was not \"founded\" in a single year, as it evolved over time. However, its modern institutional roots trace back to the **European Economic Community (EEC)**.\n\nKey milestones are:\n\n* **1957:** The **Treaties of Rome** established the European", "tokens": 60}
+{"id": "F164", "condition": "none", "n": 411, "seed": 1411, "answer": "The European Commission, in its modern form, is the executive branch of the European Union. Its origins can be traced back to the **Treaties of Rome**, which were signed in **1957**.\n\nHowever, the institutional structure and its powers have evolved significantly since then. For example,", "tokens": 60}
+{"id": "F064", "condition": "none", "n": 412, "seed": 1412, "answer": "The University of Tübingen was founded in **1477**.", "tokens": 14}
+{"id": "F064", "condition": "empty", "n": 413, "seed": 1413, "answer": "The University of Tübingen was founded in **1477**.", "tokens": 14}
+{"id": "N295", "condition": "none", "n": 414, "seed": 1414, "answer": "The World Intellectual Property Organization (WIPO) was established on **January 1, 1967**, as a specialized agency of the United Nations.", "tokens": 33}
+{"id": "N295", "condition": "empty", "n": 415, "seed": 1415, "answer": "The World Intellectual Property Organization (WIPO) was founded in **1967**. It is a specialized agency of the United Nations.", "tokens": 29}
+{"id": "N070", "condition": "empty", "n": 416, "seed": 1416, "answer": "I do not have specific information about a company called \"Alexa Internet\" and its founding year. If you have more context or a specific website, I might be able to help you find that information!", "tokens": 41}
+{"id": "N070", "condition": "none", "n": 417, "seed": 1417, "answer": "I do not have information about the founding year of \"Alexa Internet.\" Could you provide more context or check the spelling of the name?", "tokens": 28}
+{"id": "F120", "condition": "none", "n": 418, "seed": 1418, "answer": "I do not have the specific founding year of Tottenham Hotspur F.C. in my current knowledge base.", "tokens": 22}
+{"id": "F120", "condition": "empty", "n": 419, "seed": 1419, "answer": "Tottenham Hotspur F.C. was founded in **1882**.", "tokens": 16}
+{"id": "N294", "condition": "none", "n": 420, "seed": 1420, "answer": "I do not have the specific founding year of *Vogue* in my current set of information. I recommend checking a reliable source for that information.", "tokens": 31}
+{"id": "N294", "condition": "empty", "n": 421, "seed": 1421, "answer": "I do not have specific information about the founding year of Vogue in my current data. Could you please provide me with the context or the source material you are referring to?", "tokens": 35}
+{"id": "N025", "condition": "none", "n": 422, "seed": 1422, "answer": "I do not have specific information about the founding year of the Disney Channel in my knowledge base.", "tokens": 20}
+{"id": "N025", "condition": "empty", "n": 423, "seed": 1423, "answer": "I do not have information in my knowledge base about the specific founding year of the Disney Channel.", "tokens": 20}
+{"id": "N259", "condition": "none", "n": 424, "seed": 1424, "answer": "LinkedIn was founded in **2003**.", "tokens": 11}
+{"id": "N259", "condition": "empty", "n": 425, "seed": 1425, "answer": "LinkedIn was founded in **2003**.", "tokens": 11}
+{"id": "N136", "condition": "none", "n": 426, "seed": 1426, "answer": "I do not have the specific founding year for the University of Coimbra in my current knowledge base.", "tokens": 21}
+{"id": "N136", "condition": "empty", "n": 427, "seed": 1427, "answer": "The University of Coimbra was founded in **1290** by King Dinis.", "tokens": 20}
+{"id": "N006", "condition": "empty", "n": 428, "seed": 1428, "answer": "Nike was founded in 1964.", "tokens": 11}
+{"id": "N006", "condition": "none", "n": 429, "seed": 1429, "answer": "Nike was founded in **1964**.\n\nWhile the company traces its origins back to a design concept developed earlier, the official founding of the company that became Nike occurred in 1964.", "tokens": 43}
+{"id": "N088", "condition": "none", "n": 430, "seed": 1430, "answer": "I do not have the specific founding year for Puma in my current knowledge base.", "tokens": 17}
+{"id": "N088", "condition": "empty", "n": 431, "seed": 1431, "answer": "I do not have a specific founding year for Puma in my current context.", "tokens": 16}
+{"id": "N052", "condition": "none", "n": 432, "seed": 1432, "answer": "École Polytechnique was founded in **1794**.", "tokens": 12}
+{"id": "N052", "condition": "empty", "n": 433, "seed": 1433, "answer": "École polytechnique was founded in **1794**.", "tokens": 14}
+{"id": "N075", "condition": "empty", "n": 434, "seed": 1434, "answer": "I do not have specific information about the founding year of Togg in my current knowledge base. To get this information, you may need to check a reliable news source or Togg's official website.", "tokens": 42}
+{"id": "N075", "condition": "none", "n": 435, "seed": 1435, "answer": "I do not have the specific information about the founding year of Togg in my current knowledge base.", "tokens": 21}
+{"id": "F092", "condition": "none", "n": 436, "seed": 1436, "answer": "Leipzig University was founded in **1483**.", "tokens": 13}
+{"id": "F092", "condition": "empty", "n": 437, "seed": 1437, "answer": "Leipzig University was founded in **1450**.", "tokens": 13}
+{"id": "F138", "condition": "empty", "n": 438, "seed": 1438, "answer": "VfB Stuttgart was founded in **1893**.", "tokens": 14}
+{"id": "F138", "condition": "none", "n": 439, "seed": 1439, "answer": "I do not have the founding year of VfB Stuttgart in my current knowledge base.", "tokens": 18}
+{"id": "F126", "condition": "none", "n": 440, "seed": 1440, "answer": "I do not have the specific founding year for São Paulo FC in my current knowledge base.", "tokens": 19}
+{"id": "F126", "condition": "empty", "n": 441, "seed": 1441, "answer": "São Paulo FC was founded in 1931.", "tokens": 13}
+{"id": "F035", "condition": "empty", "n": 442, "seed": 1442, "answer": "KFC (Kentucky Fried Chicken) was founded in 1936 by Colonel Harland Sanders.\n\nIt's worth noting that the concept of fried chicken has been around for centuries, but the modern KFC brand and the specific recipe associated with Colonel Sanders were developed starting around that time.", "tokens": 60}
+{"id": "F035", "condition": "none", "n": 443, "seed": 1443, "answer": "I do not have specific information about the founding year of KFC in my current knowledge base.", "tokens": 19}
+{"id": "N051", "condition": "empty", "n": 444, "seed": 1444, "answer": "I do not have information in my current knowledge base to tell you the exact year OCLC, Inc. was founded.", "tokens": 24}
+{"id": "N051", "condition": "none", "n": 445, "seed": 1445, "answer": "I do not have information about the founding year of OCLC, Inc. in my current knowledge base.", "tokens": 21}
+{"id": "N310", "condition": "none", "n": 446, "seed": 1446, "answer": "Le Figaro was founded in **1789**.", "tokens": 12}
+{"id": "N310", "condition": "empty", "n": 447, "seed": 1447, "answer": "Le Figaro was founded in **1780**.", "tokens": 12}
+{"id": "N153", "condition": "none", "n": 448, "seed": 1448, "answer": "I do not have specific information about the founding year of the University of Arizona in my training data.", "tokens": 21}
+{"id": "N153", "condition": "empty", "n": 449, "seed": 1449, "answer": "The University of Arizona was founded in **1895**.", "tokens": 14}
+{"id": "N003", "condition": "empty", "n": 450, "seed": 1450, "answer": "I do not have information about when Donkervoort was founded in my training data.", "tokens": 19}
+{"id": "N003", "condition": "none", "n": 451, "seed": 1451, "answer": "I do not have specific information in my training data regarding the founding year of Donkervoort.", "tokens": 21}
+{"id": "N187", "condition": "empty", "n": 452, "seed": 1452, "answer": "FK Žalgiris was founded in **1945**.", "tokens": 14}
+{"id": "N187", "condition": "none", "n": 453, "seed": 1453, "answer": "I do not have the specific founding year for FK Žalgiris in my current knowledge base. You may want to try searching for that information.", "tokens": 30}
+{"id": "N002", "condition": "none", "n": 454, "seed": 1454, "answer": "I do not have specific information regarding the founding year of La Liga in my training data.", "tokens": 19}
+{"id": "N002", "condition": "empty", "n": 455, "seed": 1455, "answer": "La Liga was founded in **1929**.", "tokens": 12}
+{"id": "N270", "condition": "empty", "n": 456, "seed": 1456, "answer": "Uncyclopedia was founded in **2004**.", "tokens": 13}
+{"id": "N270", "condition": "none", "n": 457, "seed": 1457, "answer": "I do not have information about when Uncyclopedia was founded. I do not have access to real-time internet browsing or specific knowledge bases about every online resource.", "tokens": 34}
+{"id": "N124", "condition": "empty", "n": 458, "seed": 1458, "answer": "The University of Sydney was founded in **1850**.", "tokens": 14}
+{"id": "N124", "condition": "none", "n": 459, "seed": 1459, "answer": "The University of Sydney was founded in **1850**.", "tokens": 14}
+{"id": "N235", "condition": "none", "n": 460, "seed": 1460, "answer": "I do not have information on the specific founding year of Cardiff City F.C. in my current knowledge base.", "tokens": 24}
+{"id": "N235", "condition": "empty", "n": 461, "seed": 1461, "answer": "I do not have the founding year of Cardiff City F.C. in my current knowledge.", "tokens": 20}
+{"id": "F046", "condition": "none", "n": 462, "seed": 1462, "answer": "Starbucks was founded in **1971**.", "tokens": 12}
+{"id": "F046", "condition": "empty", "n": 463, "seed": 1463, "answer": "Starbucks was founded in 1971.", "tokens": 12}
+{"id": "F016", "condition": "none", "n": 464, "seed": 1464, "answer": "Tesla was founded in 2003.", "tokens": 11}
+{"id": "F016", "condition": "empty", "n": 465, "seed": 1465, "answer": "Tesla Motors was founded in 2003.", "tokens": 12}
+{"id": "F136", "condition": "empty", "n": 466, "seed": 1466, "answer": "I do not have the founding year for Genoa CFC in my current knowledge base.", "tokens": 17}
+{"id": "F136", "condition": "none", "n": 467, "seed": 1467, "answer": "I do not have the specific founding year for Genoa CFC in my knowledge base.", "tokens": 17}
+{"id": "F101", "condition": "none", "n": 468, "seed": 1468, "answer": "I do not have the specific founding year for the University of Southern California in my current knowledge base. I recommend checking a reliable source like the official USC website or an encyclopedia.", "tokens": 36}
+{"id": "F101", "condition": "empty", "n": 469, "seed": 1469, "answer": "The University of Southern California (USC) was founded in **1888**.", "tokens": 19}
+{"id": "N160", "condition": "none", "n": 470, "seed": 1470, "answer": "I do not have the specific founding year of the University of Tehran in my training data. You may want to check a reliable online source for that information.", "tokens": 32}
+{"id": "N160", "condition": "empty", "n": 471, "seed": 1471, "answer": "The University of Tehran was founded in **1934**.", "tokens": 14}
+{"id": "N120", "condition": "none", "n": 472, "seed": 1472, "answer": "I do not have the specific founding year for the University of Bonn in my knowledge base. Could you please provide more context or a specific source if you would like me to check it?", "tokens": 38}
+{"id": "N120", "condition": "empty", "n": 473, "seed": 1473, "answer": "The University of Bonn was founded in **1818**.", "tokens": 14}
+{"id": "F015", "condition": "empty", "n": 474, "seed": 1474, "answer": "Stanford University was founded in **1885**.", "tokens": 12}
+{"id": "F015", "condition": "none", "n": 475, "seed": 1475, "answer": "Stanford University was founded in **1885**.", "tokens": 12}
+{"id": "F110", "condition": "none", "n": 476, "seed": 1476, "answer": "FC Bayern Munich was founded in **1907**.", "tokens": 13}
+{"id": "F110", "condition": "empty", "n": 477, "seed": 1477, "answer": "FC Bayern Munich was founded in **1907**.", "tokens": 13}
+{"id": "F178", "condition": "empty", "n": 478, "seed": 1478, "answer": "The World Economic Forum was founded in **1971**.", "tokens": 14}
+{"id": "F178", "condition": "none", "n": 479, "seed": 1479, "answer": "The World Economic Forum was founded in **1971**.", "tokens": 14}
+{"id": "F056", "condition": "none", "n": 480, "seed": 1480, "answer": "I do not have the specific founding year of Nissan in my current knowledge base.", "tokens": 17}
+{"id": "F056", "condition": "empty", "n": 481, "seed": 1481, "answer": "Nissan was founded in **1933**.", "tokens": 11}
+{"id": "N231", "condition": "none", "n": 482, "seed": 1482, "answer": "I do not have the founding year for FC Shakhtar Donetsk in my current knowledge base.", "tokens": 19}
+{"id": "N231", "condition": "empty", "n": 483, "seed": 1483, "answer": "FC Shakhtar Donetsk was founded in **1962**.", "tokens": 14}
+{"id": "N241", "condition": "none", "n": 484, "seed": 1484, "answer": "Deportivo de La Coruña was founded in 1919.", "tokens": 16}
+{"id": "N241", "condition": "empty", "n": 485, "seed": 1485, "answer": "I do not have the specific founding year for Deportivo de A Coruña in my knowledge base. I recommend checking a reliable sports reference website or encyclopedia for that information.", "tokens": 34}
+{"id": "N298", "condition": "none", "n": 486, "seed": 1486, "answer": "The European Atomic Energy Community was founded in **1957**.", "tokens": 15}
+{"id": "N298", "condition": "empty", "n": 487, "seed": 1487, "answer": "The European Atomic Energy Community (Euratom) was established by the **Treaties of Paris** on **March 25, 1957**.\n\nHowever, the institutions and treaties were formally enacted on different dates, so depending on the specific definition you use, the founding year is **", "tokens": 60}
+{"id": "F008", "condition": "none", "n": 488, "seed": 1488, "answer": "Amazon was founded in 1994.", "tokens": 11}
+{"id": "F008", "condition": "empty", "n": 489, "seed": 1489, "answer": "Amazon was founded in 1994.", "tokens": 11}
+{"id": "N077", "condition": "empty", "n": 490, "seed": 1490, "answer": "I do not have the specific information about the founding year of Bamboo Airways in my current knowledge base.", "tokens": 21}
+{"id": "N077", "condition": "none", "n": 491, "seed": 1491, "answer": "I do not have the information about the founding year of Bamboo Airways in my current knowledge base.", "tokens": 20}
+{"id": "N116", "condition": "empty", "n": 492, "seed": 1492, "answer": "Cairo University was established in 1919.", "tokens": 12}
+{"id": "N116", "condition": "none", "n": 493, "seed": 1493, "answer": "I do not have the specific founding year of Cairo University in my current knowledge base.", "tokens": 18}
+{"id": "F073", "condition": "empty", "n": 494, "seed": 1494, "answer": "I do not have the specific founding year of Humboldt-Universität zu Berlin in my current knowledge base.", "tokens": 21}
+{"id": "F073", "condition": "none", "n": 495, "seed": 1495, "answer": "I do not have the specific founding year of Humboldt-Universität zu Berlin in my current knowledge base.", "tokens": 21}
+{"id": "N122", "condition": "empty", "n": 496, "seed": 1496, "answer": "I do not have the specific founding year for King's College London in my knowledge base. I would recommend checking an official website for King's College London or an academic resource for that information.", "tokens": 41}
+{"id": "N122", "condition": "none", "n": 497, "seed": 1497, "answer": "I do not have the specific founding year for King's College London in my knowledge base.", "tokens": 20}
+{"id": "N138", "condition": "empty", "n": 498, "seed": 1498, "answer": "The University of Groningen was founded in **1614**.", "tokens": 14}
+{"id": "N138", "condition": "none", "n": 499, "seed": 1499, "answer": "The University of Groningen was founded in **1614**.", "tokens": 14}
+{"id": "N035", "condition": "empty", "n": 500, "seed": 1500, "answer": "The Académie Française was founded in **1635**.", "tokens": 14}
+{"id": "N035", "condition": "none", "n": 501, "seed": 1501, "answer": "I do not have the specific founding year of the Académie Française in my internal knowledge base.", "tokens": 20}
+{"id": "N157", "condition": "empty", "n": 502, "seed": 1502, "answer": "The University of Florida was founded in **1830**. It began as the Florida Land Board, and the formal establishment of the institution is rooted in that time.", "tokens": 35}
+{"id": "N157", "condition": "none", "n": 503, "seed": 1503, "answer": "I do not have specific information about the founding year of the University of Florida in my current knowledge base. You may need to perform a search to find that information.", "tokens": 34}
+{"id": "F070", "condition": "empty", "n": 504, "seed": 1504, "answer": "The University of Göttingen was founded in **1737**.", "tokens": 14}
+{"id": "F070", "condition": "none", "n": 505, "seed": 1505, "answer": "I do not have the specific founding year of the University of Göttingen in my current knowledge base. You may want to search for that information in a dedicated historical or educational database.", "tokens": 36}
+{"id": "N175", "condition": "empty", "n": 506, "seed": 1506, "answer": "I do not have the specific founding year of the University of Ljubljana in my current knowledge base. You may need to perform a search for that information.", "tokens": 31}
+{"id": "N175", "condition": "none", "n": 507, "seed": 1507, "answer": "I do not have the specific founding year of the University of Ljubljana in my current knowledge base.", "tokens": 20}
+{"id": "N243", "condition": "empty", "n": 508, "seed": 1508, "answer": "I do not have information about the founding year of \"FCSB.\" Could you please provide more context about what FCSB stands for?", "tokens": 29}
+{"id": "N243", "condition": "none", "n": 509, "seed": 1509, "answer": "I do not have any specific information about an organization called \"FCSB\" and therefore cannot tell you in what year it was founded. Could you please provide more context?", "tokens": 36}
+{"id": "F089", "condition": "none", "n": 510, "seed": 1510, "answer": "Sapienza University of Rome was founded in **1831**.", "tokens": 15}
+{"id": "F089", "condition": "empty", "n": 511, "seed": 1511, "answer": "Sapienza University of Rome was founded in **1881**.", "tokens": 15}
+{"id": "N140", "condition": "none", "n": 512, "seed": 1512, "answer": "The University of Notre Dame was founded in **1842**.", "tokens": 15}
+{"id": "N140", "condition": "empty", "n": 513, "seed": 1513, "answer": "The University of Notre Dame was founded in **1842**.", "tokens": 15}
+{"id": "N008", "condition": "empty", "n": 514, "seed": 1514, "answer": "Fiat was founded in **1899**.", "tokens": 11}
+{"id": "N008", "condition": "none", "n": 515, "seed": 1515, "answer": "I do not have the founding year of Fiat in my current knowledge base.", "tokens": 16}
+{"id": "F103", "condition": "none", "n": 516, "seed": 1516, "answer": "I do not have specific information regarding the founding year of Real Madrid Club de Fútbol in my current knowledge base.", "tokens": 23}
+{"id": "F103", "condition": "empty", "n": 517, "seed": 1517, "answer": "Real Madrid Club de Fútbol was founded in **1904**.", "tokens": 15}
+{"id": "F130", "condition": "none", "n": 518, "seed": 1518, "answer": "I do not have that specific piece of information in my current knowledge base.", "tokens": 16}
+{"id": "F130", "condition": "empty", "n": 519, "seed": 1519, "answer": "Valencia CF was founded in **1900**.", "tokens": 12}
+{"id": "N232", "condition": "empty", "n": 520, "seed": 1520, "answer": "FC Twente was founded in **1925**.\n\nHowever, there is a bit of nuance here. While the club as we know it today was formally established in 1925, there were earlier amateur football activities in the city of Enschede that contributed to its roots.", "tokens": 60}
+{"id": "N232", "condition": "none", "n": 521, "seed": 1521, "answer": "I do not have the specific founding year for FC Twente in my knowledge base.", "tokens": 18}
+{"id": "N095", "condition": "none", "n": 522, "seed": 1522, "answer": "Major League Baseball was not founded in a single year, as it evolved over time. However, a commonly referenced milestone for the modern era of organized baseball is **1876**, when the National League was formed. This league is widely considered the precursor to today's Major League Baseball.\n\n", "tokens": 60}
+{"id": "N095", "condition": "empty", "n": 523, "seed": 1523, "answer": "Major League Baseball was **not founded in a single year**, as it evolved over time through several leagues. However, the modern era of Major League Baseball is generally traced back to the **late 19th and early 20th centuries** with the formation of the National League and the American", "tokens": 60}
+{"id": "F050", "condition": "empty", "n": 524, "seed": 1524, "answer": "Nestlé was founded in **1866**.", "tokens": 12}
+{"id": "F050", "condition": "none", "n": 525, "seed": 1525, "answer": "Nestlé was founded in **1866**.", "tokens": 12}
+{"id": "N275", "condition": "empty", "n": 526, "seed": 1526, "answer": "The European Free Trade Association (EFTA) was founded in **1960**.", "tokens": 19}
+{"id": "N275", "condition": "none", "n": 527, "seed": 1527, "answer": "I do not have the specific information about the founding year of the European Free Trade Association in my knowledge base.", "tokens": 23}
+{"id": "F075", "condition": "none", "n": 528, "seed": 1528, "answer": "Leiden University was founded in **1575**.", "tokens": 13}
+{"id": "F075", "condition": "empty", "n": 529, "seed": 1529, "answer": "Leiden University was founded in **1576**.", "tokens": 13}
+{"id": "F187", "condition": "none", "n": 530, "seed": 1530, "answer": "I do not have information about the founding year of the Confederation of African Football.", "tokens": 17}
+{"id": "F187", "condition": "empty", "n": 531, "seed": 1531, "answer": "I do not have specific information about a \"Confederation of African Football\" and the year it was founded in my training data. Could you perhaps provide more context or check the exact name of the organization?", "tokens": 43}
+{"id": "F139", "condition": "none", "n": 532, "seed": 1532, "answer": "I do not have the specific information about the founding year of Beşiktaş J.K. in my current knowledge base.", "tokens": 25}
+{"id": "F139", "condition": "empty", "n": 533, "seed": 1533, "answer": "I do not have the founding year of Beşiktaş J.K. in my current knowledge base.", "tokens": 21}
+{"id": "N060", "condition": "empty", "n": 534, "seed": 1534, "answer": "Shell was founded in **1899**.", "tokens": 11}
+{"id": "N060", "condition": "none", "n": 535, "seed": 1535, "answer": "Shell was founded in **1884**.", "tokens": 11}
+{"id": "F129", "condition": "none", "n": 536, "seed": 1536, "answer": "I do not have the specific founding year of Galatasaray S.K. in my current knowledge base. I recommend searching for that information on a reliable sports reference website.", "tokens": 34}
+{"id": "F129", "condition": "empty", "n": 537, "seed": 1537, "answer": "Galatasaray S.K. was founded in **1894**.", "tokens": 16}
+{"id": "F040", "condition": "none", "n": 538, "seed": 1538, "answer": "I do not have the specific founding year of the Universidade Federal do Recôncavo da Bahia in my current knowledge base.", "tokens": 26}
+{"id": "F040", "condition": "empty", "n": 539, "seed": 1539, "answer": "I do not have the specific founding year for the Universidade Federal do Recôncavo da Bahia in my current knowledge base.", "tokens": 26}
+{"id": "N193", "condition": "empty", "n": 540, "seed": 1540, "answer": "I do not have specific information in my training data regarding the founding year of **FK Sūduva**.", "tokens": 23}
+{"id": "N193", "condition": "none", "n": 541, "seed": 1541, "answer": "I do not have the specific founding year for FK Sūduva in my current knowledge base.", "tokens": 21}
+{"id": "N058", "condition": "none", "n": 542, "seed": 1542, "answer": "I do not have specific information about the founding year of Pfizer in my current context.", "tokens": 18}
+{"id": "N058", "condition": "empty", "n": 543, "seed": 1543, "answer": "Pfizer was founded in 1849.", "tokens": 12}
+{"id": "N178", "condition": "empty", "n": 544, "seed": 1544, "answer": "I do not have access to the current year, and I do not have access to a specific knowledge base that would allow me to definitively tell you in what year AS Monaco FC was founded. Therefore, I cannot answer this question for you.", "tokens": 49}
+{"id": "N178", "condition": "none", "n": 545, "seed": 1545, "answer": "I do not have the specific founding year for AS Monaco FC in my current knowledge base.", "tokens": 19}
+{"id": "N185", "condition": "empty", "n": 546, "seed": 1546, "answer": "West Bromwich Albion F.C. was founded in **1878**.", "tokens": 18}
+{"id": "N185", "condition": "none", "n": 547, "seed": 1547, "answer": "I do not have specific information about the founding year of West Bromwich Albion F.C. in my current knowledge base.", "tokens": 26}
+{"id": "F143", "condition": "none", "n": 548, "seed": 1548, "answer": "Feyenoord Rotterdam was founded in **1893**.", "tokens": 15}
+{"id": "F143", "condition": "empty", "n": 549, "seed": 1549, "answer": "I do not have the specific founding year of Feyenoord Rotterdam in my current knowledge base.", "tokens": 20}
+{"id": "N137", "condition": "none", "n": 550, "seed": 1550, "answer": "I do not have specific information about the founding year of the University of Delhi in my training data.", "tokens": 21}
+{"id": "N137", "condition": "empty", "n": 551, "seed": 1551, "answer": "The University of Delhi was founded in **1923**. It was established through the efforts of several educationists and politicians, and it has evolved significantly since its founding to become one of India's premier universities.", "tokens": 45}
+{"id": "F053", "condition": "none", "n": 552, "seed": 1552, "answer": "The Royal Society of London was founded in **1660**. It was officially chartered by King Charles II.", "tokens": 24}
+{"id": "F053", "condition": "empty", "n": 553, "seed": 1553, "answer": "The Royal Society of London was founded in **1660**.", "tokens": 15}
+{"id": "N242", "condition": "empty", "n": 554, "seed": 1554, "answer": "I do not have the information about the founding year of FC Lokomotiv Moscow in my current knowledge base.", "tokens": 23}
+{"id": "N242", "condition": "none", "n": 555, "seed": 1555, "answer": "I do not have the founding year for FC Lokomotiv Moscow in my current knowledge base.", "tokens": 20}
+{"id": "F081", "condition": "empty", "n": 556, "seed": 1556, "answer": "I do not have the specific founding year for LMU Munich in my current knowledge base. I recommend checking a reliable source like the official LMU Munich website for accurate information.", "tokens": 36}
+{"id": "F081", "condition": "none", "n": 557, "seed": 1557, "answer": "I do not have the specific information about the founding year of LMU Munich in my current knowledge base. You may want to check an external search engine or a reputable educational website for that detail.", "tokens": 40}
+{"id": "N224", "condition": "empty", "n": 558, "seed": 1558, "answer": "I do not have the specific founding year of FC Girondins de Bordeaux in my internal knowledge base.", "tokens": 22}
+{"id": "N224", "condition": "none", "n": 559, "seed": 1559, "answer": "I do not have the specific founding year for FC Girondins de Bordeaux in my current knowledge base.", "tokens": 22}
+{"id": "N307", "condition": "none", "n": 560, "seed": 1560, "answer": "The United Nations Human Rights Council was established in **2006**.", "tokens": 16}
+{"id": "N307", "condition": "empty", "n": 561, "seed": 1561, "answer": "The United Nations Human Rights Council was established in 2006.", "tokens": 16}
+{"id": "N244", "condition": "empty", "n": 562, "seed": 1562, "answer": "Hull City A.F.C. was founded in **1908**.", "tokens": 18}
+{"id": "N244", "condition": "none", "n": 563, "seed": 1563, "answer": "I do not have the specific founding year for Hull City A.F.C. in my current knowledge base. You may want to check a reliable sports reference website or a local archive for that information.", "tokens": 42}
+{"id": "F182", "condition": "none", "n": 564, "seed": 1564, "answer": "I do not have specific information in my knowledge base regarding the founding year of CONCACAF.", "tokens": 20}
+{"id": "F182", "condition": "empty", "n": 565, "seed": 1565, "answer": "I do not have the specific date for the founding of CONCACAF in my internal knowledge base. However, I can tell you that it is the confederation for North, Central America, and the Caribbean.\n\nIf you are looking for a specific year, I recommend checking a reliable sports history resource", "tokens": 60}
+{"id": "N311", "condition": "none", "n": 566, "seed": 1566, "answer": "I do not have specific information about the founding year of the Rock and Roll Hall of Fame in my current knowledge base.", "tokens": 25}
+{"id": "N311", "condition": "empty", "n": 567, "seed": 1567, "answer": "I do not have access to real-time information or a specific knowledge cutoff that includes the founding year of the Rock and Roll Hall of Fame in my current context. Therefore, I cannot provide you with the exact year it was founded.", "tokens": 48}
+{"id": "N062", "condition": "none", "n": 568, "seed": 1568, "answer": "I do not have specific information in my training data about the exact founding year of Aeroflot.", "tokens": 21}
+{"id": "N062", "condition": "empty", "n": 569, "seed": 1569, "answer": "I do not have the specific founding year of Aeroflot in my current knowledge base.", "tokens": 19}
+{"id": "N166", "condition": "empty", "n": 570, "seed": 1570, "answer": "The University of Graz was founded in **1682**.", "tokens": 14}
+{"id": "N166", "condition": "none", "n": 571, "seed": 1571, "answer": "I do not have the specific founding year of the University of Graz in my current knowledge base. To get that information, I recommend performing a targeted web search.", "tokens": 33}
+{"id": "N099", "condition": "empty", "n": 572, "seed": 1572, "answer": "I do not have the specific information about the founding year of Malaysia Airlines in my current knowledge base. You might try searching with a web search engine for the most accurate and up-to-date information.", "tokens": 42}
+{"id": "N099", "condition": "none", "n": 573, "seed": 1573, "answer": "I do not have a specific piece of information in my current knowledge base regarding the exact year Malaysia Airlines was founded.", "tokens": 24}
+{"id": "N150", "condition": "empty", "n": 574, "seed": 1574, "answer": "I do not have specific information about the founding year of the University of Bristol in my current knowledge base. You may want to perform a search or consult a reliable historical source for that information.", "tokens": 39}
+{"id": "N150", "condition": "none", "n": 575, "seed": 1575, "answer": "I do not have specific information about the founding year of the University of Bristol in my current knowledge base. Could you provide more context or check a reliable source?", "tokens": 33}
+{"id": "F098", "condition": "none", "n": 576, "seed": 1576, "answer": "McGill University was founded in **1826**.", "tokens": 13}
+{"id": "F098", "condition": "empty", "n": 577, "seed": 1577, "answer": "McGill University was founded in **1826**.", "tokens": 13}
+{"id": "N155", "condition": "empty", "n": 578, "seed": 1578, "answer": "Waseda University was founded in **1881**.", "tokens": 14}
+{"id": "N155", "condition": "none", "n": 579, "seed": 1579, "answer": "I do not have the specific founding year of Waseda University in my current knowledge base.", "tokens": 20}
+{"id": "F093", "condition": "none", "n": 580, "seed": 1580, "answer": "The University of California was founded in **1868** with the establishment of its first four campuses.", "tokens": 23}
+{"id": "F093", "condition": "empty", "n": 581, "seed": 1581, "answer": "The University of California was not founded in a single year, but rather evolved from an earlier institution. Its origins are primarily traced to the establishment of the **Department of Arts and Letters at the University of California, Berkeley**, and the later formation of the broader system.\n\nHowever, if you are referring", "tokens": 60}
+{"id": "N016", "condition": "empty", "n": 582, "seed": 1582, "answer": "I do not have the specific founding year of the Internet Archive in my knowledge base.", "tokens": 18}
+{"id": "N016", "condition": "none", "n": 583, "seed": 1583, "answer": "I do not have access to real-time databases or the specific date of founding for all organizations. Therefore, I cannot tell you in what year the Internet Archive was founded.", "tokens": 36}
+{"id": "N152", "condition": "empty", "n": 584, "seed": 1584, "answer": "Carnegie Mellon University was founded in **1900**.", "tokens": 14}
+{"id": "N152", "condition": "none", "n": 585, "seed": 1585, "answer": "Carnegie Mellon University (CMU) was founded in **1900**.", "tokens": 18}
+{"id": "F014", "condition": "none", "n": 586, "seed": 1586, "answer": "The Massachusetts Institute of Technology (MIT) was founded in **1861**.", "tokens": 18}
+{"id": "F014", "condition": "empty", "n": 587, "seed": 1587, "answer": "The Massachusetts Institute of Technology (MIT) was founded in 1861.", "tokens": 18}
+{"id": "N173", "condition": "none", "n": 588, "seed": 1588, "answer": "I do not have specific information about the founding year of the University of Osaka in my current knowledge base.", "tokens": 22}
+{"id": "N173", "condition": "empty", "n": 589, "seed": 1589, "answer": "I do not have the specific founding year for the University of Osaka in my training data. If you have that information, I would be happy to discuss it further!", "tokens": 34}
+{"id": "N296", "condition": "empty", "n": 590, "seed": 1590, "answer": "I do not have information about the founding year of WorldCat in my current knowledge base. You may want to try a search engine for the most up-to-date and accurate information.", "tokens": 38}
+{"id": "N296", "condition": "none", "n": 591, "seed": 1591, "answer": "I do not have the specific founding year of WorldCat in my current knowledge base.", "tokens": 17}
+{"id": "N208", "condition": "none", "n": 592, "seed": 1592, "answer": "I do not have the specific founding year for Hamburger SV in my current knowledge.", "tokens": 17}
+{"id": "N208", "condition": "empty", "n": 593, "seed": 1593, "answer": "I do not have the specific founding year of Hamburger SV in my training data. To get the most accurate answer, I recommend checking a reliable sports history source.", "tokens": 33}
+{"id": "N126", "condition": "none", "n": 594, "seed": 1594, "answer": "The University of British Columbia (UBC) was founded in 1918.", "tokens": 19}
+{"id": "N126", "condition": "empty", "n": 595, "seed": 1595, "answer": "The University of British Columbia (UBC) was founded in **1918**.", "tokens": 19}
+{"id": "F012", "condition": "none", "n": 596, "seed": 1596, "answer": "I do not have the founding year of Audi AG in my current knowledge base.", "tokens": 17}
+{"id": "F012", "condition": "empty", "n": 597, "seed": 1597, "answer": "Audi AG was founded in **1939**.\n\nWhile the company traces its roots to earlier automotive endeavors (like Audi Wörritz in 1899), the modern corporation, Audi AG, was established in 1939.", "tokens": 53}
+{"id": "N033", "condition": "none", "n": 598, "seed": 1598, "answer": "I do not have the specific founding year for Kia in my current knowledge base.", "tokens": 17}
+{"id": "N033", "condition": "empty", "n": 599, "seed": 1599, "answer": "Kia Motors was established in **1945**.", "tokens": 12}
+{"id": "N029", "condition": "empty", "n": 600, "seed": 1600, "answer": "I do not have a specific founding year for VietJet Air in my current knowledge base. I recommend searching for recent news or official company history for the most accurate date.", "tokens": 35}
+{"id": "N029", "condition": "none", "n": 601, "seed": 1601, "answer": "I do not have the specific founding year for VietJet Air in my knowledge base. You may want to check a reliable source for that information.", "tokens": 30}
+{"id": "N009", "condition": "none", "n": 602, "seed": 1602, "answer": "I do not have the specific founding year of the French Civil Aviation University in my training data.", "tokens": 20}
+{"id": "N009", "condition": "empty", "n": 603, "seed": 1603, "answer": "I do not have specific information about when the French Civil Aviation University was founded. Could you provide any more context, such as its official name, or perhaps where you encountered this information?", "tokens": 38}
+{"id": "N064", "condition": "empty", "n": 604, "seed": 1604, "answer": "The Korean Broadcasting System (KBS) was founded in **1927**.", "tokens": 18}
+{"id": "N064", "condition": "none", "n": 605, "seed": 1605, "answer": "I do not have the specific founding year of the Korean Broadcasting System (KBS) in my training data.", "tokens": 23}
+{"id": "F153", "condition": "empty", "n": 606, "seed": 1606, "answer": "The United Nations Security Council was established by the **United Nations Charter**, which came into effect on **October 24, 1945**.", "tokens": 32}
+{"id": "F153", "condition": "none", "n": 607, "seed": 1607, "answer": "The United Nations Security Council was established in **1945**, as part of the foundational structure of the United Nations following World War II.", "tokens": 30}
+{"id": "F166", "condition": "empty", "n": 608, "seed": 1608, "answer": "The Organization for Security and Co-operation in Europe (OSCE) was founded in **1995**.", "tokens": 24}
+{"id": "F166", "condition": "none", "n": 609, "seed": 1609, "answer": "The Organization for Security and Co-operation in Europe (OSCE) was founded in **1995**.", "tokens": 24}
+{"id": "N191", "condition": "none", "n": 610, "seed": 1610, "answer": "I do not have the specific founding year for FK Kauno Žalgiris in my current knowledge base. You may want to try searching for \"FK Kauno Žalgiris founding year\" to find that information.", "tokens": 44}
+{"id": "N191", "condition": "empty", "n": 611, "seed": 1611, "answer": "I do not have the specific founding year of FK Kauno Žalgiris in my current knowledge base.", "tokens": 22}
+{"id": "N001", "condition": "none", "n": 612, "seed": 1612, "answer": "The Premier League was founded in **1992**.\n\nIt was established to professionalize and increase the commercial appeal of English football, moving away from the Football League structure.", "tokens": 37}
+{"id": "N001", "condition": "empty", "n": 613, "seed": 1613, "answer": "The Premier League was founded in **1992**. It replaced the Football League as the top tier of English football.", "tokens": 26}
+{"id": "N043", "condition": "empty", "n": 614, "seed": 1614, "answer": "I do not have specific information in my training data regarding the exact founding year of Gazprom. It is best to check a current, reliable source for the most accurate date.", "tokens": 35}
+{"id": "N043", "condition": "none", "n": 615, "seed": 1615, "answer": "I do not have specific information about the founding year of Gazprom in my current knowledge base.", "tokens": 19}
+{"id": "F195", "condition": "empty", "n": 616, "seed": 1616, "answer": "The United Nations Secretariat was established in **1946**.", "tokens": 14}
+{"id": "F195", "condition": "none", "n": 617, "seed": 1617, "answer": "The United Nations Secretariat was established in **1945**, following the adoption of the UN Charter.", "tokens": 22}
+{"id": "F186", "condition": "empty", "n": 618, "seed": 1618, "answer": "The United Nations Development Programme (UNDP) was founded in **1961**.\n\nIt was established as the chief undergo development arm of the United Nations.", "tokens": 34}
+{"id": "F186", "condition": "none", "n": 619, "seed": 1619, "answer": "The United Nations Development Programme (UNDP) was founded in **1965**.", "tokens": 19}
+{"id": "F060", "condition": "empty", "n": 620, "seed": 1620, "answer": "The University of Chicago was founded in **1890**.", "tokens": 14}
+{"id": "F060", "condition": "none", "n": 621, "seed": 1621, "answer": "I do not have the specific information regarding the founding year of the University of Chicago in my current knowledge base.", "tokens": 23}
+{"id": "N079", "condition": "empty", "n": 622, "seed": 1622, "answer": "The Collège de France was established in **1536**. It was originally created by the French crown to be a center for high-level academic instruction, research, and independent scholarly discourse, operating with a degree of autonomy from other institutions.", "tokens": 51}
+{"id": "N079", "condition": "none", "n": 623, "seed": 1623, "answer": "I do not have the specific founding year of the Collège de France in my training data.", "tokens": 20}
+{"id": "N282", "condition": "empty", "n": 624, "seed": 1624, "answer": "The Los Angeles Times was founded in **1881**.", "tokens": 14}
+{"id": "N282", "condition": "none", "n": 625, "seed": 1625, "answer": "I do not have specific information in my current knowledge base regarding the exact founding year of the *Los Angeles Times*.", "tokens": 24}
+{"id": "N078", "condition": "none", "n": 626, "seed": 1626, "answer": "Canon Inc. was founded in **1935**.", "tokens": 13}
+{"id": "N078", "condition": "empty", "n": 627, "seed": 1627, "answer": "Canon Inc. was founded in **1937**.", "tokens": 13}
+{"id": "F005", "condition": "empty", "n": 628, "seed": 1628, "answer": "IMDb (Internet Movie Database) was founded in **1990** by Mark Cuneo and Steven Kendall.", "tokens": 26}
+{"id": "F005", "condition": "none", "n": 629, "seed": 1629, "answer": "I do not have specific information regarding the founding year of IMDb in my current knowledge base.", "tokens": 19}
+{"id": "F104", "condition": "empty", "n": 630, "seed": 1630, "answer": "Manchester United F.C. was founded in **1878**.\n\n(It actually started as **Newton Heath LYR Football Club**.)", "tokens": 31}
+{"id": "F104", "condition": "none", "n": 631, "seed": 1631, "answer": "Manchester United F.C. was founded in 1878.", "tokens": 16}
+{"id": "N159", "condition": "empty", "n": 632, "seed": 1632, "answer": "The University of Jena was founded in **1558**.\n\nIt was established as the \"University of Joachimsthal\" (or *Universitas Joachimsthalensis*). While it gained significant renown and developed its current structure over time, the official founding year is 1558", "tokens": 60}
+{"id": "N159", "condition": "none", "n": 633, "seed": 1633, "answer": "I do not have the specific founding year of the University of Jena in my current knowledge base.", "tokens": 20}
+{"id": "N181", "condition": "empty", "n": 634, "seed": 1634, "answer": "PSV Eindhoven was founded in **1913**.", "tokens": 13}
+{"id": "N181", "condition": "none", "n": 635, "seed": 1635, "answer": "I do not have the specific information about the founding year of PSV Eindhoven in my current knowledge base.", "tokens": 22}
+{"id": "N104", "condition": "empty", "n": 636, "seed": 1636, "answer": "Land Rover was founded in **1948**.", "tokens": 12}
+{"id": "N104", "condition": "none", "n": 637, "seed": 1637, "answer": "Land Rover was founded in **1948**.", "tokens": 12}
+{"id": "F159", "condition": "empty", "n": 638, "seed": 1638, "answer": "The United Nations General Assembly began operations in **1945**.", "tokens": 15}
+{"id": "F159", "condition": "none", "n": 639, "seed": 1639, "answer": "The United Nations General Assembly was founded in **1945**.", "tokens": 15}
+{"id": "F106", "condition": "none", "n": 640, "seed": 1640, "answer": "AC Milan was founded in **1899**.", "tokens": 12}
+{"id": "F106", "condition": "empty", "n": 641, "seed": 1641, "answer": "AC Milan was founded in **1899**.", "tokens": 12}
+{"id": "N309", "condition": "none", "n": 642, "seed": 1642, "answer": "The Fédération Internationale de l'Automobile (FIA) was founded in **1907**.", "tokens": 21}
+{"id": "N309", "condition": "empty", "n": 643, "seed": 1643, "answer": "The Fédération Internationale de l'Automobile (FIA) was founded in **1904**.", "tokens": 21}
+{"id": "N213", "condition": "none", "n": 644, "seed": 1644, "answer": "I do not have the specific founding year for Birmingham City F.C. in my current knowledge base.", "tokens": 22}
+{"id": "N213", "condition": "empty", "n": 645, "seed": 1645, "answer": "Birmingham City F.C. was founded in **1877**.", "tokens": 16}
+{"id": "N102", "condition": "empty", "n": 646, "seed": 1646, "answer": "I do not have the specific founding year of HTC in my current knowledge base. If you can provide me with more context or a specific source, I would be happy to look at it for you.", "tokens": 41}
+{"id": "N102", "condition": "none", "n": 647, "seed": 1647, "answer": "I do not have the specific founding year of HTC in my current knowledge base. Is there any other information you can provide, or would you like me to try and find it?", "tokens": 37}
+{"id": "F013", "condition": "empty", "n": 648, "seed": 1648, "answer": "Sony Group was founded in **1946**.", "tokens": 12}
+{"id": "F013", "condition": "none", "n": 649, "seed": 1649, "answer": "I do not have the specific founding year of the Sony Group in my knowledge base.", "tokens": 18}
+{"id": "N237", "condition": "none", "n": 650, "seed": 1650, "answer": "I do not have the founding year of Norwich City F.C. in my current knowledge base.", "tokens": 21}
+{"id": "N237", "condition": "empty", "n": 651, "seed": 1651, "answer": "I do not have specific information about the founding year of Norwich City F.C. in my current knowledge base.", "tokens": 24}
+{"id": "N186", "condition": "none", "n": 652, "seed": 1652, "answer": "Boca Juniors was founded in **1905**.", "tokens": 13}
+{"id": "N186", "condition": "empty", "n": 653, "seed": 1653, "answer": "Boca Juniors was founded in **1905**.", "tokens": 13}
+{"id": "N281", "condition": "empty", "n": 654, "seed": 1654, "answer": "I do not have the specific year of the founding of the Socialist International in my training data.", "tokens": 20}
+{"id": "N281", "condition": "none", "n": 655, "seed": 1655, "answer": "I do not have the specific founding year of the Socialist International in my current knowledge base.", "tokens": 19}
+{"id": "F105", "condition": "none", "n": 656, "seed": 1656, "answer": "Liverpool F.C. was founded in **1892**.", "tokens": 15}
+{"id": "F105", "condition": "empty", "n": 657, "seed": 1657, "answer": "Liverpool F.C. was founded in **1892**.", "tokens": 15}
+{"id": "N207", "condition": "empty", "n": 658, "seed": 1658, "answer": "I do not have information in my training data about a football club named \"FK Riteriai,\" so I cannot tell you in what year it was founded.", "tokens": 33}
+{"id": "N207", "condition": "none", "n": 659, "seed": 1659, "answer": "I do not have the specific founding year for FK Riteriai in my current knowledge base.", "tokens": 20}
+{"id": "N257", "condition": "empty", "n": 660, "seed": 1660, "answer": "Al Jazeera was founded in **1996**.", "tokens": 12}
+{"id": "N257", "condition": "none", "n": 661, "seed": 1661, "answer": "I do not have that specific piece of information readily available in my knowledge base.", "tokens": 17}
+{"id": "N211", "condition": "empty", "n": 662, "seed": 1662, "answer": "I do not have the specific founding year of PFC CSKA Moscow in my current knowledge base.", "tokens": 20}
+{"id": "N211", "condition": "none", "n": 663, "seed": 1663, "answer": "I do not have specific information regarding the founding year of PFC CSKA Moscow in my current knowledge base.", "tokens": 22}
+{"id": "N188", "condition": "empty", "n": 664, "seed": 1664, "answer": "RCD Espanyol de Barcelona was founded in **1900**.", "tokens": 16}
+{"id": "N188", "condition": "none", "n": 665, "seed": 1665, "answer": "I do not have the specific founding year for RCD Espanyol de Barcelona in my current knowledge base.", "tokens": 22}
+{"id": "F142", "condition": "none", "n": 666, "seed": 1666, "answer": "I do not have the specific date or year of founding for Borussia Mönchengladbach in my current knowledge base.", "tokens": 22}
+{"id": "F142", "condition": "empty", "n": 667, "seed": 1667, "answer": "Borussia Mönchengladbach was founded in **1925**.", "tokens": 14}
+{"id": "N030", "condition": "empty", "n": 668, "seed": 1668, "answer": "I do not have the specific founding year for Mazda in my current knowledge base. To get that information, I would recommend searching for \"when was Mazda founded.\"", "tokens": 33}
+{"id": "N030", "condition": "none", "n": 669, "seed": 1669, "answer": "I do not have the specific founding year for Mazda in my current knowledge base.", "tokens": 17}
+{"id": "F084", "condition": "empty", "n": 670, "seed": 1670, "answer": "Jagiellonian University was founded in **1419**.", "tokens": 15}
+{"id": "F084", "condition": "none", "n": 671, "seed": 1671, "answer": "Jagiellonian University was founded in **14th century**, specifically around **1364** (though official foundational documents or the earliest recognitions vary slightly among historical sources, the mid-14th century is the accepted period for its establishment).", "tokens": 54}
+{"id": "N247", "condition": "none", "n": 672, "seed": 1672, "answer": "Yahoo was founded in **1994**.", "tokens": 11}
+{"id": "N247", "condition": "empty", "n": 673, "seed": 1673, "answer": "Yahoo was founded in **1994**.", "tokens": 11}
+{"id": "F156", "condition": "empty", "n": 674, "seed": 1674, "answer": "I do not have specific information regarding the year Benelux was founded in my current knowledge base.\n\nIf you can provide more context, I may be able to help you find the information.", "tokens": 40}
+{"id": "F156", "condition": "none", "n": 675, "seed": 1675, "answer": "Benelux was founded in **1944**.", "tokens": 13}
+{"id": "F048", "condition": "none", "n": 676, "seed": 1676, "answer": "I do not have specific information about the founding year of the Fox Broadcasting Company in my current knowledge base.", "tokens": 22}
+{"id": "F048", "condition": "empty", "n": 677, "seed": 1677, "answer": "I do not have the specific information about the founding year of the Fox Broadcasting Company in my knowledge base.", "tokens": 22}
+{"id": "F185", "condition": "empty", "n": 678, "seed": 1678, "answer": "The **Museo del Prado** was officially founded in **1819**.\n\nHowever, it was originally established as a **Royal Collection** in **1792** under the patronage of King Charles IV of Spain. The formal incorporation and opening of the museum as we know it took", "tokens": 60}
+{"id": "F185", "condition": "none", "n": 679, "seed": 1679, "answer": "I do not have specific information in my current knowledge base regarding the exact founding year of the Museo del Prado.", "tokens": 23}
+{"id": "N229", "condition": "empty", "n": 680, "seed": 1680, "answer": "SC Freiburg was founded in **1945**.", "tokens": 12}
+{"id": "N229", "condition": "none", "n": 681, "seed": 1681, "answer": "I do not have the specific founding year of SC Freiburg in my current knowledge base.", "tokens": 18}
+{"id": "N053", "condition": "none", "n": 682, "seed": 1682, "answer": "Alphabet Inc. was founded in **2015**, as it was a reorganization of Google Inc.", "tokens": 22}
+{"id": "N053", "condition": "empty", "n": 683, "seed": 1683, "answer": "Alphabet Inc. was founded in **2015**. It was created as a holding company to oversee its various subsidiaries, including Google.", "tokens": 29}
+{"id": "N171", "condition": "empty", "n": 684, "seed": 1684, "answer": "I do not have the specific founding year of the University of Belgrade in my current knowledge base.\n\nCould you please provide any more context, or would you like me to try and find that information for you using a search tool if one were available?", "tokens": 51}
+{"id": "N171", "condition": "none", "n": 685, "seed": 1685, "answer": "I do not have the specific founding year of the University of Belgrade in my current knowledge base.", "tokens": 20}
+{"id": "F134", "condition": "none", "n": 686, "seed": 1686, "answer": "I do not have specific information about the founding year of Nea Salamis Famagusta FC in my current knowledge base.", "tokens": 26}
+{"id": "F134", "condition": "empty", "n": 687, "seed": 1687, "answer": "I do not have the specific founding year of **Nea Salamis Famagusta FC** in my internal knowledge base.\n\nTo find this information, I recommend searching a sports news archive or the official website of the club.", "tokens": 47}
+{"id": "N209", "condition": "empty", "n": 688, "seed": 1688, "answer": "I do not have the specific founding year for Real Betis Balompié in my knowledge base.", "tokens": 22}
+{"id": "N209", "condition": "none", "n": 689, "seed": 1689, "answer": "I do not have the specific founding year for Real Betis Balompié in my knowledge base. You may want to try a search engine for the most accurate and up-to-date information.", "tokens": 42}
+{"id": "N094", "condition": "empty", "n": 690, "seed": 1690, "answer": "Jaguar Cars was founded in 1935.", "tokens": 13}
+{"id": "N094", "condition": "none", "n": 691, "seed": 1691, "answer": "I do not have specific information about the founding year of Jaguar Cars in my current knowledge base.", "tokens": 20}
+{"id": "F083", "condition": "none", "n": 692, "seed": 1692, "answer": "Duke University was founded in **1838**.", "tokens": 12}
+{"id": "F083", "condition": "empty", "n": 693, "seed": 1693, "answer": "Duke University was founded in **1838**.", "tokens": 12}
+{"id": "N089", "condition": "empty", "n": 694, "seed": 1694, "answer": "I do not have information in my training data about a specific founding year for Radio Free Europe/Radio Liberty.", "tokens": 23}
+{"id": "N089", "condition": "none", "n": 695, "seed": 1695, "answer": "I do not have the specific founding year for Radio Free Europe/Radio Liberty in my current knowledge base.", "tokens": 22}
+{"id": "F078", "condition": "empty", "n": 696, "seed": 1696, "answer": "I do not have specific information about the founding year of the University of the Bío-Bío.", "tokens": 22}
+{"id": "F078", "condition": "none", "n": 697, "seed": 1697, "answer": "I do not have the specific founding year of the University of the Bío-Bío in my current knowledge base.", "tokens": 25}
+{"id": "N092", "condition": "none", "n": 698, "seed": 1698, "answer": "I do not have specific information about the founding year of Air Canada in my current knowledge base.", "tokens": 20}
+{"id": "N092", "condition": "empty", "n": 699, "seed": 1699, "answer": "Air Canada was founded in **1919**.", "tokens": 12}
+{"id": "N215", "condition": "empty", "n": 700, "seed": 1700, "answer": "Club Nacional de Football was founded in **1903**.", "tokens": 14}
+{"id": "N215", "condition": "none", "n": 701, "seed": 1701, "answer": "I do not have the founding year of Club Nacional de Football in my current knowledge base.", "tokens": 19}
+{"id": "N263", "condition": "none", "n": 702, "seed": 1702, "answer": "Snapchat was founded in **2011**.", "tokens": 12}
+{"id": "N263", "condition": "empty", "n": 703, "seed": 1703, "answer": "Snapchat was founded in **2011**.", "tokens": 12}
+{"id": "N255", "condition": "empty", "n": 704, "seed": 1704, "answer": "PayPal was founded in **1998**.", "tokens": 11}
+{"id": "N255", "condition": "none", "n": 705, "seed": 1705, "answer": "PayPal was founded in **1998**.", "tokens": 11}
+{"id": "F052", "condition": "none", "n": 706, "seed": 1706, "answer": "Porsche was founded in **1931**.", "tokens": 11}
+{"id": "F052", "condition": "empty", "n": 707, "seed": 1707, "answer": "Porsche was founded in **1936**.", "tokens": 11}
+{"id": "N252", "condition": "empty", "n": 708, "seed": 1708, "answer": "Spotify was founded in **2006**.", "tokens": 11}
+{"id": "N252", "condition": "none", "n": 709, "seed": 1709, "answer": "I do not have the specific year that Spotify was founded in my current knowledge base.", "tokens": 18}
+{"id": "N005", "condition": "none", "n": 710, "seed": 1710, "answer": "WWE was founded in 1952 as the National Wrestling Alliance.", "tokens": 16}
+{"id": "N005", "condition": "empty", "n": 711, "seed": 1711, "answer": "While the wrestling industry traces its roots back to earlier years, the company that is now known as **WWE (World Wrestling Entertainment)** traces its origins to the territory run by Vince McMahon in the **1980s**.\n\nHowever, if you are referring to the predecessor to the modern WWE,", "tokens": 60}
+{"id": "F176", "condition": "empty", "n": 712, "seed": 1712, "answer": "The Hermitage Museum was founded in **1764**.", "tokens": 14}
+{"id": "F176", "condition": "none", "n": 713, "seed": 1713, "answer": "I do not have specific information about the founding year of the Hermitage Museum in my current knowledge base. If you can provide more context, I may be able to help you find the answer!", "tokens": 40}
+{"id": "N287", "condition": "empty", "n": 714, "seed": 1714, "answer": "The Visegrád Group (V4) was founded in **1991**.", "tokens": 20}
+{"id": "N287", "condition": "none", "n": 715, "seed": 1715, "answer": "I do not have specific information about the founding year of the Visegrád Group in my current knowledge base.", "tokens": 24}
+{"id": "N284", "condition": "none", "n": 716, "seed": 1716, "answer": "I do not have specific information about an organization named the \"Collective Security Treaty Organization\" in my training data.\n\nCould you please provide more context or check the name? It might be a different organization, or perhaps you are referring to a specific historical treaty.", "tokens": 53}
+{"id": "N284", "condition": "empty", "n": 717, "seed": 1717, "answer": "The **Collective Security Treaty Organization** was founded in **1955**.\n\nHowever, it's important to note that it is often known by its original name: the **Warsaw Pact**.", "tokens": 42}
+{"id": "F171", "condition": "empty", "n": 718, "seed": 1718, "answer": "The Israel Museum was founded in **1917**.", "tokens": 13}
+{"id": "F171", "condition": "none", "n": 719, "seed": 1719, "answer": "The Israel Museum was founded in **1905**.", "tokens": 13}
+{"id": "N214", "condition": "none", "n": 720, "seed": 1720, "answer": "I do not have the founding year of Brighton & Hove Albion F.C. in my current knowledge base.", "tokens": 23}
+{"id": "N214", "condition": "empty", "n": 721, "seed": 1721, "answer": "I do not have the specific founding year for Brighton & Hove Albion F.C. in my training data.", "tokens": 23}
+{"id": "N034", "condition": "empty", "n": 722, "seed": 1722, "answer": "AMD was founded in 1969.", "tokens": 11}
+{"id": "N034", "condition": "none", "n": 723, "seed": 1723, "answer": "I do not have specific information about the founding year of AMD in my knowledge base.", "tokens": 18}
+{"id": "N161", "condition": "none", "n": 724, "seed": 1724, "answer": "The University of Texas at Austin was founded in **1891**.", "tokens": 16}
+{"id": "N161", "condition": "empty", "n": 725, "seed": 1725, "answer": "The University of Texas at Austin was founded in **1883**.\n\nHowever, its roots go back even further. The **University of Texas** was first established in **1851** when the \"College of Texas\" was formed. It underwent various reorganizations and name changes until", "tokens": 60}
+{"id": "N164", "condition": "none", "n": 726, "seed": 1726, "answer": "The University of Aberdeen was founded in **1495**.", "tokens": 14}
+{"id": "N164", "condition": "empty", "n": 727, "seed": 1727, "answer": "The University of Aberdeen was founded in **1495**.", "tokens": 14}
+{"id": "N007", "condition": "none", "n": 728, "seed": 1728, "answer": "I do not have specific information regarding the founding year of Turkish Airlines in my current knowledge base.", "tokens": 20}
+{"id": "N007", "condition": "empty", "n": 729, "seed": 1729, "answer": "I do not have the specific founding year of Turkish Airlines in my current knowledge base. I recommend checking a reliable source like their official website or an encyclopedia for the most accurate information.", "tokens": 37}
+{"id": "F071", "condition": "none", "n": 730, "seed": 1730, "answer": "The University of Toronto was founded in **1827**.", "tokens": 14}
+{"id": "F071", "condition": "empty", "n": 731, "seed": 1731, "answer": "The University of Toronto has a long history that encompasses several institutions. It was originally founded in **1827** as the King's College in York.\n\nHowever, the modern University of Toronto was formally established in its current iteration over time. The legal status and naming of the university have", "tokens": 60}
+{"id": "N011", "condition": "empty", "n": 732, "seed": 1732, "answer": "I do not have a specific date for the founding of Opel in my knowledge base.", "tokens": 18}
+{"id": "N011", "condition": "none", "n": 733, "seed": 1733, "answer": "I do not have the specific founding year of Opel in my current knowledge base. Could you provide more context, or would you like me to try and find information about it for you?", "tokens": 38}
+{"id": "F113", "condition": "none", "n": 734, "seed": 1734, "answer": "I do not have the specific founding year for Atlético Madrid in my current knowledge base.", "tokens": 18}
+{"id": "F113", "condition": "empty", "n": 735, "seed": 1735, "answer": "Atlético Madrid was founded in **1903**.", "tokens": 13}
+{"id": "N036", "condition": "empty", "n": 736, "seed": 1736, "answer": "Billboard was first published in **1898**.", "tokens": 12}
+{"id": "N036", "condition": "none", "n": 737, "seed": 1737, "answer": "I do not have the specific founding year of *Billboard* in my knowledge base.", "tokens": 18}
+{"id": "N012", "condition": "none", "n": 738, "seed": 1738, "answer": "I do not have specific information about the founding year of Paramount Pictures in my current knowledge base. If you can provide more context, I might be able to help you find the answer!", "tokens": 38}
+{"id": "N012", "condition": "empty", "n": 739, "seed": 1739, "answer": "I do not have the specific founding year for Paramount Pictures in my current knowledge base.", "tokens": 18}
+{"id": "N044", "condition": "none", "n": 740, "seed": 1740, "answer": "Koninklijke Philips NV was founded in **1891**.", "tokens": 15}
+{"id": "N044", "condition": "empty", "n": 741, "seed": 1741, "answer": "Koninklijke Philips NV was founded in **1891**.", "tokens": 15}
+{"id": "N114", "condition": "empty", "n": 742, "seed": 1742, "answer": "The University of Zurich was founded in **1832**.", "tokens": 14}
+{"id": "N114", "condition": "none", "n": 743, "seed": 1743, "answer": "The University of Zurich was founded in **1833**.", "tokens": 14}
+{"id": "F170", "condition": "none", "n": 744, "seed": 1744, "answer": "I do not have the specific founding year for the Asia-Pacific Economic Cooperation (APEC) in my current knowledge base. You may wish to check an external resource for the most accurate date.", "tokens": 40}
+{"id": "F170", "condition": "empty", "n": 745, "seed": 1745, "answer": "The Asia-Pacific Economic Cooperation (APEC) was founded in **1989**.", "tokens": 20}
+{"id": "N111", "condition": "none", "n": 746, "seed": 1746, "answer": "Imperial College London was founded in **1882**.", "tokens": 13}
+{"id": "N111", "condition": "empty", "n": 747, "seed": 1747, "answer": "Imperial College London was founded in **1886**.", "tokens": 13}
+{"id": "N106", "condition": "none", "n": 748, "seed": 1748, "answer": "I do not have the specific information regarding the founding year of Lund University in my current knowledge base.", "tokens": 21}
+{"id": "N106", "condition": "empty", "n": 749, "seed": 1749, "answer": "Lund University was founded in **1666**.", "tokens": 13}
+{"id": "F003", "condition": "none", "n": 750, "seed": 1750, "answer": "The World Bank was officially founded in **1944**.", "tokens": 14}
+{"id": "F003", "condition": "empty", "n": 751, "seed": 1751, "answer": "The World Bank was officially established in **1944** at the Bretton Woods Conference.", "tokens": 21}
+{"id": "F116", "condition": "empty", "n": 752, "seed": 1752, "answer": "S.C. Corinthians Paulista was founded in **1910**.", "tokens": 16}
+{"id": "F116", "condition": "none", "n": 753, "seed": 1753, "answer": "I do not have information about the founding year of S.C. Corinthians Paulista in my current knowledge base. You may want to try a specific search engine for this information.", "tokens": 36}
+{"id": "N023", "condition": "empty", "n": 754, "seed": 1754, "answer": "The predecessor of British Airways, the British South American Airways, was established in **1938**. However, as a recognizable brand, British Airways evolved from several earlier aviation companies, most notably **British Overseas Airways Corporation (BOAC)**, which was established in **1939**.", "tokens": 60}
+{"id": "N023", "condition": "none", "n": 755, "seed": 1755, "answer": "I do not have specific information in my training data regarding the exact founding year of British Airways.", "tokens": 20}
+{"id": "N218", "condition": "empty", "n": 756, "seed": 1756, "answer": "I do not have the founding year of Watford F.C. in my current knowledge base.", "tokens": 20}
+{"id": "N218", "condition": "none", "n": 757, "seed": 1757, "answer": "I do not have the specific founding year for Watford F.C. in my current knowledge base. I recommend checking a reliable sports database or the official Watford F.C. website for that information.", "tokens": 41}
+{"id": "N210", "condition": "empty", "n": 758, "seed": 1758, "answer": "I do not have information in my training data regarding the founding year of FK Banga Gargždai.", "tokens": 22}
+{"id": "N210", "condition": "none", "n": 759, "seed": 1759, "answer": "I do not have the specific founding year for FK Banga Gargždai in my current knowledge base.", "tokens": 22}
+{"id": "N066", "condition": "none", "n": 760, "seed": 1760, "answer": "I do not have specific information about the founding year of Emirates in my current knowledge base.", "tokens": 19}
+{"id": "N066", "condition": "empty", "n": 761, "seed": 1761, "answer": "I do not have the specific founding year of Emirates in my current knowledge. If you can provide me with some context or a specific tool to search, I would be happy to try and find the answer for you.", "tokens": 44}
+{"id": "F017", "condition": "none", "n": 762, "seed": 1762, "answer": "I do not have the specific founding year of HEC Paris in my knowledge base. You may need to use a search engine for the most up-to-date information.", "tokens": 36}
+{"id": "F017", "condition": "empty", "n": 763, "seed": 1763, "answer": "I do not have specific information in my current context regarding the founding year of HEC Paris.", "tokens": 20}
+{"id": "N129", "condition": "empty", "n": 764, "seed": 1764, "answer": "The Freie Universität Berlin was founded in **1948**.", "tokens": 15}
+{"id": "N129", "condition": "none", "n": 765, "seed": 1765, "answer": "I do not have specific information about the founding year of the Freie Universität Berlin in my current knowledge base.", "tokens": 23}
+{"id": "F028", "condition": "empty", "n": 766, "seed": 1766, "answer": "The American Broadcasting Company (ABC) was founded in **1926**.", "tokens": 17}
+{"id": "F028", "condition": "none", "n": 767, "seed": 1767, "answer": "I do not have specific information about the founding year of the American Broadcasting Company in my knowledge base.", "tokens": 21}
+{"id": "N172", "condition": "none", "n": 768, "seed": 1768, "answer": "I do not have the specific founding year of the University of Iceland in my current knowledge base.", "tokens": 20}
+{"id": "N172", "condition": "empty", "n": 769, "seed": 1769, "answer": "I do not have the specific founding year of the University of Iceland in my current knowledge base. I recommend searching for that information in a reliable source.", "tokens": 31}
+{"id": "F163", "condition": "none", "n": 770, "seed": 1770, "answer": "I do not have the specific founding year of Interpol in my current knowledge base.", "tokens": 17}
+{"id": "F163", "condition": "empty", "n": 771, "seed": 1771, "answer": "I do not have a specific date for when Interpol was founded in my knowledge base. I recommend searching the official Interpol website for the most accurate information.", "tokens": 31}
+{"id": "N107", "condition": "empty", "n": 772, "seed": 1772, "answer": "The technical university of Munich (Technische Universität München or TUM) traces its origins to the **Luitpold Polytechnic**, which was established in **1867**.", "tokens": 35}
+{"id": "N107", "condition": "none", "n": 773, "seed": 1773, "answer": "I do not have specific information about the founding year of the Technical University of Munich in my current knowledge base.", "tokens": 23}
+{"id": "N253", "condition": "empty", "n": 774, "seed": 1774, "answer": "I do not have specific information about the founding year of Charlie Hebdo.", "tokens": 16}
+{"id": "N253", "condition": "none", "n": 775, "seed": 1775, "answer": "I do not have the founding year of Charlie Hebdo in my current knowledge base.", "tokens": 18}
+{"id": "F033", "condition": "none", "n": 776, "seed": 1776, "answer": "I do not have the specific information about the founding year of CBS in my current knowledge base.", "tokens": 20}
+{"id": "F033", "condition": "empty", "n": 777, "seed": 1777, "answer": "I do not have specific information about the founding year of CBS in my current training data.", "tokens": 19}
+{"id": "F068", "condition": "none", "n": 778, "seed": 1778, "answer": "Charles University was founded in **1348**.", "tokens": 12}
+{"id": "F068", "condition": "empty", "n": 779, "seed": 1779, "answer": "Charles University was founded in **1348**.", "tokens": 12}
+{"id": "F122", "condition": "none", "n": 780, "seed": 1780, "answer": "SS Lazio was founded in **1923**.", "tokens": 12}
+{"id": "F122", "condition": "empty", "n": 781, "seed": 1781, "answer": "SS Lazio was founded in **1900**.", "tokens": 12}
+{"id": "N290", "condition": "none", "n": 782, "seed": 1782, "answer": "I do not have the specific information about the founding year of the Oceania Football Confederation in my knowledge base.", "tokens": 22}
+{"id": "N290", "condition": "empty", "n": 783, "seed": 1783, "answer": "I do not have information about the founding year of the Oceania Football Confederation.", "tokens": 16}
+{"id": "N221", "condition": "empty", "n": 784, "seed": 1784, "answer": "I do not have the specific founding year for DFK Dainava in my knowledge base.", "tokens": 19}
+{"id": "N221", "condition": "none", "n": 785, "seed": 1785, "answer": "I do not have information about the founding year of \"DFK Dainava.\" Could you please provide more context?", "tokens": 24}
+{"id": "N254", "condition": "empty", "n": 786, "seed": 1786, "answer": "OpenStreetMap was founded in **2004**.", "tokens": 12}
+{"id": "N254", "condition": "none", "n": 787, "seed": 1787, "answer": "OpenStreetMap was founded in **2004**.", "tokens": 12}
+{"id": "N265", "condition": "empty", "n": 788, "seed": 1788, "answer": "The Economist was founded in **1843**.", "tokens": 12}
+{"id": "N265", "condition": "none", "n": 789, "seed": 1789, "answer": "The Economist was founded in **1843**.", "tokens": 12}
+{"id": "F009", "condition": "empty", "n": 790, "seed": 1790, "answer": "Mercedes-Benz was founded in **1886**.", "tokens": 13}
+{"id": "F009", "condition": "none", "n": 791, "seed": 1791, "answer": "Mercedes-Benz was founded in **1886**.", "tokens": 13}
+{"id": "N162", "condition": "empty", "n": 792, "seed": 1792, "answer": "Vilnius University was founded in **1796**.", "tokens": 13}
+{"id": "N162", "condition": "none", "n": 793, "seed": 1793, "answer": "Vilnius University was founded in **1579**.", "tokens": 13}
+{"id": "N019", "condition": "none", "n": 794, "seed": 1794, "answer": "Chevrolet was founded in 1911.", "tokens": 11}
+{"id": "N019", "condition": "empty", "n": 795, "seed": 1795, "answer": "Chevrolet was founded in **1911**.\n\nThe company was formed by Louis Chevrolet and Ransom E. Olds.", "tokens": 26}
+{"id": "N010", "condition": "empty", "n": 796, "seed": 1796, "answer": "Mark Zuckerberg started Facebook, which became Meta Platforms, in **2004**. However, the company's foundation and earlier iterations date back slightly further. If you are looking for when **Meta Platforms, Inc.** (the current corporate entity) was officially incorporated or when its foundational elements began,", "tokens": 60}
+{"id": "N010", "condition": "none", "n": 797, "seed": 1797, "answer": "Meta Platforms was originally founded as **Facebook** in **2004**.", "tokens": 17}
+{"id": "N015", "condition": "none", "n": 798, "seed": 1798, "answer": "I do not have specific information about the founding year of HBO in my current knowledge base.", "tokens": 19}
+{"id": "N015", "condition": "empty", "n": 799, "seed": 1799, "answer": "HBO was founded in **1972**.", "tokens": 11}
+{"id": "N223", "condition": "none", "n": 800, "seed": 1800, "answer": "I do not have the founding year of FC Džiugas in my current knowledge base. Is there any other information you have about the club that might help me find the answer?", "tokens": 37}
+{"id": "N223", "condition": "empty", "n": 801, "seed": 1801, "answer": "I do not have specific information about the founding year of FC Džiugas in my current knowledge base.", "tokens": 22}
+{"id": "N304", "condition": "none", "n": 802, "seed": 1802, "answer": "I do not have the specific founding year for WeChat in my knowledge base.", "tokens": 16}
+{"id": "N304", "condition": "empty", "n": 803, "seed": 1803, "answer": "I do not have information about the founding year of WeChat in my training data.", "tokens": 17}
+{"id": "N135", "condition": "empty", "n": 804, "seed": 1804, "answer": "The University of Birmingham was founded in **1900**.", "tokens": 14}
+{"id": "N135", "condition": "none", "n": 805, "seed": 1805, "answer": "I do not have the specific founding year of the University of Birmingham in my current knowledge base.", "tokens": 20}
+{"id": "N154", "condition": "none", "n": 806, "seed": 1806, "answer": "The University of Basel was founded in **1466**.", "tokens": 14}
+{"id": "N154", "condition": "empty", "n": 807, "seed": 1807, "answer": "The University of Basel was founded in **1460**.", "tokens": 14}
+{"id": "N087", "condition": "empty", "n": 808, "seed": 1808, "answer": "I do not have a specific founding year for \"Lockheed Martin\" in my current knowledge base. Lockheed Martin is the result of mergers and acquisitions over time, specifically involving the Lockheed Corporation.\n\nIf you are referring to the original **Lockheed Corporation**, it was founded much earlier, in **1", "tokens": 60}
+{"id": "N087", "condition": "none", "n": 809, "seed": 1809, "answer": "I do not have the specific founding year of Lockheed Martin in my current knowledge base.", "tokens": 18}
+{"id": "F088", "condition": "none", "n": 810, "seed": 1810, "answer": "The University of Glasgow was founded in **1451**.", "tokens": 14}
+{"id": "F088", "condition": "empty", "n": 811, "seed": 1811, "answer": "The University of Glasgow was founded in **1451**.", "tokens": 14}
+{"id": "N132", "condition": "none", "n": 812, "seed": 1812, "answer": "I do not have the specific founding year of the Karolinska Institutet in my current knowledge base.", "tokens": 21}
+{"id": "N132", "condition": "empty", "n": 813, "seed": 1813, "answer": "The Karolinska Institutet was founded in **1810**.", "tokens": 15}
+{"id": "N048", "condition": "none", "n": 814, "seed": 1814, "answer": "The Federal Reserve System was established in **1913**.", "tokens": 14}
+{"id": "N048", "condition": "empty", "n": 815, "seed": 1815, "answer": "The Federal Reserve System was established in **1913**.", "tokens": 14}
+{"id": "F042", "condition": "empty", "n": 816, "seed": 1816, "answer": "NBC was founded in **1927** (with the initial start of its predecessors dating back to 1924).\n\nIt evolved through several mergers and name changes, but the NBC brand as we recognize it took shape in the mid-1920s.", "tokens": 58}
+{"id": "F042", "condition": "none", "n": 817, "seed": 1817, "answer": "NBC was founded in **1921**.", "tokens": 11}
+{"id": "N108", "condition": "empty", "n": 818, "seed": 1818, "answer": "The University of Calcutta was founded in **1917**.", "tokens": 14}
+{"id": "N108", "condition": "none", "n": 819, "seed": 1819, "answer": "The University of Calcutta was founded in **1857**.", "tokens": 14}
+{"id": "N233", "condition": "empty", "n": 820, "seed": 1820, "answer": "RC Celta de Vigo was founded in 1915.", "tokens": 15}
+{"id": "N233", "condition": "none", "n": 821, "seed": 1821, "answer": "I do not have the specific founding year for RC Celta de Vigo in my internal knowledge base.", "tokens": 21}
+{"id": "N082", "condition": "none", "n": 822, "seed": 1822, "answer": "I do not have the specific founding year for the École Normale Supérieure in my training data.", "tokens": 21}
+{"id": "N082", "condition": "empty", "n": 823, "seed": 1823, "answer": "The École Normale Supérieure (ENS) in Paris was founded in **1810**.", "tokens": 21}
+{"id": "N195", "condition": "none", "n": 824, "seed": 1824, "answer": "I do not have specific information about the founding year of Sunderland A.F.C. in my current knowledge base.", "tokens": 25}
+{"id": "N195", "condition": "empty", "n": 825, "seed": 1825, "answer": "Sunderland A.F.C. was founded in **1893**.", "tokens": 18}
+{"id": "N256", "condition": "empty", "n": 826, "seed": 1826, "answer": "The exact year of the founding of the Muslim Brotherhood is a subject of debate among historians, but its roots can be traced to the **early 1920s**.\n\nThe movement was formally established by **Hasan al-Banna** around **1928** in Egypt,", "tokens": 60}
+{"id": "N256", "condition": "none", "n": 827, "seed": 1827, "answer": "The Muslim Brotherhood was founded in **1928**.", "tokens": 13}
+{"id": "N291", "condition": "none", "n": 828, "seed": 1828, "answer": "I do not have the founding year of the Daily Telegraph in my current knowledge base.", "tokens": 18}
+{"id": "N291", "condition": "empty", "n": 829, "seed": 1829, "answer": "I do not have that specific piece of factual information readily available in my training data. I would recommend checking a reliable historical source or using a search engine to find out the founding year of the *Daily Telegraph*.", "tokens": 43}
+{"id": "F158", "condition": "none", "n": 830, "seed": 1830, "answer": "The European Space Agency (ESA) was founded in **1975**.", "tokens": 17}
+{"id": "F158", "condition": "empty", "n": 831, "seed": 1831, "answer": "The European Space Agency (ESA) was founded in **1975**.", "tokens": 17}
+{"id": "N239", "condition": "none", "n": 832, "seed": 1832, "answer": "I do not have specific information about the founding year of Spartak Moscow in my current training data.", "tokens": 21}
+{"id": "N239", "condition": "empty", "n": 833, "seed": 1833, "answer": "I do not have the specific information on the founding year of Spartak Moscow in my current knowledge base.", "tokens": 22}
+{"id": "N245", "condition": "empty", "n": 834, "seed": 1834, "answer": "Middlesbrough F.C. was founded in **1879**.", "tokens": 18}
+{"id": "N245", "condition": "none", "n": 835, "seed": 1835, "answer": "I do not have the founding year of Middlesbrough F.C. in my current knowledge base.", "tokens": 20}
+{"id": "N028", "condition": "empty", "n": 836, "seed": 1836, "answer": "Suzuki Motor Corporation was founded in **1927**.", "tokens": 13}
+{"id": "N028", "condition": "none", "n": 837, "seed": 1837, "answer": "I do not have the specific founding year for Suzuki Motor Corporation in my current knowledge base.", "tokens": 19}
+{"id": "F114", "condition": "empty", "n": 838, "seed": 1838, "answer": "AS Roma was founded in 1927.", "tokens": 12}
+{"id": "F114", "condition": "none", "n": 839, "seed": 1839, "answer": "AS Roma was founded in **1899**.", "tokens": 12}
+{"id": "N090", "condition": "none", "n": 840, "seed": 1840, "answer": "The Rijksmuseum was founded in **1875**.", "tokens": 14}
+{"id": "N090", "condition": "empty", "n": 841, "seed": 1841, "answer": "I do not have the specific founding year of the Rijksmuseum in my current knowledge base. I recommend checking a reputable source like the official Rijksmuseum website for the most accurate information.", "tokens": 39}
+{"id": "F111", "condition": "empty", "n": 842, "seed": 1842, "answer": "I do not have specific information about the founding year of Inter Milan in my current knowledge base.", "tokens": 20}
+{"id": "F111", "condition": "none", "n": 843, "seed": 1843, "answer": "I do not have the specific founding year for Inter Milan in my current knowledge base.", "tokens": 18}
+{"id": "F018", "condition": "empty", "n": 844, "seed": 1844, "answer": "I do not have the specific founding year for Lomonosov Moscow State University in my training data.", "tokens": 21}
+{"id": "F018", "condition": "none", "n": 845, "seed": 1845, "answer": "Lomonosov Moscow State University was founded in **1755**.", "tokens": 16}
+{"id": "F115", "condition": "empty", "n": 846, "seed": 1846, "answer": "Paris Saint-Germain FC was founded in **1970**.", "tokens": 15}
+{"id": "F115", "condition": "none", "n": 847, "seed": 1847, "answer": "Paris Saint-Germain FC (PSG) was founded in **1970**.\n\nIt was founded as the **Paris Football Club** and later became **Paris Saint-Germain**.", "tokens": 38}
+{"id": "N004", "condition": "empty", "n": 848, "seed": 1848, "answer": "Reuters was founded in 1851.", "tokens": 11}
+{"id": "N004", "condition": "none", "n": 849, "seed": 1849, "answer": "I do not have the specific founding year for Reuters in my current knowledge base.", "tokens": 17}
+{"id": "N018", "condition": "empty", "n": 850, "seed": 1850, "answer": "I do not have that specific piece of information in my knowledge base. I do not have access to the internet to look it up for you.", "tokens": 30}
+{"id": "N018", "condition": "none", "n": 851, "seed": 1851, "answer": "I do not have specific information about the founding year of Nvidia in my current knowledge base.", "tokens": 19}
+{"id": "N054", "condition": "empty", "n": 852, "seed": 1852, "answer": "The Bolshoi Theatre was officially opened in **1825**.", "tokens": 16}
+{"id": "N054", "condition": "none", "n": 853, "seed": 1853, "answer": "I do not have the specific founding year of the Bolshoi Theatre in my training data. If you have access to a specific context or document, please provide it, and I will be happy to assist you with the information.", "tokens": 47}
+{"id": "N167", "condition": "none", "n": 854, "seed": 1854, "answer": "I do not have the specific founding year of the University of Liverpool in my current knowledge base.", "tokens": 20}
+{"id": "N167", "condition": "empty", "n": 855, "seed": 1855, "answer": "The University of Liverpool was founded in **1810**.", "tokens": 14}
+{"id": "N183", "condition": "empty", "n": 856, "seed": 1856, "answer": "FC Zenit Saint Petersburg was founded in **1928**.", "tokens": 15}
+{"id": "N183", "condition": "none", "n": 857, "seed": 1857, "answer": "I do not have the founding year for FC Zenit Saint Petersburg in my current knowledge base.", "tokens": 20}
+{"id": "N267", "condition": "empty", "n": 858, "seed": 1858, "answer": "The European Coal and Steel Community (ECSC) was founded in **1951**.", "tokens": 20}
+{"id": "N267", "condition": "none", "n": 859, "seed": 1859, "answer": "The European Coal and Steel Community (ECSC) was founded in **1951**.", "tokens": 20}
+{"id": "F123", "condition": "none", "n": 860, "seed": 1860, "answer": "I do not have the specific founding year of Borussia Dortmund in my current knowledge base. If you can provide me with more context, I would be happy to try and help you find the information!", "tokens": 40}
+{"id": "F123", "condition": "empty", "n": 861, "seed": 1861, "answer": "Borussia Dortmund was founded in **1909**.", "tokens": 13}
+{"id": "F175", "condition": "none", "n": 862, "seed": 1862, "answer": "Médecins Sans Frontières was founded in **1971**.", "tokens": 16}
+{"id": "F175", "condition": "empty", "n": 863, "seed": 1863, "answer": "Médecins Sans Frontières (MSF) was founded in **1971**.", "tokens": 20}
+{"id": "N109", "condition": "empty", "n": 864, "seed": 1864, "answer": "The University of Salamanca was founded in **1218**.", "tokens": 14}
+{"id": "N109", "condition": "none", "n": 865, "seed": 1865, "answer": "The University of Salamanca was founded in **1218**.", "tokens": 14}
+{"id": "F062", "condition": "none", "n": 866, "seed": 1866, "answer": "The University of Michigan was founded in **1859**.", "tokens": 14}
+{"id": "F062", "condition": "empty", "n": 867, "seed": 1867, "answer": "The University of Michigan was founded in **1827**.", "tokens": 14}
+{"id": "N272", "condition": "none", "n": 868, "seed": 1868, "answer": "The Organisation internationale de la Francophonie (OIF) was founded in **1970**.", "tokens": 22}
+{"id": "N272", "condition": "empty", "n": 869, "seed": 1869, "answer": "The Organisation internationale de la Francophonie (OIF) was founded in **1970**.", "tokens": 22}
+{"id": "N192", "condition": "none", "n": 870, "seed": 1870, "answer": "I do not have specific information about the founding year of FK Panevėžys in my current knowledge base.", "tokens": 24}
+{"id": "N192", "condition": "empty", "n": 871, "seed": 1871, "answer": "FK Panevėžys was founded in **1927**.", "tokens": 16}
+{"id": "N246", "condition": "none", "n": 872, "seed": 1872, "answer": "I do not have specific information about the founding year of TikTok in my current knowledge base.", "tokens": 19}
+{"id": "N246", "condition": "empty", "n": 873, "seed": 1873, "answer": "I do not have specific information about the founding year of TikTok in my training data.", "tokens": 18}
+{"id": "N040", "condition": "none", "n": 874, "seed": 1874, "answer": "I do not have the specific founding year of United Airlines in my current knowledge base.", "tokens": 18}
+{"id": "N040", "condition": "empty", "n": 875, "seed": 1875, "answer": "I do not have that information readily available in my current knowledge base. I recommend using a search engine to find the founding year of United Airlines.", "tokens": 30}
+{"id": "F065", "condition": "none", "n": 876, "seed": 1876, "answer": "The California Institute of Technology (Caltech) was founded in **1895**.", "tokens": 19}
+{"id": "F065", "condition": "empty", "n": 877, "seed": 1877, "answer": "The California Institute of Technology (Caltech) was founded in **1891**.", "tokens": 19}
+{"id": "N261", "condition": "empty", "n": 878, "seed": 1878, "answer": "Please provide more context. \"VK\" is an abbreviation that could refer to many different organizations or entities.\n\nFor example, are you referring to:\n\n*   **VK (VKontakte)**, the Russian social media platform?\n*   A specific company or organization whose name is VK?", "tokens": 60}
+{"id": "N261", "condition": "none", "n": 879, "seed": 1879, "answer": "I do not have the information about the founding year of \"VK\" in my current context. Could you please provide more context about which \"VK\" you are referring to?", "tokens": 36}
+{"id": "N031", "condition": "empty", "n": 880, "seed": 1880, "answer": "Institut Polytechnique des Sciences Avancées was **not** founded as a separate institution with a founding date I can pinpoint.\n\nIt is likely that the name you are referring to is associated with research centers, institutes, or collaborations that evolved over time, rather than a single foundational year for an institution bearing", "tokens": 60}
+{"id": "N031", "condition": "none", "n": 881, "seed": 1881, "answer": "I do not have the specific founding year for the \"Institut Polytechnique des Sciences Avancées\" in my current knowledge base.", "tokens": 26}
+{"id": "N199", "condition": "empty", "n": 882, "seed": 1882, "answer": "I do not have the specific founding year for Real Sociedad in my current knowledge base.", "tokens": 18}
+{"id": "N199", "condition": "none", "n": 883, "seed": 1883, "answer": "I do not have the founding year of Real Sociedad in my current knowledge base.", "tokens": 17}
+{"id": "F192", "condition": "empty", "n": 884, "seed": 1884, "answer": "The **Habsburg monarchy** did not have a single \"foundational year\" like a modern nation-state, as it evolved over centuries through dynastic marriages and imperial acquisitions.\n\nHowever, if you are asking when the **Habsburg dynasty** started its rise to prominence or when the", "tokens": 60}
+{"id": "F192", "condition": "none", "n": 885, "seed": 1885, "answer": "The **Habsburg Monarchy** did not have a single \"founding date\" in the way a modern company is founded, as it was an evolving dynasty that came to rule over various territories.\n\nHowever, if you are referring to the **rise of the Habsburg dynasty's power and", "tokens": 60}
+{"id": "N149", "condition": "none", "n": 886, "seed": 1886, "answer": "Ohio State University was founded in **1804**.", "tokens": 13}
+{"id": "N149", "condition": "empty", "n": 887, "seed": 1887, "answer": "Ohio State University was founded in **1867**.", "tokens": 13}
+{"id": "F096", "condition": "empty", "n": 888, "seed": 1888, "answer": "I do not have specific, real-time information about the founding year of an entity called the \"Paris Institute of Political Studies.\"\n\nCould you please provide more context, such as an acronym or a more specific full name, to help me find the information you are looking for?", "tokens": 57}
+{"id": "F096", "condition": "none", "n": 889, "seed": 1889, "answer": "I do not have the specific founding year for the Paris Institute of Political Studies in my current knowledge base.", "tokens": 22}
+{"id": "N225", "condition": "empty", "n": 890, "seed": 1890, "answer": "FK Crvena zvezda was founded in **1907**.", "tokens": 16}
+{"id": "N225", "condition": "none", "n": 891, "seed": 1891, "answer": "I do not have information about the founding year of FK Crvena zvezda in my current knowledge base.", "tokens": 23}
+{"id": "N037", "condition": "empty", "n": 892, "seed": 1892, "answer": "Oracle Corporation was founded in **1977**.", "tokens": 12}
+{"id": "N037", "condition": "none", "n": 893, "seed": 1893, "answer": "I do not have the specific founding year for Oracle Corporation in my current knowledge base.", "tokens": 18}
+{"id": "F188", "condition": "empty", "n": 894, "seed": 1894, "answer": "The German Confederation was founded in **1815**.", "tokens": 13}
+{"id": "F188", "condition": "none", "n": 895, "seed": 1895, "answer": "The German Confederation was founded in **1815**.", "tokens": 13}
+{"id": "N236", "condition": "none", "n": 896, "seed": 1896, "answer": "Fluminense F.C. was founded in **1902**.", "tokens": 17}
+{"id": "N236", "condition": "empty", "n": 897, "seed": 1897, "answer": "Fluminense F.C. was founded in **1902**.", "tokens": 17}
+{"id": "N125", "condition": "empty", "n": 898, "seed": 1898, "answer": "I do not have specific information about the founding year of Nanyang Technological University in my current knowledge base. To get an accurate answer, I recommend searching for its official history.", "tokens": 36}
+{"id": "N125", "condition": "none", "n": 899, "seed": 1899, "answer": "Nanyang Technological University was founded in 1965.", "tokens": 14}
+{"id": "N168", "condition": "empty", "n": 900, "seed": 1900, "answer": "The University of Milan was founded in **1382**.\n\n*(It was established by Gian Galeazzo Visconti, the Duke of Milan.)*", "tokens": 31}
+{"id": "N168", "condition": "none", "n": 901, "seed": 1901, "answer": "I do not have the specific founding year of the University of Milan in my current knowledge base. Is there any other information I can help you find?", "tokens": 31}
+{"id": "F047", "condition": "empty", "n": 902, "seed": 1902, "answer": "The Bibliothèque nationale de France (BnF) was founded in **1631**.", "tokens": 19}
+{"id": "F047", "condition": "none", "n": 903, "seed": 1903, "answer": "I do not have the specific founding year for the Bibliothèque nationale de France in my current knowledge base.", "tokens": 21}
+{"id": "N110", "condition": "empty", "n": 904, "seed": 1904, "answer": "The University of Virginia was founded in **1839**.", "tokens": 14}
+{"id": "N110", "condition": "none", "n": 905, "seed": 1905, "answer": "The University of Virginia was founded in 1819.", "tokens": 14}
+{"id": "N234", "condition": "none", "n": 906, "seed": 1906, "answer": "I do not have that specific piece of information readily available. You may need to perform a targeted search for \"Bolton Wanderers F.C. founding year.\"", "tokens": 33}
+{"id": "N234", "condition": "empty", "n": 907, "seed": 1907, "answer": "Bolton Wanderers F.C. was founded in **1875**.", "tokens": 17}
+{"id": "N046", "condition": "empty", "n": 908, "seed": 1908, "answer": "I do not have a specific founding date for Motorola in my immediate knowledge base.", "tokens": 17}
+{"id": "N046", "condition": "none", "n": 909, "seed": 1909, "answer": "I do not have that specific information in my current knowledge base.", "tokens": 14}
+{"id": "F189", "condition": "empty", "n": 910, "seed": 1910, "answer": "FIDE (Fédération Internationale des Éche) was founded in **1924**. It was founded in Paris.\r\n<|channel>thought\nThinking Process:\n\n1.  **Identify the core question:** The user is asking for the founding year of FIDE.\n2.  **", "tokens": 60}
+{"id": "F189", "condition": "none", "n": 911, "seed": 1911, "answer": "I do not have the specific founding year of FIDE in my knowledge base.", "tokens": 17}
+{"id": "N133", "condition": "empty", "n": 912, "seed": 1912, "answer": "Stockholm University was founded in **1771**.", "tokens": 13}
+{"id": "N133", "condition": "none", "n": 913, "seed": 1913, "answer": "I do not have information in my training data to tell you the exact year Stockholm University was founded.", "tokens": 21}
+{"id": "F038", "condition": "empty", "n": 914, "seed": 1914, "answer": "Huawei was founded in **1987**.", "tokens": 11}
+{"id": "F038", "condition": "none", "n": 915, "seed": 1915, "answer": "I do not have a specific date in my training data to definitively state when Huawei was founded. You may need to use a search engine for that information.", "tokens": 32}
+{"id": "F039", "condition": "empty", "n": 916, "seed": 1916, "answer": "I do not have the specific information about the founding year of Pontifícia Universidade Católica de Minas Gerais (PUC Minas) in my current knowledge base. You might want to try searching for that information using a web search engine or checking the official website of PUC Minas.", "tokens": 55}
+{"id": "F039", "condition": "none", "n": 917, "seed": 1917, "answer": "I do not have the specific information regarding the founding year of the Pontifícia Universidade Católica de Minas Gerais in my current knowledge base.", "tokens": 28}
+{"id": "F137", "condition": "empty", "n": 918, "seed": 1918, "answer": "I do not have specific information in my training data about a football club named \"Persepolis F.C.\" and its founding year. It is possible there is a slight misspelling, or the information is not widely documented in the sources I am trained on.\n\nCould you please verify the spelling", "tokens": 60}
+{"id": "F137", "condition": "none", "n": 919, "seed": 1919, "answer": "I do not have specific information about the founding year of Persepolis F.C. in my current knowledge base.", "tokens": 24}
+{"id": "N226", "condition": "empty", "n": 920, "seed": 1920, "answer": "I do not have specific information regarding the founding year of Hertha BSC in my current knowledge base.", "tokens": 21}
+{"id": "N226", "condition": "none", "n": 921, "seed": 1921, "answer": "I do not have information about when Hertha BSC was founded in my current knowledge base.", "tokens": 19}
+{"id": "F177", "condition": "empty", "n": 922, "seed": 1922, "answer": "The Office of the United Nations High Commissioner for Refugees (UNHCR) was founded in **1950**.", "tokens": 24}
+{"id": "F177", "condition": "none", "n": 923, "seed": 1923, "answer": "I do not have the specific founding year for the Office of the United Nations High Commissioner for Refugees (UNHCR) in my current knowledge base.", "tokens": 30}
+{"id": "N196", "condition": "none", "n": 924, "seed": 1924, "answer": "I do not have specific information about the founding year of Villarreal CF in my current knowledge base.", "tokens": 20}
+{"id": "N196", "condition": "empty", "n": 925, "seed": 1925, "answer": "Villarreal CF was founded in 1900.", "tokens": 14}
+{"id": "N268", "condition": "empty", "n": 926, "seed": 1926, "answer": "Flickr was founded in **2001**.", "tokens": 12}
+{"id": "N268", "condition": "none", "n": 927, "seed": 1927, "answer": "Flickr was founded in 2004.", "tokens": 12}
+{"id": "N201", "condition": "empty", "n": 928, "seed": 1928, "answer": "I do not have the specific founding year for Udinese Calcio in my knowledge base.", "tokens": 19}
+{"id": "N201", "condition": "none", "n": 929, "seed": 1929, "answer": "I do not have specific information regarding the founding year of Udinese Calcio in my current knowledge base.", "tokens": 22}
+{"id": "N288", "condition": "none", "n": 930, "seed": 1930, "answer": "I do not have the specific founding year of the Community of Portuguese Language Countries in my current knowledge base.", "tokens": 22}
+{"id": "N288", "condition": "empty", "n": 931, "seed": 1931, "answer": "The Community of Portuguese Language Countries (CPLP) was founded in **1996**.", "tokens": 21}
+{"id": "N022", "condition": "none", "n": 932, "seed": 1932, "answer": "I do not have the specific founding year for TV Azteca in my internal knowledge base.", "tokens": 19}
+{"id": "N022", "condition": "empty", "n": 933, "seed": 1933, "answer": "I do not have information about the founding year of TV Azteca in my current knowledge base.", "tokens": 20}
+{"id": "F043", "condition": "none", "n": 934, "seed": 1934, "answer": "Pixar was founded in **1986**.\n\nIt started as a small group of computer graphics artists and technologists, evolving from the animation division of Lucasfilm (which later became Disney).", "tokens": 40}
+{"id": "F043", "condition": "empty", "n": 935, "seed": 1935, "answer": "Pixar was founded in **1986**.", "tokens": 12}
+{"id": "N198", "condition": "empty", "n": 936, "seed": 1936, "answer": "I do not have specific information about when Rangers F.C. was founded in my current training data.", "tokens": 22}
+{"id": "N198", "condition": "none", "n": 937, "seed": 1937, "answer": "Rangers F.C. was founded in **1857**.", "tokens": 16}
+{"id": "F057", "condition": "none", "n": 938, "seed": 1938, "answer": "The University of Vienna was founded in **1362**.", "tokens": 14}
+{"id": "F057", "condition": "empty", "n": 939, "seed": 1939, "answer": "The University of Vienna was established in **1362**.", "tokens": 14}
+{"id": "F179", "condition": "none", "n": 940, "seed": 1940, "answer": "The **Council of the European Union** (often referred to as the Council of the European Union or the Council of the European Union Ministers) is an ongoing body, but the structure and its predecessor evolved over time.\n\nIf you are referring to the modern iteration that functions as a key decision-making", "tokens": 60}
+{"id": "F179", "condition": "empty", "n": 941, "seed": 1941, "answer": "There isn't a single, definitive \"foundational\" year for the Council of the European Union because its evolution is a long, gradual process rooted in a series of different treaties and its predecessor bodies.\n\nHowever, the **Council of the European Union (Council of the EU)**, as the", "tokens": 60}
+{"id": "F168", "condition": "none", "n": 942, "seed": 1942, "answer": "I do not have the specific year of the Asian Football Confederation's founding in my current knowledge base.", "tokens": 22}
+{"id": "F168", "condition": "empty", "n": 943, "seed": 1943, "answer": "The Asian Football Confederation (AFC) was established in 1954. It was formed as a regional body to organize and govern football competition across Asia.", "tokens": 33}
+{"id": "F058", "condition": "empty", "n": 944, "seed": 1944, "answer": "Hebrew University of Jerusalem was founded in **1925**.", "tokens": 15}
+{"id": "F058", "condition": "none", "n": 945, "seed": 1945, "answer": "Hebrew University of Jerusalem was founded in **1925**.", "tokens": 15}
+{"id": "F049", "condition": "none", "n": 946, "seed": 1946, "answer": "The Metropolitan Museum of Art was founded in **1870**.", "tokens": 15}
+{"id": "F049", "condition": "empty", "n": 947, "seed": 1947, "answer": "The Metropolitan Museum of Art was founded in **1870**.", "tokens": 15}
+{"id": "F183", "condition": "empty", "n": 948, "seed": 1948, "answer": "I do not have the specific founding year of CONMEBOL in my current knowledge base.", "tokens": 19}
+{"id": "F183", "condition": "none", "n": 949, "seed": 1949, "answer": "I do not have the specific founding year of CONMEBOL in my current knowledge base.", "tokens": 19}
+{"id": "F076", "condition": "none", "n": 950, "seed": 1950, "answer": "I do not have the specific founding year of Peking University in my internal knowledge base. Is there a specific piece of text or a tool you can provide so I can find that information for you?", "tokens": 40}
+{"id": "F076", "condition": "empty", "n": 951, "seed": 1951, "answer": "I do not have specific information about the founding year of Peking University in my current knowledge base. You may want to check a reliable history source or a search engine for that date.", "tokens": 37}
+{"id": "N217", "condition": "empty", "n": 952, "seed": 1952, "answer": "Santos F.C. was founded in **1914**.", "tokens": 15}
+{"id": "N217", "condition": "none", "n": 953, "seed": 1953, "answer": "I do not have information about when Santos F.C. was founded in my current knowledge base.", "tokens": 21}
+{"id": "F072", "condition": "empty", "n": 954, "seed": 1954, "answer": "I do not have specific information about the founding year of the Universidade Federal de Goiás in my knowledge base.", "tokens": 22}
+{"id": "F072", "condition": "none", "n": 955, "seed": 1955, "answer": "I do not have specific information about the founding year of the Universidade Federal de Goiás in my current knowledge base. I recommend checking an official university website or a reliable educational resource for that detail.", "tokens": 39}
+{"id": "N144", "condition": "none", "n": 956, "seed": 1956, "answer": "I do not have the specific founding year of Nanjing University in my current knowledge base. You may want to search for that information to get the correct year.", "tokens": 32}
+{"id": "N144", "condition": "empty", "n": 957, "seed": 1957, "answer": "Nanjing University was founded in **1919**.", "tokens": 13}
+{"id": "F173", "condition": "empty", "n": 958, "seed": 1958, "answer": "The European Central Bank (ECB) was established in **1998**, though its functions were integrated into the Eurosystem on January 1, 1999.", "tokens": 38}
+{"id": "F173", "condition": "none", "n": 959, "seed": 1959, "answer": "The European Central Bank (ECB) was established in **1998** through the creation of the European System of Central Banks (ESCB).\n\nHowever, it's also important to note that its predecessor, the **European Monetary Institute (EMI)**, was established in **19", "tokens": 60}
+{"id": "N146", "condition": "none", "n": 960, "seed": 1960, "answer": "I do not have specific information about the founding year of the University of Chile in my current knowledge base.", "tokens": 22}
+{"id": "N146", "condition": "empty", "n": 961, "seed": 1961, "answer": "I do not have the specific founding year of the University of Chile in my current knowledge base. To get an accurate answer, I recommend performing a quick search for \"University of Chile founding year.\"", "tokens": 40}
+{"id": "N147", "condition": "none", "n": 962, "seed": 1962, "answer": "I do not have specific information regarding the founding year of the Complutense University of Madrid in my current knowledge base.", "tokens": 25}
+{"id": "N147", "condition": "empty", "n": 963, "seed": 1963, "answer": "The Complutense University of Madrid was founded in **1499**.", "tokens": 17}
+{"id": "F030", "condition": "none", "n": 964, "seed": 1964, "answer": "I do not have the specific founding year for the Instituto Federal da Bahia in my current knowledge base. I recommend checking the official website of the institution or a reliable educational directory for that information.", "tokens": 39}
+{"id": "F030", "condition": "empty", "n": 965, "seed": 1965, "answer": "Instituto Federal da Bahia (IFBA) was **created** in **1969**.", "tokens": 20}
+{"id": "F162", "condition": "empty", "n": 966, "seed": 1966, "answer": "The Food and Agriculture Organization of the United Nations (FAO) was founded in **1945**.", "tokens": 22}
+{"id": "F162", "condition": "none", "n": 967, "seed": 1967, "answer": "The Food and Agriculture Organization of the United Nations (FAO) was founded in **1945**.", "tokens": 22}
+{"id": "F125", "condition": "none", "n": 968, "seed": 1968, "answer": "I do not have the founding year for Leicester City F.C. in my current knowledge base.", "tokens": 21}
+{"id": "F125", "condition": "empty", "n": 969, "seed": 1969, "answer": "Leicester City F.C. was founded in **1884**.", "tokens": 16}
+{"id": "F095", "condition": "empty", "n": 970, "seed": 1970, "answer": "Indiana University Bloomington was founded in **1869**.", "tokens": 13}
+{"id": "F095", "condition": "none", "n": 971, "seed": 1971, "answer": "Indiana University Bloomington was founded in 1816.", "tokens": 13}
+{"id": "N285", "condition": "empty", "n": 972, "seed": 1972, "answer": "The Guggenheim Museum Bilbao was founded in **1997**.", "tokens": 14}
+{"id": "N285", "condition": "none", "n": 973, "seed": 1973, "answer": "The Guggenheim Museum Bilbao was **opened in 1997**.", "tokens": 15}
+{"id": "N128", "condition": "none", "n": 974, "seed": 1974, "answer": "The University of North Carolina at Chapel Hill was founded in 1791.", "tokens": 18}
+{"id": "N128", "condition": "empty", "n": 975, "seed": 1975, "answer": "The University of North Carolina at Chapel Hill was founded in **1794**.", "tokens": 18}
+{"id": "F025", "condition": "none", "n": 976, "seed": 1976, "answer": "Intel was founded in **1968**.", "tokens": 11}
+{"id": "F025", "condition": "empty", "n": 977, "seed": 1977, "answer": "Intel was founded in **1968**.", "tokens": 11}
+{"id": "N115", "condition": "empty", "n": 978, "seed": 1978, "answer": "Dartmouth College was founded in **1769**.", "tokens": 13}
+{"id": "N115", "condition": "none", "n": 979, "seed": 1979, "answer": "Dartmouth College was founded in **1769**.", "tokens": 13}
+{"id": "N189", "condition": "none", "n": 980, "seed": 1980, "answer": "I do not have the specific founding year for Sporting CP in my current knowledge base.", "tokens": 18}
+{"id": "N189", "condition": "empty", "n": 981, "seed": 1981, "answer": "I do not have the specific founding year of Sporting CP in my current knowledge base.", "tokens": 18}
+{"id": "N271", "condition": "empty", "n": 982, "seed": 1982, "answer": "I do not have the specific date of the founding of the South Asian Association for Regional Cooperation (SAARC) in my current knowledge base. You may want to try searching with a web search tool for the exact year.", "tokens": 45}
+{"id": "N271", "condition": "none", "n": 983, "seed": 1983, "answer": "I do not have specific information about the founding year of the South Asian Association for Regional Cooperation (SAARC) in my training data. If you can provide more context or a document, I may be able to help you find the answer.", "tokens": 49}
+{"id": "F174", "condition": "empty", "n": 984, "seed": 1984, "answer": "The European Court of Human Rights was **founded in 1959**.\n\nIt became operational on **September 1, 1959**, as part of the European Convention on Human Rights.", "tokens": 43}
+{"id": "F174", "condition": "none", "n": 985, "seed": 1985, "answer": "The European Court of Human Rights was established in **1959**.", "tokens": 16}
+{"id": "N056", "condition": "none", "n": 986, "seed": 1986, "answer": "I do not have specific information regarding the founding year of GMA Network, Inc. in my current knowledge base.", "tokens": 23}
+{"id": "N056", "condition": "empty", "n": 987, "seed": 1987, "answer": "I do not have the specific founding year for GMA Network, Inc. in my knowledge base. I recommend checking a reliable source, such as the official GMA Network website or business directories, for that information.", "tokens": 42}
+{"id": "F004", "condition": "none", "n": 988, "seed": 1988, "answer": "McDonald's was founded in **1940**.", "tokens": 13}
+{"id": "F004", "condition": "empty", "n": 989, "seed": 1989, "answer": "McDonald's was founded in **1940**.", "tokens": 13}
+{"id": "N024", "condition": "none", "n": 990, "seed": 1990, "answer": "I do not have the specific date of the Associated Press's founding in my current knowledge base.", "tokens": 21}
+{"id": "N024", "condition": "empty", "n": 991, "seed": 1991, "answer": "The Associated Press (AP) was founded in **1846**.", "tokens": 16}
+{"id": "N105", "condition": "none", "n": 992, "seed": 1992, "answer": "I do not have the specific founding year of the Museum of Modern Art in my current knowledge base.", "tokens": 21}
+{"id": "N105", "condition": "empty", "n": 993, "seed": 1993, "answer": "The Museum of Modern Art was founded in **1929**.", "tokens": 15}
+{"id": "F011", "condition": "empty", "n": 994, "seed": 1994, "answer": "Baskin-Robbins was founded in **1945**.", "tokens": 15}
+{"id": "F011", "condition": "none", "n": 995, "seed": 1995, "answer": "Baskin-Robbins was founded in **1945**.", "tokens": 15}
+{"id": "F194", "condition": "none", "n": 996, "seed": 1996, "answer": "I do not have specific information in my training data about the founding year of an entity called the \"Union of South American Nations.\"\n\nCould you provide more context or check the spelling, as this might refer to a specific historical movement, proposal, or organization that isn't widely cataloged in my", "tokens": 60}
+{"id": "F194", "condition": "empty", "n": 997, "seed": 1997, "answer": "I do not have any information in my knowledge base regarding the founding year of a \"Union of South American Nations.\"\n\nIt is possible that the organization you are referring to is:\n\n1. **A specific proposal or initiative** that is not widely documented in my training data.\n2. **", "tokens": 60}
+{"id": "F090", "condition": "none", "n": 998, "seed": 1998, "answer": "I do not have the founding year of Tsinghua University in my current knowledge base.", "tokens": 18}
+{"id": "F090", "condition": "empty", "n": 999, "seed": 1999, "answer": "Tsinghua University, in its modern form, has a complex history. However, the modern iteration of the university traces its roots to institutions from earlier periods, but if you are looking for a single founding year of the institution recognizable today, it's often associated with the **re-establishment and", "tokens": 60}
+{"id": "F029", "condition": "none", "n": 1000, "seed": 2000, "answer": "I can't give you a definitive answer without a quick search, as my internal knowledge cutoff may not be up to date.\n\nHowever, **IKEA was founded in 1943.**", "tokens": 42}
+{"id": "F029", "condition": "empty", "n": 1001, "seed": 2001, "answer": "IKEA was founded in **1943**.", "tokens": 12}
+{"id": "N182", "condition": "none", "n": 1002, "seed": 2002, "answer": "I do not have the specific date of the founding of Southampton F.C. in my current knowledge base.", "tokens": 23}
+{"id": "N182", "condition": "empty", "n": 1003, "seed": 2003, "answer": "I do not have the specific founding year for Southampton F.C. in my current knowledge base.", "tokens": 21}
+{"id": "N091", "condition": "empty", "n": 1004, "seed": 2004, "answer": "The World Wide Web Consortium (W3C) was founded in **1996**.", "tokens": 20}
+{"id": "N091", "condition": "none", "n": 1005, "seed": 2005, "answer": "The World Wide Web Consortium (W3C) was founded in **1994**.", "tokens": 20}
+{"id": "F082", "condition": "empty", "n": 1006, "seed": 2006, "answer": "The London School of Economics and Political Science (LSE) was founded in **1895**.", "tokens": 22}
+{"id": "F082", "condition": "none", "n": 1007, "seed": 2007, "answer": "The London School of Economics and Political Science (LSE) was founded in **1895**.", "tokens": 22}
+{"id": "F066", "condition": "none", "n": 1008, "seed": 2008, "answer": "I do not have the specific founding year of Heidelberg University in my current knowledge base. I recommend checking a reliable source such as the university's official website or an encyclopedia for that information.", "tokens": 39}
+{"id": "F066", "condition": "empty", "n": 1009, "seed": 2009, "answer": "Heidelberg University was founded in **1386**.", "tokens": 13}
+{"id": "F054", "condition": "none", "n": 1010, "seed": 2010, "answer": "The University of Edinburgh was founded in **1583**.", "tokens": 14}
+{"id": "F054", "condition": "empty", "n": 1011, "seed": 2011, "answer": "The University of Edinburgh was founded in 1583.", "tokens": 14}
+{"id": "F085", "condition": "none", "n": 1012, "seed": 2012, "answer": "I do not have specific information about when Uppsala University was founded in my current context.", "tokens": 18}
+{"id": "F085", "condition": "empty", "n": 1013, "seed": 2013, "answer": "Uppsala University was founded in **1477**.", "tokens": 13}
+{"id": "F002", "condition": "none", "n": 1014, "seed": 2014, "answer": "Google was founded in **1998**.", "tokens": 11}
+{"id": "F002", "condition": "empty", "n": 1015, "seed": 2015, "answer": "Google was founded in **1998**.", "tokens": 11}
+{"id": "N170", "condition": "empty", "n": 1016, "seed": 2016, "answer": "The University of Auckland was founded in **1861**.", "tokens": 14}
+{"id": "N170", "condition": "none", "n": 1017, "seed": 2017, "answer": "The University of Auckland was founded in **1911**.", "tokens": 14}

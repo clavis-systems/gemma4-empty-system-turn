@@ -1,4 +1,6 @@
-"""Count the answers in data/ and print every table of the README. Needs only Python 3.
+"""Count the answers in data/ and print the tables of the README, except the one on FLD (fld/count_fld.py prints
+it) and the one on the word system and the marks (word_or_marks.py prints it). The run at temperature 1 on all 509
+questions has its own program too, sampling.py. Needs only Python 3.
 
     python score.py
 
