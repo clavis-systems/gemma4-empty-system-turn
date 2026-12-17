@@ -57,7 +57,11 @@ at temperature 0, the two numbers are 38% and 10%.
 
 Even at temperature 0 some answers change from one run to the next. So I asked all 509 questions a second time, in the
 same three ways. 64 of the 1527 answers got a different verdict, and on the 268 dates it knew that time the two numbers
-are again 51% and 15%.
+are again 51% and 15%. In the first run I sent up to four requests at a time from each script, sometimes with several
+scripts running at once, and I also asked Ollama for `logprobs`. In the second run I sent one at a time, without
+`logprobs`. In the run on the word `system` below, also one at a time but with `logprobs`, only 9 of the 1527 answers in
+the same three ways got a different verdict from the second run, all with nothing before the question, and the 268 dates
+it knew were the same.
 
 I also asked all 509 questions once at temperature 1, with top_k 64 and top_p 0.95 as in the three runs above. In Ollama
 the model uses these three values unless you change them. Each request had its own seed, and I did not turn thinking on.
@@ -297,11 +301,12 @@ tokens): to ask them again with `ask.py`, add them to `data/conditions.json` as 
 there. `python sampling.py` counts the run at temperature 1 on all 509 questions: `data/sampling.jsonl` has its 1018
 answers, in the order of the run. I sent the texts of `none` and `empty` in `word_or_marks.py`, with `raw` on and the
 `options` of `ask.py`, except temperature 1, top_k 64, top_p 0.95 and the seed: 1000 plus `n`, the place of the request
-in the run, counting from 0. `original_weights.py` is the program I ran on Google's original weights, and
-`data/original_weights.jsonl` has its answers. I used Ollama 0.32.13, and `ollama list` gives the model the ID
-`ee6656371218`. The counts were also redone from scratch with a second scorer, written separately, and the main numbers
-are the same. The run on the word `system` and the marks was also counted by a second program, written separately, with
-the same estimates.
+in the run, counting from 0. In the run on the word `system` and in the one at temperature 1 on all 509 questions, I
+also asked Ollama for `logprobs` (`top_logprobs` 5), and `ask.py` doesn't ask for them. `original_weights.py` is the
+program I ran on Google's original weights, and `data/original_weights.jsonl` has its answers. I used Ollama 0.32.13,
+and `ollama list` gives the model the ID `ee6656371218`. The counts were also redone from scratch with a second scorer,
+written separately, and the main numbers are the same. The run on the word `system` and the marks was also counted by a
+second program, written separately, with the same estimates.
 
 `fld/` is for the problems of Ling et al.: `ask_fld.py` is the program I used, `read_fld.py` has their rules for reading
 the answers, `answers_fld.jsonl` has the 2100 answers, and `python count_fld.py answers_fld.jsonl`, run in `fld/`,
